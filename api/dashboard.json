@@ -1,0 +1,12 @@
+{
+  "weekLabel": "Current NFL slate",
+  "feedStatus": "live",
+  "sportsbooks": [
+    "DraftKings",
+    "FanDuel"
+  ],
+  "qualifiedCount": 0,
+  "averageConfidence": 0,
+  "bestEdge": 0,
+  "lastRefresh": "2026-11-30T23:52:00.161Z"
+}

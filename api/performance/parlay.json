@@ -1,0 +1,26 @@
+{
+  "sport": "parlay",
+  "settled": 1,
+  "wins": 1,
+  "losses": 0,
+  "pushes": 0,
+  "units": 2.69,
+  "unitSizeDollars": 10.0,
+  "stakeCents": 500,
+  "picks": [
+    {
+      "id": "double-lock-2026-11-29",
+      "sport": "parlay",
+      "selection": "2-Leg Parlay: Under +48.5 + Jacksonville Jaguars -14",
+      "game": "DraftKings",
+      "kickoff": "2026-11-29T18:00:00+00:00",
+      "odds": 269,
+      "confidence": 35.3,
+      "stakeUnits": 1.0,
+      "result": "win",
+      "profitCents": 1345,
+      "settledAt": "2026-11-29T21:29:54.774344+00:00",
+      "finalScore": "Under +48.5 (WIN) | Jacksonville Jaguars -14 (WIN)"
+    }
+  ]
+}
