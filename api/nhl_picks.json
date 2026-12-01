@@ -20,7 +20,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: FanDuel -150 (beats DraftKings -162)",
     "rationale": "Best available price at FanDuel (-150 vs DraftKings -162). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Daniil Tarasov (0.922 reg SV%) vs Dustin Wolf (Exp) (0.892 reg SV%). Offered odds imply 60.0% vs 70.7% conservative downside estimate (+10.7% edge).",
     "source": "FanDuel \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-01T03:21:25.674826+00:00",
+    "updatedAt": "2026-12-01T05:45:29.300474+00:00",
     "status": "qualified",
     "auditHash": "d2a258b78f69"
   },
@@ -45,7 +45,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings -155 (beats FanDuel -162)",
     "rationale": "Best available price at DraftKings (-155 vs FanDuel -162). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Jesper Wallstedt (Exp) (0.908 reg SV%) vs Lukas Dostal (Exp) (0.864 reg SV%). Offered odds imply 60.8% vs 66.3% conservative downside estimate (+5.5% edge).",
     "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-01T03:21:25.674826+00:00",
+    "updatedAt": "2026-12-01T05:45:29.300474+00:00",
     "status": "qualified",
     "auditHash": "16598e5f4972"
   }
