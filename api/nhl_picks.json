@@ -1,30 +1,5 @@
 [
   {
-    "id": "nhl-hybrid-2026.1-ff523e3548f4-ml-montreal-canadiens",
-    "sport": "nhl",
-    "market": "moneyline",
-    "title": "Montreal Canadiens ML",
-    "selection": "Montreal Canadiens ML",
-    "line": "Montreal Canadiens ML",
-    "team": "Montreal Canadiens",
-    "game": "Montreal Canadiens at Utah Mammoth",
-    "kickoff": "2026-12-01T02:30:00+00:00",
-    "confidence": 66.6,
-    "odds": -120,
-    "impliedProbability": 54.5,
-    "edge": 12.0,
-    "expectedRoi": 22.0,
-    "recommendedUnits": 2.0,
-    "recommendedDollars": 20.0,
-    "goalieSummary": "Jacob Fowler (0.910 reg SV%) vs Karel Vejmelka (0.871 reg SV%)",
-    "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings -120 (beats FanDuel -125)",
-    "rationale": "Best available price at DraftKings (-120 vs FanDuel -125). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Jacob Fowler (0.910 reg SV%) vs Karel Vejmelka (0.871 reg SV%). Skater availability: Mikhail Sergachev Out; Logan Cooley Out; Kaiden Guhle DTD. Offered odds imply 54.5% vs 66.6% conservative downside estimate (+12.0% edge).",
-    "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-01T01:04:24.929493+00:00",
-    "status": "qualified",
-    "auditHash": "6f7fdb478815"
-  },
-  {
     "id": "nhl-hybrid-2026.1-8b55d8de99af-ml-detroit-red-wings",
     "sport": "nhl",
     "market": "moneyline",
@@ -45,7 +20,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: FanDuel -150 (beats DraftKings -162)",
     "rationale": "Best available price at FanDuel (-150 vs DraftKings -162). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Daniil Tarasov (0.922 reg SV%) vs Dustin Wolf (Exp) (0.892 reg SV%). Offered odds imply 60.0% vs 70.7% conservative downside estimate (+10.7% edge).",
     "source": "FanDuel \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-01T01:04:24.929493+00:00",
+    "updatedAt": "2026-12-01T03:21:25.674826+00:00",
     "status": "qualified",
     "auditHash": "d2a258b78f69"
   },
@@ -70,7 +45,7 @@
     "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings -155 (beats FanDuel -162)",
     "rationale": "Best available price at DraftKings (-155 vs FanDuel -162). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Jesper Wallstedt (Exp) (0.908 reg SV%) vs Lukas Dostal (Exp) (0.864 reg SV%). Offered odds imply 60.8% vs 66.3% conservative downside estimate (+5.5% edge).",
     "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-01T01:04:24.929493+00:00",
+    "updatedAt": "2026-12-01T03:21:25.674826+00:00",
     "status": "qualified",
     "auditHash": "16598e5f4972"
   }
