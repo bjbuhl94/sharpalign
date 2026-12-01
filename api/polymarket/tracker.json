@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-01T03:21:39.401696+00:00",
+  "updatedAt": "2026-12-01T03:34:07.727796+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -20,12 +20,12 @@
   ],
   "overall": {
     "wins": 40,
-    "losses": 20,
-    "pending": 1,
+    "losses": 21,
+    "pending": 0,
     "total": 61,
-    "units": 12.33,
+    "units": 11.33,
     "unitSizeDollars": 10.0,
-    "dollarPnl": 123.3
+    "dollarPnl": 113.3
   },
   "summary": {
     "NFL": {
@@ -39,12 +39,12 @@
     },
     "NBA": {
       "wins": 9,
-      "losses": 8,
-      "pending": 1,
+      "losses": 9,
+      "pending": 0,
       "total": 18,
-      "units": -2.78,
+      "units": -3.78,
       "unitSizeDollars": 10.0,
-      "dollarPnl": -27.8
+      "dollarPnl": -37.8
     },
     "NHL": {
       "wins": 8,
@@ -205,14 +205,14 @@
     "NBA": {
       "NBA Totals (Over/Under)": {
         "wins": 1,
-        "losses": 1,
-        "pending": 1,
-        "units": -0.09,
-        "dollarPnl": -0.9,
+        "losses": 2,
+        "pending": 0,
+        "units": -1.09,
+        "dollarPnl": -10.9,
         "staked": 73814.71,
-        "winRate": 50.0,
+        "winRate": 33.3,
         "picks": [
-          "Over 225.5 (OPEN)",
+          "Over 225.5 (L)",
           "Under 234.5 (L)",
           "Under 222.5 (W)"
         ]
@@ -713,62 +713,7 @@
       }
     }
   },
-  "activePicks": [
-    {
-      "signalKey": "nba-okc-bkn-2026-11-30::TOTAL::Over",
-      "sport": "NBA",
-      "eventSlug": "nba-okc-bkn-2026-11-30",
-      "eventTitle": "Thunder vs. Nets",
-      "family": "TOTAL",
-      "side": "Over",
-      "pickLabel": "Over 225.5",
-      "primaryTitle": "Thunder vs. Nets: O/U 225.5",
-      "tier": 1,
-      "tierLabel": "Top NBA Sharp Consensus (86% Conviction)",
-      "nAligned": 2,
-      "totalStake": 20662.7242,
-      "avgEntry": 0.49496836698291585,
-      "curPrice": 0.495,
-      "convictionPct": 85.7,
-      "startEt": "7:30 PM ET",
-      "alignedNames": [
-        "keeptheblueflagflyinghigh",
-        "HomeRunHazard"
-      ],
-      "whaleDetails": [
-        {
-          "name": "keeptheblueflagflyinghigh",
-          "netCost": 10952.8876,
-          "avgPrice": 0.4899,
-          "pickLabel": "Over 225.5"
-        },
-        {
-          "name": "HomeRunHazard",
-          "netCost": 9709.8366,
-          "avgPrice": 0.5207092988423719,
-          "pickLabel": "Over 223.5"
-        }
-      ],
-      "exitWarned": false,
-      "alertedAt": "2026-11-30T16:43:49.998026+00:00",
-      "fanduelOdds": "-110",
-      "fanduelOddsInt": -110,
-      "bestBook": "DraftKings",
-      "bestBookOdds": "-106",
-      "polyOdds": "+102",
-      "steamEdgePct": 0.0,
-      "polySavesVigPct": 2.0,
-      "recommendedUnits": 1.0,
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
-      "countsTowardRecord": true,
-      "recommendedDollars": 10.0,
-      "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0,
-      "auditHash": "20bbd15c56f6"
-    }
-  ],
+  "activePicks": [],
   "activeExitWarnings": [],
   "picks": [
     {
@@ -857,13 +802,14 @@
       "steamEdgePct": 0.0,
       "polySavesVigPct": 2.0,
       "recommendedUnits": 1.0,
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
+      "status": "SETTLED",
+      "won": false,
+      "unitsPnl": -1.0,
       "countsTowardRecord": true,
+      "polyUnitsPnl": -1.0,
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
-      "dollarPnl": 0.0,
+      "dollarPnl": -10.0,
       "auditHash": "20bbd15c56f6"
     },
     {
@@ -4280,14 +4226,14 @@
     {
       "name": "keeptheblueflagflyinghigh",
       "wins": 8,
-      "losses": 4,
+      "losses": 5,
       "NFL_w": 1,
       "NFL_l": 0,
       "NBA_w": 3,
-      "NBA_l": 1,
-      "staked": 138872.48,
-      "dollarPnl": 101270.22,
-      "units": 2.43,
+      "NBA_l": 2,
+      "staked": 149825.37,
+      "dollarPnl": 90317.33,
+      "units": 1.43,
       "NHL_w": 3,
       "NHL_l": 1,
       "CFB_w": 1,
@@ -4300,7 +4246,7 @@
       "SOCCER_l": 0,
       "TENNIS_w": 0,
       "TENNIS_l": 0,
-      "unitDollarPnl": 24.3
+      "unitDollarPnl": 14.3
     },
     {
       "name": "darkumbreon88",
@@ -4476,31 +4422,6 @@
       "TENNIS_w": 0,
       "TENNIS_l": 0,
       "unitDollarPnl": 6.2
-    },
-    {
-      "name": "HomeRunHazard",
-      "wins": 11,
-      "losses": 9,
-      "NFL_w": 3,
-      "NFL_l": 3,
-      "NBA_w": 2,
-      "NBA_l": 2,
-      "staked": 195568.74,
-      "dollarPnl": 36605.54,
-      "units": 0.03,
-      "NHL_w": 3,
-      "NHL_l": 1,
-      "CFB_w": 3,
-      "CFB_l": 3,
-      "NCAAB_w": 0,
-      "NCAAB_l": 0,
-      "UFC_w": 0,
-      "UFC_l": 0,
-      "SOCCER_w": 0,
-      "SOCCER_l": 0,
-      "TENNIS_w": 0,
-      "TENNIS_l": 0,
-      "unitDollarPnl": 0.3
     },
     {
       "name": "Multicoloured-Serf",
@@ -4726,6 +4647,31 @@
       "TENNIS_w": 0,
       "TENNIS_l": 0,
       "unitDollarPnl": -6.8
+    },
+    {
+      "name": "HomeRunHazard",
+      "wins": 11,
+      "losses": 10,
+      "NFL_w": 3,
+      "NFL_l": 3,
+      "NBA_w": 2,
+      "NBA_l": 3,
+      "staked": 205278.58,
+      "dollarPnl": 26895.7,
+      "units": -0.97,
+      "NHL_w": 3,
+      "NHL_l": 1,
+      "CFB_w": 3,
+      "CFB_l": 3,
+      "NCAAB_w": 0,
+      "NCAAB_l": 0,
+      "UFC_w": 0,
+      "UFC_l": 0,
+      "SOCCER_w": 0,
+      "SOCCER_l": 0,
+      "TENNIS_w": 0,
+      "TENNIS_l": 0,
+      "unitDollarPnl": -9.7
     },
     {
       "name": "monkeymashingkeyboard",
