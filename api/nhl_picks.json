@@ -25,14 +25,13 @@
     "auditHash": "99f0eb1fc2c5"
   },
   {
-    "id": "nhl-hybrid-2026.1-f3e0e3d68f83-ml-winnipeg-jets",
+    "id": "nhl-sig-5db69c717129",
     "sport": "nhl",
     "market": "moneyline",
-    "title": "Winnipeg Jets ML",
-    "selection": "Winnipeg Jets ML",
-    "line": "Winnipeg Jets ML",
-    "team": "Winnipeg Jets",
-    "game": "Winnipeg Jets at Utah Mammoth",
+    "title": "Blurred Signal",
+    "selection": "Blurred",
+    "line": "Blurred",
+    "game": "Unblurs After 1st Quarter / Period",
     "kickoff": "2026-12-03T02:30:00+00:00",
     "confidence": 50.5,
     "odds": 114,
@@ -41,12 +40,12 @@
     "expectedRoi": 8.1,
     "recommendedUnits": 2.0,
     "recommendedDollars": 20.0,
-    "goalieSummary": "Stuart Skinner (Exp) (0.892 reg SV%) vs Karel Vejmelka (Exp) (0.878 reg SV%)",
-    "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings +114",
-    "rationale": "Offered at DraftKings (+114). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Stuart Skinner (Exp) (0.892 reg SV%) vs Karel Vejmelka (Exp) (0.878 reg SV%). Skater availability: Logan Cooley DTD; Mikhail Sergachev Out. Offered odds imply 46.7% vs 50.5% conservative downside estimate (+3.8% edge).",
+    "rationale": "Subscribe to SharpAlign ($25/month) for instant pre-game access.",
     "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
     "updatedAt": "2026-12-02T00:12:30.574572+00:00",
     "status": "qualified",
-    "auditHash": "5db69c717129"
+    "auditHash": "5db69c717129",
+    "encPayload": "WH67WJJQXDhWAnf7wrZWhMKLUYKaQAfFXshqatGxkIdwIezbjZTSmneWKS8tT2gKEw3wnRYuXirFSvasn4+EiwroSo75khW0hhRVUoIR0AGCtzWFKV3NPL6VNa78LSilSd1NtdcjRE3yrrQwRsnd6NBBgXcS+bqbmX2QONMkTV6SE0m6642ROLw5LzUuh1yHYoiLcMV/RkRpQshIrMKZM2+s9g4qlL+PVKMGmc3kdhJARHSLxIDq/vE9i6heUHQGEyxJ6JqEgrOzOHkmALBYfyICv10HlaTxenukZ1K/vELqQ+6VsmYppBXDu2XnlYurtVzfhd8LekrBLHfKYnwhjNl4iuKrGyU8LebqamCZhWKjBupNI0YPuY3z3fgQu4u+isNHzlEyCsDi+mZ3MOxDHzRHGJFkdGKbC1g6mlm31/GljLRXtETKLfPwxmdvk9qdlHphvyr4FV8mddFd2M0NOMOjV5GWhh+oKIKk6KTFzBE5QHiUyP/svJvxZdp5FJTaDmnHlOm95JU3w8Omso2T9Zda8x3DQp0et5JGm7X6ducPNi++3KKouyqzNqsD6YC54XLZDXi1MLYcfJbnwOkyt3PgxUDEIBQch/8KAiFqIansB/bQ4DKeW1jLy0in6qDmZnF5a+TTaS8BPLKgGxUoFURbYX4aIelE4iOkkIQfdHfqqXgYAiIEI8F7z2lYbNX0l5a5KJ1haoiPjnxsRnwQ6vGxgdcCRQRRXBq44ez8hRT9tyYrgwGqHYdls0HELqON/lY4Ko9w/NOhyZpohuFf17KYM1p0hDtJUsGCMem5syCnP/fY96SMC+G9neqtf2Ct8Bg2LIJOgwXtTkCy8yMldx85kJVzlcwWEK1+o5RKMDVWMC5DBpqqgOudKZR9/wc7CFKLXAJngbvhiYEIwoJh2MTjH/XWLo5pi8ZAmk+JybY8Xso/dRWeOMpFyOsaJ5B+ZMpLpBhEOg6NGDIKQqBClJGhW5EXFZ5LXWUGGbpcP7iSpQslDyuWp1FTiRnEb/lfC7Dqxpo1EBYBdVbuyG472f1SG/RsdPGITzkMq6V5cMKcVq/lQwM/FA==",
+    "isPreGameRedacted": true
   }
 ]
