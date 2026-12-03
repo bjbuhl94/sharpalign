@@ -5,8 +5,8 @@
   "losses": 0,
   "pushes": 0,
   "units": 2.69,
-  "unitSizeDollars": 10.0,
-  "stakeCents": 500,
+  "unitSizeDollars": 25.0,
+  "stakeCents": 2500,
   "picks": [
     {
       "id": "double-lock-2026-11-29",
