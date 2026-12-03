@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-03T16:40:34.661881+00:00",
+  "updatedAt": "2026-12-03T16:52:27.077238+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -21,8 +21,8 @@
   "overall": {
     "wins": 40,
     "losses": 24,
-    "pending": 0,
-    "total": 64,
+    "pending": 1,
+    "total": 65,
     "units": 5.33,
     "unitSizeDollars": 25.0,
     "dollarPnl": 133.25
@@ -49,8 +49,8 @@
     "NHL": {
       "wins": 8,
       "losses": 2,
-      "pending": 0,
-      "total": 10,
+      "pending": 1,
+      "total": 11,
       "units": 5.29,
       "unitSizeDollars": 25.0,
       "dollarPnl": 132.25
@@ -102,6 +102,107 @@
     }
   },
   "teams": {
+    "NHL": {
+      "Senators": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 1,
+        "units": 1.24,
+        "dollarPnl": 31.0,
+        "staked": 85329.13,
+        "winRate": 100.0,
+        "picks": [
+          "Senators (-1.5) (OPEN)",
+          "Senators ML (W)"
+        ]
+      },
+      "Predators": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.66,
+        "dollarPnl": 41.5,
+        "staked": 66591.67,
+        "winRate": 100.0,
+        "picks": [
+          "Predators ML (W)"
+        ]
+      },
+      "Avalanche": {
+        "wins": 2,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.37,
+        "dollarPnl": 34.25,
+        "staked": 72199.42,
+        "winRate": 100.0,
+        "picks": [
+          "Avalanche ML (W)",
+          "Avalanche ML (W)"
+        ]
+      },
+      "Hurricanes": {
+        "wins": 2,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.99,
+        "dollarPnl": 49.75,
+        "staked": 169173.02,
+        "winRate": 100.0,
+        "picks": [
+          "Hurricanes ML (W)",
+          "Hurricanes (-1.5) (W)"
+        ]
+      },
+      "NHL Totals (Over/Under)": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -25.0,
+        "staked": 36288.5,
+        "winRate": 0.0,
+        "picks": [
+          "Under 6.5 (L)"
+        ]
+      },
+      "Maple Leafs": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -25.0,
+        "staked": 50801.08,
+        "winRate": 0.0,
+        "picks": [
+          "Maple Leafs ML (L)"
+        ]
+      },
+      "Red Wings": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.44,
+        "dollarPnl": 11.0,
+        "staked": 22397.6,
+        "winRate": 100.0,
+        "picks": [
+          "Red Wings (+1.5) (W)"
+        ]
+      },
+      "Kraken": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.59,
+        "dollarPnl": 14.75,
+        "staked": 44922.6,
+        "winRate": 100.0,
+        "picks": [
+          "Kraken ML (W)"
+        ]
+      }
+    },
     "SOCCER": {
       "Nottingham Forest FC": {
         "wins": 1,
@@ -303,106 +404,6 @@
         "winRate": 100.0,
         "picks": [
           "Hawks ML (W)"
-        ]
-      }
-    },
-    "NHL": {
-      "Senators": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.24,
-        "dollarPnl": 31.0,
-        "staked": 74967.25,
-        "winRate": 100.0,
-        "picks": [
-          "Senators ML (W)"
-        ]
-      },
-      "Predators": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.66,
-        "dollarPnl": 41.5,
-        "staked": 66591.67,
-        "winRate": 100.0,
-        "picks": [
-          "Predators ML (W)"
-        ]
-      },
-      "Avalanche": {
-        "wins": 2,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.37,
-        "dollarPnl": 34.25,
-        "staked": 72199.42,
-        "winRate": 100.0,
-        "picks": [
-          "Avalanche ML (W)",
-          "Avalanche ML (W)"
-        ]
-      },
-      "Hurricanes": {
-        "wins": 2,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.99,
-        "dollarPnl": 49.75,
-        "staked": 169173.02,
-        "winRate": 100.0,
-        "picks": [
-          "Hurricanes ML (W)",
-          "Hurricanes (-1.5) (W)"
-        ]
-      },
-      "NHL Totals (Over/Under)": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -25.0,
-        "staked": 36288.5,
-        "winRate": 0.0,
-        "picks": [
-          "Under 6.5 (L)"
-        ]
-      },
-      "Maple Leafs": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -25.0,
-        "staked": 50801.08,
-        "winRate": 0.0,
-        "picks": [
-          "Maple Leafs ML (L)"
-        ]
-      },
-      "Red Wings": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.44,
-        "dollarPnl": 11.0,
-        "staked": 22397.6,
-        "winRate": 100.0,
-        "picks": [
-          "Red Wings (+1.5) (W)"
-        ]
-      },
-      "Kraken": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.59,
-        "dollarPnl": 14.75,
-        "staked": 44922.6,
-        "winRate": 100.0,
-        "picks": [
-          "Kraken ML (W)"
         ]
       }
     },
@@ -727,7 +728,53 @@
       }
     }
   },
-  "activePicks": [],
+  "activePicks": [
+    {
+      "signalKey": "redacted-f2dac6a52a26",
+      "sport": "NHL",
+      "eventSlug": "redacted-2026-12-03",
+      "eventTitle": "Unblurs After Opening Quarter / Period / Half",
+      "family": "TEAM",
+      "side": "Blurred",
+      "pickLabel": "Blurred Signal",
+      "primaryTitle": "Blurred Signal",
+      "tier": 0,
+      "tierLabel": "Multi-Sharp Alignment",
+      "recommendedUnits": 1.0,
+      "recommendedDollars": 25.0,
+      "nAligned": 3,
+      "totalStake": 10361.88,
+      "avgEntry": 0.3423,
+      "curPrice": 0.355,
+      "fanduelOdds": "+184",
+      "bestBook": "DraftKings",
+      "bestBookOdds": "+185",
+      "polyOdds": "+182",
+      "steamEdgePct": 0.4,
+      "polySavesVigPct": 0.0,
+      "polyUnitsPnl": null,
+      "convictionPct": 80.0,
+      "startEt": "7:00 PM ET",
+      "alignedNames": [],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "gameStartUtc": "2026-12-04T00:00:00Z",
+      "gameDateEt": "2026-12-03",
+      "kickoff": "2026-12-04T00:00:00Z",
+      "alertedAt": "2026-12-03T16:52:12.021379+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 25.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.3873,
+      "playableUpTo": "Blurred",
+      "lineMoved": false,
+      "auditHash": "f2dac6a52a26",
+      "encPayload": "eTW9PkbZP2NZ7DTWh57j0d0Pd1IFdme3lyy7Tnc1PyDfOEDBYuxWj3NOnDxPNN407AdVBpaqv//GyNu1AXNHRk7BMZHust6U0SKdL0ftgFFZ5cZPbWJZHd1GCIf8WTOIuIEeqTIWE8V0BsgYvOQuBQOyNUcknAfWozhSicarUXwtQf5T7JAQH5tGLCV9M8TYbw5P69CkAcb6bi0Ot789fAIgPWYLAbhDHK7qbd1DNqXI+xD12PyjxRq5ziNPvG+p3dm3bhI23R680yi0LOtjd/9ct5SZy6Oo3MXhe6GC2Dq56QSMvPJcKe1OqUiYAYR4NwK9JDM=",
+      "isPreGameRedacted": true
+    }
+  ],
   "activeExitWarnings": [],
   "exitedPreGameCount": 9,
   "exitedPreGameLog": [
@@ -850,6 +897,51 @@
     }
   ],
   "picks": [
+    {
+      "signalKey": "redacted-f2dac6a52a26",
+      "sport": "NHL",
+      "eventSlug": "redacted-2026-12-03",
+      "eventTitle": "Unblurs After Opening Quarter / Period / Half",
+      "family": "TEAM",
+      "side": "Blurred",
+      "pickLabel": "Blurred Signal",
+      "primaryTitle": "Blurred Signal",
+      "tier": 0,
+      "tierLabel": "Multi-Sharp Alignment",
+      "recommendedUnits": 1.0,
+      "recommendedDollars": 25.0,
+      "nAligned": 3,
+      "totalStake": 10361.88,
+      "avgEntry": 0.3423,
+      "curPrice": 0.355,
+      "fanduelOdds": "+184",
+      "bestBook": "DraftKings",
+      "bestBookOdds": "+185",
+      "polyOdds": "+182",
+      "steamEdgePct": 0.4,
+      "polySavesVigPct": 0.0,
+      "polyUnitsPnl": null,
+      "convictionPct": 80.0,
+      "startEt": "7:00 PM ET",
+      "alignedNames": [],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "gameStartUtc": "2026-12-04T00:00:00Z",
+      "gameDateEt": "2026-12-03",
+      "kickoff": "2026-12-04T00:00:00Z",
+      "alertedAt": "2026-12-03T16:52:12.021379+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 25.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.3873,
+      "playableUpTo": "Blurred",
+      "lineMoved": false,
+      "auditHash": "f2dac6a52a26",
+      "encPayload": "DTxYJQnqW4BBfCIa74NeDPknSlU2XGDiRiMUlqh8OOV43L4yeJm8jaL6kzxh0XqSIj60gj17+YOcaSJDsbsRO4Gtrfbl1FcyaPDzHiegJC/1WLWLG45jWPLPgsUS/qr9iKv3R0kuQAi/9JFIuZsI9tGWuMygyihAYeuWmeiDhFP+O0o6t5whyRlyfvUzZy3TrJ3xlqylcvY6gzQOoOUshI2hDgA8FPg+M8MZszrmzRJG47Ub2obnDI3xW3GMdpTSMeF1rUJxC+kOtRWCtih4gdTiccQjP5CFNUpdcHL4QieZeTz5sLeLskLHPgXK8CEOR9eD6YA=",
+      "isPreGameRedacted": true
+    },
     {
       "signalKey": "epl-hul-not-2026-12-02::TEAM::Nottingham Forest FC",
       "sport": "SOCCER",
