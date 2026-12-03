@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 10.0,
-  "updatedAt": "2026-12-03T13:15:22.173355+00:00",
+  "updatedAt": "2026-12-03T13:26:37.830299+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -729,6 +729,126 @@
   },
   "activePicks": [],
   "activeExitWarnings": [],
+  "exitedPreGameCount": 9,
+  "exitedPreGameLog": [
+    {
+      "signalKey": "nba-mia-nyk-2026-11-27::TEAM::Knicks",
+      "sport": "NBA",
+      "eventSlug": "nba-mia-nyk-2026-11-27",
+      "eventTitle": "Heat vs. Knicks",
+      "pickLabel": "Knicks ML",
+      "startEt": "7:00 PM ET",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-27T16:37:50.089349+00:00",
+      "status": "SETTLED",
+      "auditHash": "ca02ac2f7bbb"
+    },
+    {
+      "signalKey": "nba-orl-uta-2026-11-11::TEAM::Magic",
+      "sport": "NBA",
+      "eventSlug": "nba-orl-uta-2026-11-11",
+      "eventTitle": "Magic vs. Jazz",
+      "pickLabel": "Magic (-4.5)",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-11T21:50:57.246153+00:00",
+      "status": "SETTLED",
+      "auditHash": "acafd4f46282"
+    },
+    {
+      "signalKey": "nfl-tb-chi-2026-11-09::TEAM::Buccaneers",
+      "sport": "NFL",
+      "eventSlug": "nfl-tb-chi-2026-11-09",
+      "eventTitle": "Buccaneers vs. Bears",
+      "pickLabel": "Buccaneers (+14.5)",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-08T15:51:18.588422+00:00",
+      "status": "SETTLED",
+      "auditHash": "c7ffc466a5bc"
+    },
+    {
+      "signalKey": "nba-was-orl-2026-11-02::TEAM::Wizards",
+      "sport": "NBA",
+      "eventSlug": "nba-was-orl-2026-11-02",
+      "eventTitle": "Wizards vs. Magic",
+      "pickLabel": "Wizards ML",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-02T13:40:07.898248+00:00",
+      "status": "SETTLED",
+      "auditHash": "a004deeb80e4"
+    },
+    {
+      "signalKey": "nba-phx-gsw-2026-11-02::TEAM::Suns",
+      "sport": "NBA",
+      "eventSlug": "nba-phx-gsw-2026-11-02",
+      "eventTitle": "Suns vs. Warriors",
+      "pickLabel": "Suns ML",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-02T13:20:43.298449+00:00",
+      "status": "SETTLED",
+      "auditHash": "9f43083868a2"
+    },
+    {
+      "signalKey": "nba-lac-gsw-2026-11-01::TEAM::Warriors",
+      "sport": "NBA",
+      "eventSlug": "nba-lac-gsw-2026-11-01",
+      "eventTitle": "Clippers vs. Warriors",
+      "pickLabel": "Warriors ML",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-02T00:50:06.650283+00:00",
+      "status": "SETTLED",
+      "auditHash": "5dd8e20f9ce9"
+    },
+    {
+      "signalKey": "nba-lac-gsw-2026-11-01::TEAM::Clippers",
+      "sport": "NBA",
+      "eventSlug": "nba-lac-gsw-2026-11-01",
+      "eventTitle": "Clippers vs. Warriors",
+      "pickLabel": "Clippers (+2.5)",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-02T00:39:56.434796+00:00",
+      "status": "SETTLED",
+      "auditHash": "45970f024969"
+    },
+    {
+      "signalKey": "nba-tor-lal-2026-11-01::TEAM::Raptors",
+      "sport": "NBA",
+      "eventSlug": "nba-tor-lal-2026-11-01",
+      "eventTitle": "Raptors vs. Lakers",
+      "pickLabel": "Raptors (+2.5)",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-01T21:45:50.896596+00:00",
+      "status": "SETTLED",
+      "auditHash": "62fc2ef9166f"
+    },
+    {
+      "signalKey": "nfl-phi-was-2026-11-02::TEAM::Eagles",
+      "sport": "NFL",
+      "eventSlug": "nfl-phi-was-2026-11-02",
+      "eventTitle": "Eagles vs. Commanders",
+      "pickLabel": "Eagles (+5.5)",
+      "startEt": "",
+      "kickoff": "",
+      "gameDateEt": "",
+      "alertedAt": "2026-11-01T20:31:47.110228+00:00",
+      "status": "SETTLED",
+      "auditHash": "30c1fd00a3b6"
+    }
+  ],
   "picks": [
     {
       "signalKey": "epl-hul-not-2026-12-02::TEAM::Nottingham Forest FC",
@@ -768,8 +888,10 @@
       "unitsPnl": -2.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -20.0,
-      "auditHash": "abf229789c26",
-      "whaleDetails": []
+      "maxBuyProb": 0.5658,
+      "playableUpTo": "Playable to -141 (57\u00a2)",
+      "lineMoved": false,
+      "auditHash": "abf229789c26"
     },
     {
       "signalKey": "epl-mac-lee-2026-12-02::DOUBLE_CHANCE::Not Manchester City FC",
@@ -809,8 +931,10 @@
       "unitsPnl": -3.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -30.0,
-      "auditHash": "33f79d440b95",
-      "whaleDetails": []
+      "maxBuyProb": 0.4264,
+      "playableUpTo": "Playable to +127 (43\u00a2)",
+      "lineMoved": false,
+      "auditHash": "33f79d440b95"
     },
     {
       "signalKey": "nba-nop-sac-2026-11-30::TEAM::Kings",
@@ -851,6 +975,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "maxBuyProb": 0.515,
+      "playableUpTo": "Playable to -114 (52\u00a2)",
+      "lineMoved": false,
       "auditHash": "61c87cdba606"
     },
     {
@@ -891,8 +1018,10 @@
       "unitsPnl": 1.24,
       "unitSizeDollars": 10.0,
       "dollarPnl": 12.4,
-      "auditHash": "899154341846",
-      "whaleDetails": []
+      "maxBuyProb": 0.6249,
+      "playableUpTo": "Playable to -183 (62\u00a2)",
+      "lineMoved": false,
+      "auditHash": "899154341846"
     },
     {
       "signalKey": "nba-okc-bkn-2026-11-30::TOTAL::Over",
@@ -931,6 +1060,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "maxBuyProb": 0.54,
+      "playableUpTo": "Playable to Over 225.5 (-127 / 54\u00a2)",
+      "lineMoved": false,
       "auditHash": "20bbd15c56f6"
     },
     {
@@ -971,6 +1103,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "maxBuyProb": 0.64,
+      "playableUpTo": "Playable to -3.5 (-196 / 64\u00a2)",
+      "lineMoved": false,
       "auditHash": "5b2785f50e8f"
     },
     {
@@ -1010,6 +1145,9 @@
       "recommendedDollars": 30.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -30.0,
+      "maxBuyProb": 0.4194,
+      "playableUpTo": "Playable to +130 (42\u00a2)",
+      "lineMoved": false,
       "auditHash": "137801019662"
     },
     {
@@ -1050,8 +1188,10 @@
       "unitsPnl": 0.87,
       "unitSizeDollars": 10.0,
       "dollarPnl": 8.7,
-      "auditHash": "a90b2e910bb0",
-      "whaleDetails": []
+      "maxBuyProb": 0.4417,
+      "playableUpTo": "Playable to +4.5 (-104 / 49\u00a2)",
+      "lineMoved": false,
+      "auditHash": "a90b2e910bb0"
     },
     {
       "signalKey": "nhl-nsh-det-2026-11-28::TEAM::Predators",
@@ -1091,8 +1231,10 @@
       "unitsPnl": 1.66,
       "unitSizeDollars": 10.0,
       "dollarPnl": 16.6,
-      "auditHash": "00cedd8d8797",
-      "whaleDetails": []
+      "maxBuyProb": 0.5448,
+      "playableUpTo": "Playable to -129 (54\u00a2)",
+      "lineMoved": false,
+      "auditHash": "00cedd8d8797"
     },
     {
       "signalKey": "cfb-tenn-vand-2026-11-28::TEAM::Vanderbilt",
@@ -1132,8 +1274,10 @@
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
-      "auditHash": "611cb5a95c6d",
-      "whaleDetails": []
+      "maxBuyProb": 0.5401,
+      "playableUpTo": "Playable to +13.5 (-127 / 54\u00a2)",
+      "lineMoved": false,
+      "auditHash": "611cb5a95c6d"
     },
     {
       "signalKey": "nhl-sj-col-2026-11-28::TEAM::Avalanche",
@@ -1173,8 +1317,10 @@
       "unitsPnl": 0.43,
       "unitSizeDollars": 10.0,
       "dollarPnl": 4.3,
-      "auditHash": "ab733a5ddda5",
-      "whaleDetails": []
+      "maxBuyProb": 0.7143,
+      "playableUpTo": "Playable to -250 (71\u00a2)",
+      "lineMoved": false,
+      "auditHash": "ab733a5ddda5"
     },
     {
       "signalKey": "nba-orl-was-2026-11-28::TEAM::Magic",
@@ -1213,6 +1359,9 @@
       "recommendedDollars": 20.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 10.4,
+      "maxBuyProb": 0.6538,
+      "playableUpTo": "Playable to -221 (66\u00a2)",
+      "lineMoved": false,
       "auditHash": "ca6ad330283f"
     },
     {
@@ -1253,8 +1402,10 @@
       "unitsPnl": 0.88,
       "unitSizeDollars": 10.0,
       "dollarPnl": 8.8,
-      "auditHash": "a50c0b435805",
-      "whaleDetails": []
+      "maxBuyProb": 0.535,
+      "playableUpTo": "Playable to +25.5 (-124 / 54\u00a2)",
+      "lineMoved": false,
+      "auditHash": "a50c0b435805"
     },
     {
       "signalKey": "nba-gsw-por-2026-11-27::TEAM::Trail Blazers",
@@ -1293,6 +1444,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.3,
+      "maxBuyProb": 0.6242,
+      "playableUpTo": "Playable to -9.5 (-183 / 62\u00a2)",
+      "lineMoved": false,
       "auditHash": "19a8d3634de4"
     },
     {
@@ -1332,6 +1486,9 @@
       "recommendedDollars": 20.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "maxBuyProb": 0.5795,
+      "playableUpTo": "Playable to -150 (58\u00a2)",
+      "lineMoved": false,
       "auditHash": "21ca788056e8"
     },
     {
@@ -1372,8 +1529,10 @@
       "unitsPnl": 0.39,
       "unitSizeDollars": 10.0,
       "dollarPnl": 3.9,
-      "auditHash": "e0ca1dbb8a6a",
-      "whaleDetails": []
+      "maxBuyProb": 0.695,
+      "playableUpTo": "Playable to -250 (70\u00a2)",
+      "lineMoved": false,
+      "auditHash": "e0ca1dbb8a6a"
     },
     {
       "signalKey": "epl-not-che-2026-11-27::TEAM::Nottingham Forest FC",
@@ -1413,8 +1572,10 @@
       "unitsPnl": 1.36,
       "unitSizeDollars": 10.0,
       "dollarPnl": 13.6,
-      "auditHash": "eb81d6ccd203",
-      "whaleDetails": []
+      "maxBuyProb": 0.4059,
+      "playableUpTo": "Playable to +136 (41\u00a2)",
+      "lineMoved": false,
+      "auditHash": "eb81d6ccd203"
     },
     {
       "signalKey": "mex-mon1-ame-2026-11-25::DOUBLE_CHANCE::Not CF Monterrey",
@@ -1454,8 +1615,10 @@
       "unitsPnl": 0.75,
       "unitSizeDollars": 10.0,
       "dollarPnl": 7.5,
-      "auditHash": "b18d7ab305f5",
-      "whaleDetails": []
+      "maxBuyProb": 0.5777,
+      "playableUpTo": "Playable to -149 (58\u00a2)",
+      "lineMoved": false,
+      "auditHash": "b18d7ab305f5"
     },
     {
       "signalKey": "nhl-car-tb-2026-11-25::TEAM::Hurricanes",
@@ -1495,8 +1658,10 @@
       "unitsPnl": 0.83,
       "unitSizeDollars": 10.0,
       "dollarPnl": 8.3,
-      "auditHash": "4ac74434838a",
-      "whaleDetails": []
+      "maxBuyProb": 0.5649,
+      "playableUpTo": "Playable to -141 (56\u00a2)",
+      "lineMoved": false,
+      "auditHash": "4ac74434838a"
     },
     {
       "signalKey": "nba-mia-phi-2026-11-25::TEAM::76ers",
@@ -1530,6 +1695,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 10.2,
+      "maxBuyProb": 0.5172,
+      "playableUpTo": "Playable to -115 (52\u00a2)",
+      "lineMoved": false,
       "auditHash": "f887ac265926"
     },
     {
@@ -1564,6 +1732,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 7.2,
+      "maxBuyProb": 0.5955,
+      "playableUpTo": "Playable to -161 (60\u00a2)",
+      "lineMoved": false,
       "auditHash": "a5da8ded5377"
     },
     {
@@ -1598,6 +1769,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "maxBuyProb": 0.6384,
+      "playableUpTo": "Playable to +1.5 (-195 / 64\u00a2)",
+      "lineMoved": false,
       "auditHash": "fa996564174a"
     },
     {
@@ -1638,8 +1812,10 @@
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
-      "auditHash": "d67018fdba08",
-      "whaleDetails": []
+      "maxBuyProb": 0.5539,
+      "playableUpTo": "Playable to Under 6.5 (-134 / 55\u00a2)",
+      "lineMoved": false,
+      "auditHash": "d67018fdba08"
     },
     {
       "signalKey": "cfb-miaoh-wmich-2026-11-24::TEAM::Miami (OH)",
@@ -1679,8 +1855,10 @@
       "unitsPnl": 2.18,
       "unitSizeDollars": 10.0,
       "dollarPnl": 21.8,
-      "auditHash": "a74e4e5687cc",
-      "whaleDetails": []
+      "maxBuyProb": 0.3448,
+      "playableUpTo": "Playable to +180 (34\u00a2)",
+      "lineMoved": false,
+      "auditHash": "a74e4e5687cc"
     },
     {
       "signalKey": "nfl-cin-was-2026-11-24::TOTAL::Under",
@@ -1714,6 +1892,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.1,
+      "maxBuyProb": 0.5473,
+      "playableUpTo": "Playable to Under 54.5 (-131 / 55\u00a2)",
+      "lineMoved": false,
       "auditHash": "3bccb79c80ec"
     },
     {
@@ -1748,6 +1929,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "maxBuyProb": 0.4989,
+      "playableUpTo": "Playable to -107 (50\u00a2)",
+      "lineMoved": false,
       "auditHash": "68fab16d39a7"
     },
     {
@@ -1782,6 +1966,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.1,
+      "maxBuyProb": 0.5844,
+      "playableUpTo": "Playable to -3.5 (-202 / 65\u00a2)",
+      "lineMoved": false,
       "auditHash": "5a4f0480ff19"
     },
     {
@@ -1822,8 +2009,10 @@
       "unitsPnl": 1.16,
       "unitSizeDollars": 10.0,
       "dollarPnl": 11.6,
-      "auditHash": "808ec42d0e75",
-      "whaleDetails": []
+      "maxBuyProb": 0.4868,
+      "playableUpTo": "Playable to -1.5 (-102 / 49\u00a2)",
+      "lineMoved": false,
+      "auditHash": "808ec42d0e75"
     },
     {
       "signalKey": "nfl-bal-car-2026-11-22::TEAM::Ravens",
@@ -1853,6 +2042,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "maxBuyProb": 0.4644,
+      "playableUpTo": "Playable to +108 (46\u00a2)",
+      "lineMoved": false,
       "auditHash": "7e2686ad45c3"
     },
     {
@@ -1893,8 +2085,10 @@
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
-      "auditHash": "92e5c86cc08e",
-      "whaleDetails": []
+      "maxBuyProb": 0.5665,
+      "playableUpTo": "Playable to -142 (57\u00a2)",
+      "lineMoved": false,
+      "auditHash": "92e5c86cc08e"
     },
     {
       "signalKey": "cfb-arkst-loutch-2026-11-21::TEAM::Arkansas State",
@@ -1934,8 +2128,10 @@
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
-      "auditHash": "b625ac553b1f",
-      "whaleDetails": []
+      "maxBuyProb": 0.5774,
+      "playableUpTo": "Playable to +17.5 (-149 / 58\u00a2)",
+      "lineMoved": false,
+      "auditHash": "b625ac553b1f"
     },
     {
       "signalKey": "cfb-lsu-tenn-2026-11-21::TEAM::LSU",
@@ -1975,8 +2171,10 @@
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
-      "auditHash": "91d9b885ee0c",
-      "whaleDetails": []
+      "maxBuyProb": 0.5484,
+      "playableUpTo": "Playable to -131 (55\u00a2)",
+      "lineMoved": false,
+      "auditHash": "91d9b885ee0c"
     },
     {
       "signalKey": "cfb-del-nmxst-2026-11-21::TEAM::New Mexico State",
@@ -2016,8 +2214,10 @@
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
-      "auditHash": "14a284057901",
-      "whaleDetails": []
+      "maxBuyProb": 0.521,
+      "playableUpTo": "Playable to +2.5 (-117 / 52\u00a2)",
+      "lineMoved": false,
+      "auditHash": "14a284057901"
     },
     {
       "signalKey": "cfb-old-uconn-2026-11-21::TOTAL::Over",
@@ -2057,8 +2257,10 @@
       "unitsPnl": 0.91,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.1,
-      "auditHash": "271fe49876b4",
-      "whaleDetails": []
+      "maxBuyProb": 0.5731,
+      "playableUpTo": "Playable to Over 47.5 (-146 / 57\u00a2)",
+      "lineMoved": false,
+      "auditHash": "271fe49876b4"
     },
     {
       "signalKey": "cfb-txtech-bayl-2026-11-21::TEAM::Baylor",
@@ -2098,8 +2300,10 @@
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
-      "auditHash": "2e341096d737",
-      "whaleDetails": []
+      "maxBuyProb": 0.5103,
+      "playableUpTo": "Playable to +4.5 (-112 / 51\u00a2)",
+      "lineMoved": false,
+      "auditHash": "2e341096d737"
     },
     {
       "signalKey": "cfb-wake-gtech-2026-11-21::TEAM::Wake Forest",
@@ -2139,8 +2343,10 @@
       "unitsPnl": 0.91,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.1,
-      "auditHash": "247b24381bef",
-      "whaleDetails": []
+      "maxBuyProb": 0.5712,
+      "playableUpTo": "Playable to -19.5 (-145 / 57\u00a2)",
+      "lineMoved": false,
+      "auditHash": "247b24381bef"
     },
     {
       "signalKey": "cfb-ohiost-nebr-2026-11-21::TEAM::Nebraska",
@@ -2180,8 +2386,10 @@
       "unitsPnl": 1.51,
       "unitSizeDollars": 10.0,
       "dollarPnl": 15.1,
-      "auditHash": "feeff5bec4e8",
-      "whaleDetails": []
+      "maxBuyProb": 0.4258,
+      "playableUpTo": "Playable to +127 (43\u00a2)",
+      "lineMoved": false,
+      "auditHash": "feeff5bec4e8"
     },
     {
       "signalKey": "nhl-nyi-det-2026-11-21::TEAM::Red Wings",
@@ -2221,8 +2429,10 @@
       "unitsPnl": 0.44,
       "unitSizeDollars": 10.0,
       "dollarPnl": 4.4,
-      "auditHash": "4d9ef5e39446",
-      "whaleDetails": []
+      "maxBuyProb": 0.7075,
+      "playableUpTo": "Playable to +1.5 (-250 / 71\u00a2)",
+      "lineMoved": false,
+      "auditHash": "4d9ef5e39446"
     },
     {
       "signalKey": "cfb-sdst-boise-2026-11-21::TEAM::Boise State",
@@ -2262,8 +2472,10 @@
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
-      "auditHash": "b85bd5a6e519",
-      "whaleDetails": []
+      "maxBuyProb": 0.5628,
+      "playableUpTo": "Playable to -18.5 (-140 / 56\u00a2)",
+      "lineMoved": false,
+      "auditHash": "b85bd5a6e519"
     },
     {
       "signalKey": "cfb-utep-airf-2026-11-20::TEAM::Air Force",
@@ -2303,8 +2515,10 @@
       "unitsPnl": 0.91,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.1,
-      "auditHash": "35be789bea5d",
-      "whaleDetails": []
+      "maxBuyProb": 0.5527,
+      "playableUpTo": "Playable to -21.5 (-134 / 55\u00a2)",
+      "lineMoved": false,
+      "auditHash": "35be789bea5d"
     },
     {
       "signalKey": "nhl-ana-col-2026-11-19::TEAM::Avalanche",
@@ -2344,8 +2558,10 @@
       "unitsPnl": 0.94,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.4,
-      "auditHash": "8c3a53415c9e",
-      "whaleDetails": []
+      "maxBuyProb": 0.5372,
+      "playableUpTo": "Playable to -125 (54\u00a2)",
+      "lineMoved": false,
+      "auditHash": "8c3a53415c9e"
     },
     {
       "signalKey": "nhl-van-sea-2026-11-19::TEAM::Kraken",
@@ -2385,8 +2601,10 @@
       "unitsPnl": 0.59,
       "unitSizeDollars": 10.0,
       "dollarPnl": 5.9,
-      "auditHash": "bd214dd2fbe6",
-      "whaleDetails": []
+      "maxBuyProb": 0.645,
+      "playableUpTo": "Playable to -201 (64\u00a2)",
+      "lineMoved": false,
+      "auditHash": "bd214dd2fbe6"
     },
     {
       "signalKey": "cfb-cmich-buf-2026-11-18::TEAM::Central Michigan",
@@ -2426,8 +2644,10 @@
       "unitsPnl": -1.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
-      "auditHash": "d41a2a14ce6a",
-      "whaleDetails": []
+      "maxBuyProb": 0.5391,
+      "playableUpTo": "Playable to +2.5 (-126 / 54\u00a2)",
+      "lineMoved": false,
+      "auditHash": "d41a2a14ce6a"
     },
     {
       "signalKey": "nba-mil-mia-2026-11-18::TOTAL::Under",
@@ -2457,6 +2677,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "maxBuyProb": 0.5254,
+      "playableUpTo": "Playable to Under 234.5 (-119 / 53\u00a2)",
+      "lineMoved": false,
       "auditHash": "6ccff8d83aa2"
     },
     {
@@ -2487,6 +2710,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "maxBuyProb": 0.68,
+      "playableUpTo": "Playable to -9.5 (-238 / 68\u00a2)",
+      "lineMoved": false,
       "auditHash": "9289931e84f6"
     },
     {
@@ -2517,6 +2743,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 10.7,
+      "maxBuyProb": 0.5062,
+      "playableUpTo": "Playable to -110 (51\u00a2)",
+      "lineMoved": false,
       "auditHash": "3049094397f3"
     },
     {
@@ -2547,6 +2776,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 6.7,
+      "maxBuyProb": 0.6157,
+      "playableUpTo": "Playable to -3.5 (-176 / 62\u00a2)",
+      "lineMoved": false,
       "auditHash": "8879928bf4ab"
     },
     {
@@ -2577,6 +2809,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 6.1,
+      "maxBuyProb": 0.6363,
+      "playableUpTo": "Playable to -193 (64\u00a2)",
+      "lineMoved": false,
       "auditHash": "071ed644f3c0"
     },
     {
@@ -2607,6 +2842,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 5.3,
+      "maxBuyProb": 0.6708,
+      "playableUpTo": "Playable to -227 (67\u00a2)",
+      "lineMoved": false,
       "auditHash": "ad8495ab8147"
     },
     {
@@ -2637,6 +2875,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "maxBuyProb": 0.4458,
+      "playableUpTo": "Playable to +117 (45\u00a2)",
+      "lineMoved": false,
       "auditHash": "a07d392a7183"
     },
     {
@@ -2667,6 +2908,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 6.2,
+      "maxBuyProb": 0.6344,
+      "playableUpTo": "Playable to -191 (63\u00a2)",
+      "lineMoved": false,
       "auditHash": "e6db510b9401"
     },
     {
@@ -2697,6 +2941,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "maxBuyProb": 0.4381,
+      "playableUpTo": "Playable to +121 (44\u00a2)",
+      "lineMoved": false,
       "auditHash": "288bb64c97da"
     },
     {
@@ -2727,6 +2974,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "maxBuyProb": 0.5249,
+      "playableUpTo": "Playable to -4.5 (-119 / 52\u00a2)",
+      "lineMoved": false,
       "auditHash": "5435d49008f0"
     },
     {
@@ -2757,6 +3007,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 8.3,
+      "maxBuyProb": 0.5658,
+      "playableUpTo": "Playable to -141 (57\u00a2)",
+      "lineMoved": false,
       "auditHash": "3a4749e09301"
     },
     {
@@ -2787,6 +3040,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 3.4,
+      "maxBuyProb": 0.7143,
+      "playableUpTo": "Playable to -250 (71\u00a2)",
+      "lineMoved": false,
       "auditHash": "15f26c67d0da"
     },
     {
@@ -2817,6 +3073,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.1,
+      "maxBuyProb": 0.5595,
+      "playableUpTo": "Playable to Under 222.5 (-138 / 56\u00a2)",
+      "lineMoved": false,
       "auditHash": "28d5beecdb99"
     },
     {
@@ -2847,6 +3106,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "maxBuyProb": 0.7143,
+      "playableUpTo": "Playable to +14.5 (-250 / 71\u00a2)",
+      "lineMoved": false,
       "auditHash": "c9fdc3f769a8"
     },
     {
@@ -2877,6 +3139,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "maxBuyProb": 0.5345,
+      "playableUpTo": "Playable to Under 44.5 (-124 / 53\u00a2)",
+      "lineMoved": false,
       "auditHash": "3c346e013d2a"
     },
     {
@@ -2907,6 +3172,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 7.1,
+      "maxBuyProb": 0.6031,
+      "playableUpTo": "Playable to +3.5 (-166 / 60\u00a2)",
+      "lineMoved": false,
       "auditHash": "59feb2fa897a"
     },
     {
@@ -2937,6 +3205,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 3.1,
+      "maxBuyProb": 0.7143,
+      "playableUpTo": "Playable to -250 (71\u00a2)",
+      "lineMoved": false,
       "auditHash": "886205493464"
     },
     {
@@ -2967,6 +3238,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": -10.0,
+      "maxBuyProb": 0.5449,
+      "playableUpTo": "Playable to +10.5 (-129 / 54\u00a2)",
+      "lineMoved": false,
       "auditHash": "460f312f908e"
     },
     {
@@ -2997,6 +3271,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 4.9,
+      "maxBuyProb": 0.6874,
+      "playableUpTo": "Playable to -247 (69\u00a2)",
+      "lineMoved": false,
       "auditHash": "8926bcf9bac8"
     },
     {
@@ -3027,6 +3304,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 12.7,
+      "maxBuyProb": 0.465,
+      "playableUpTo": "Playable to +2.5 (+108 / 46\u00a2)",
+      "lineMoved": false,
       "auditHash": "8c3f1f30dc79"
     },
     {
@@ -3057,6 +3337,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "maxBuyProb": 0.485,
+      "playableUpTo": "Playable to -101 (48\u00a2)",
+      "lineMoved": false,
       "auditHash": "acb465f0fefb"
     },
     {
@@ -3087,6 +3370,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "maxBuyProb": 0.565,
+      "playableUpTo": "Playable to -141 (57\u00a2)",
+      "lineMoved": false,
       "auditHash": "40712a88cc1d"
     },
     {
@@ -3117,6 +3403,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.1,
+      "maxBuyProb": 0.565,
+      "playableUpTo": "Playable to Over 46.5 (-141 / 57\u00a2)",
+      "lineMoved": false,
       "auditHash": "be7efdd08f77"
     },
     {
@@ -3147,6 +3436,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 3.6,
+      "maxBuyProb": 0.7143,
+      "playableUpTo": "Playable to -250 (71\u00a2)",
+      "lineMoved": false,
       "auditHash": "e732585f5661"
     },
     {
@@ -3177,6 +3469,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "maxBuyProb": 0.615,
+      "playableUpTo": "Playable to -175 (62\u00a2)",
+      "lineMoved": false,
       "auditHash": "756410f94aa5"
     },
     {
@@ -3207,6 +3502,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "maxBuyProb": 0.555,
+      "playableUpTo": "Playable to +2.5 (-135 / 56\u00a2)",
+      "lineMoved": false,
       "auditHash": "3a7b5904e83b"
     },
     {
@@ -3237,6 +3535,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "maxBuyProb": 0.525,
+      "playableUpTo": "Playable to +2.5 (-119 / 52\u00a2)",
+      "lineMoved": false,
       "auditHash": "76bd6f44c7da"
     },
     {
@@ -3267,6 +3568,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 0.0,
+      "maxBuyProb": 0.625,
+      "playableUpTo": "Playable to +5.5 (-183 / 62\u00a2)",
+      "lineMoved": false,
       "auditHash": "5bbef928c5f1"
     },
     {
@@ -3297,6 +3601,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 2.6,
+      "maxBuyProb": 0.7143,
+      "playableUpTo": "Playable to -250 (71\u00a2)",
+      "lineMoved": false,
       "auditHash": "038651f2a5d8"
     },
     {
@@ -3327,6 +3634,9 @@
       "recommendedDollars": 10.0,
       "unitSizeDollars": 10.0,
       "dollarPnl": 9.5,
+      "maxBuyProb": 0.535,
+      "playableUpTo": "Playable to -124 (54\u00a2)",
+      "lineMoved": false,
       "auditHash": "ff3dbb7d8db5"
     }
   ],
