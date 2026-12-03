@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-03T17:51:22.341568+00:00",
+  "updatedAt": "2026-12-03T17:56:40.738924+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -109,7 +109,7 @@
         "pending": 1,
         "units": 1.24,
         "dollarPnl": 31.0,
-        "staked": 85329.13,
+        "staked": 85334.41,
         "winRate": 100.0,
         "picks": [
           "Senators (-1.5) (OPEN)",
@@ -743,9 +743,9 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 25.0,
       "nAligned": 3,
-      "totalStake": 10361.88,
+      "totalStake": 10367.16,
       "avgEntry": 0.3423,
-      "curPrice": 0.355,
+      "curPrice": 0.3821,
       "fanduelOdds": "+184",
       "bestBook": "DraftKings",
       "bestBookOdds": "+185",
@@ -771,7 +771,7 @@
       "playableUpTo": "Blurred",
       "lineMoved": false,
       "auditHash": "f2dac6a52a26",
-      "encPayload": "Yy8b2/hpCpDOUhsnH2StZNmMBgSO4WI5wyn8wny6UnqM3p7mZi2h0OxP7EAZdUnNfX3KoxFpqYDwL8phNhV2F/cOi3Uam8SsqmJsNjVzDnpFAbA7BXNjtUjKNwS6WzeZN62vYty3fHuom8tYe5GIjAB9FO1yd6vCCTFhRbWT9lL6BHrwqs9XYp3vfu657Sf/HPj0Zb1DHzyq/8W3Sr16BRZYfWj7nElby9IjjyHksPu4tAOgybo9ldD+Pidx3R+2IJ0Hy9jUqoDkKcof1yjx4Zqp2sIe/Nulg48ayWYcz4xUZ5koZYwYdQ4X+cT669jv/+v7OMw=",
+      "encPayload": "1EVy7iH+Veu2D9fG84/+GF8nzLL0Oc/SRDjkgw4FH+grFcwuPoTIJoKXyiQ4RSo1cO1ZxcqR3puocQP/afIMfwMNybaHx6Z4QxZ2Ot/el8r8HJqt6ZVFKSeAhROfOXl/5eCCgWaRPdELTgm+AWzrO2ouY0Ef92w0dazAtKYeiTrV5Ls3o1EaP3hloRdk4Puxffy8ivSfqZ4AhOyM8Y45oF1sfo8SZvRtpGNjXaTp1zmFl7ywB0E/aiiLBH/SEeVPNx61Vhc+ytXHNr6AbhPIN96dI26dxQaYpxHMPS93pJpzvir4ZGRSkjedaOcDIV9cZtJirUI=",
       "isPreGameRedacted": true
     }
   ],
@@ -911,9 +911,9 @@
       "recommendedUnits": 1.0,
       "recommendedDollars": 25.0,
       "nAligned": 3,
-      "totalStake": 10361.88,
+      "totalStake": 10367.16,
       "avgEntry": 0.3423,
-      "curPrice": 0.355,
+      "curPrice": 0.3821,
       "fanduelOdds": "+184",
       "bestBook": "DraftKings",
       "bestBookOdds": "+185",
@@ -939,7 +939,7 @@
       "playableUpTo": "Blurred",
       "lineMoved": false,
       "auditHash": "f2dac6a52a26",
-      "encPayload": "QC8uCLhJSSaWZpgQV4LYgfx88fPKiixw+w1cWedCxTtAr7o+ESKjsouDlpDSzM5pvC+FsR9MJLuhQm3YyFJAMFMql+swwSpW5CjGO6E0e7NVxwS94Egn9IdT3PBxkroECsY4zZEQOXBKtumO3T/EWQxaoMqPidqY1lNsvKD9BJVaVVHVQWksX1/X1QSy9FtRYmBKPD+tr7fuSiV+9WdQIf+YqUyXFBIJMToBzDFY3D6oyUmPoe1PTsyrA5UVf9oJnmzz/nQOdEivolMc9SPaGowxEfG/RTn62fqu2prHCCGKRnwBMYish1hGtw76j0xGWP0SKFY=",
+      "encPayload": "a1nesC+SW2L5tLh5T0PZZ+Ul49d9JOfdrzZnKUOYKJQhdNT5CCN8Le3qwnC31s0260hve/cWnvYD9z/LFf8/h260AMMvrni9booxvQZ3V1Xq53ujrlokexI+pKlTDzXuiOG2UQeMdwqPd02nnJS+q7tBUU6A+Awow8rlif6cQ6aQG+0O/Q3fPq581awNmS0J98KR23pJbwZzxfnS6C8xzt4l8G5v2Oyq0c53Iqn60t2a9VtRwMibFRfQ5hi9AIcv43w4Op1x3d3Ptma+RzbELsNHaWvl9mE9cUbtRlXttzDWVevjtuy/4wCBXM5mPXB3L+3JOc8=",
       "isPreGameRedacted": true
     },
     {
