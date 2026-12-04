@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-04T00:39:51.021303+00:00",
+  "updatedAt": "2026-12-04T01:07:26.185551+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -730,14 +730,14 @@
   },
   "activePicks": [
     {
-      "signalKey": "redacted-f2dac6a52a26",
+      "signalKey": "nhl-nj-ott-2026-12-03::TEAM::Senators",
       "sport": "NHL",
-      "eventSlug": "redacted-2026-12-03",
-      "eventTitle": "Unblurs After Opening Quarter / Period / Half",
+      "eventSlug": "nhl-nj-ott-2026-12-03",
+      "eventTitle": "Devils vs. Senators",
       "family": "TEAM",
-      "side": "Blurred",
-      "pickLabel": "Blurred Signal",
-      "primaryTitle": "Blurred Signal",
+      "side": "Senators",
+      "pickLabel": "Senators (-1.5)",
+      "primaryTitle": "Spread: Senators (-1.5)",
       "tier": 0,
       "tierLabel": "Multi-Sharp Alignment",
       "recommendedUnits": 1.0,
@@ -768,17 +768,15 @@
       "unitSizeDollars": 25.0,
       "dollarPnl": 0.0,
       "maxBuyProb": 0.3873,
-      "playableUpTo": "Blurred",
+      "playableUpTo": "Playable to -1.5 (+124 / 43\u00a2)",
       "lineMoved": true,
       "clvCents": 7.5,
       "clvFavor": true,
       "ticketAction": "STRONG_KEEP_CLV",
-      "ticketVerdictLabel": "",
-      "clvBadge": "",
-      "ticketGuidance": "",
-      "auditHash": "f2dac6a52a26",
-      "encPayload": "04sE6wpmh3TX/UoD+fzScfeZMtbTmSIplqhKQZ/y8Fv9OUVHlSht5vO6G+1Gyvs2f78MSmVp5GH5Jyu0+wo3+nrwpKL2ZL/b+FLnHbODyt1B7Qmbpfw7x3V5Z+ooJOUXoY6EnIHT0kOyszRJmU5ymBzl310LElgmYq7Wfm3Jq2PFZuUUOG+hLqN2fDHpQ0UQ4QswyT3mDswRQS/oIQ6lbjSTUuAxmx6vuSBK6GZgceZ9gpTblzv+FKbwwzXFQjGJifpEeC3gQYfnZn8KkDvdfIV4DMfzYXpVF80MpJfurJ0Xt/ulrJijxR4B4GMr1F+YfH25qhEGm923Rj9jPc8vC2964XkrgQwuLmEuGMJOxbBjolK8EewlMXC6Y1KeTWeToYIfTzuKc43E163GhHyYABf1GpT+YNNGpIV9b1PdLDowPrryeNB2afal/1hhCEUrQgMziSwekqT37M/0AXqbKnYkmFi0XkcV1XztgQmvzwU6rXsz3A8Jpy4pzoC62HFMHJGFqoyPhbRvZryOJ4dXiPefVy5VV1dPT5uXinAGrqqxkvhdT1EuWQqY11l+xbHMOCrsQ4/FIPeIti7bNGMdEH8EjYN1RLTx9SrBnQVZrXxMifpSgKZxeQOn70KgZAmOSjJst9B7M1SYdM7/bDIHVc0rxP5swZCWibeQMAGtLmVQnhUEOlD5oqJgYWsTVypjd1aT6adjjxVHjuHHVKGPHzugK16fELUDoEo4bRmV/fDImIYwfdgcEfbkxBU2UYfKVJhrU6ipGyA40vybHYc7UKaweW9YlnY2aGh3eZjjJCWX2qlt/KpZtgkm5G5EwEP9wjo7zrvFOUfNX9EAQiLWJpaHV2WfBTu8x5SfX9fIgvk8dB/e18c=",
-      "isPreGameRedacted": true
+      "ticketVerdictLabel": "\u26a1 +7.5\u00a2 CLV In Favor \u00b7 STRONG KEEP (Pass Late Entry)",
+      "clvBadge": "\u26a1 +7.5\u00a2 CLV (34\u00a2 \u2192 42\u00a2)",
+      "ticketGuidance": "Best Spot to Keep Your Ticket (+7.5\u00a2 CLV): Market steamed heavily in our favor (34\u00a2 \u2192 42\u00a2) with sharps still aligned. Already in? Keep your ticket \u2014 you beat the closing line! Not yet in? Pass chasing the steamed price.",
+      "auditHash": "f2dac6a52a26"
     }
   ],
   "activeExitWarnings": [
@@ -832,7 +830,7 @@
       "clvBadge": "",
       "ticketGuidance": "",
       "auditHash": "4719aa3a14a1",
-      "encPayload": "SkMGfhCU1wX8jUHLmZCtOx5WWIUmCiF83VPb0pJUfb0JGCXZHt72akh7pvf+x2FdLC95q0aJWBb7QPpMRetu1x4BUktyKCJ0fnRmEQIw1Qf5344sjLscpA8z1Mdp2Gc+yysPVA3yzbH/Hx0ZYIZAhk8N7aQZbwbVvm+YKFfyyJhvoOV817c+oeEnhaqTi6FcNp8Rr52xENc2VeiE38i0HxLPhqjNMQw8vycxvyhLHYv24lfsfoyDgVHFhMeEoBpi19IDGv9wQg3N7wMk/bjUf+qTF47T4HWGq/Azc72LaTVtYmtRzzn3zIIXMfw9tnGtduENPXCDuONlPlfYrFR+bpQfcI4uOYJUmcPxJ+4/DUh9L3mpbrXnyd/nx3LNW5iA8Tj1jCEn3I6LfkkXOTNAaFwr/nARy9uySk4AiWe5KGz8vmUhwV/V1QUfXY+2qs8o1M33xBLjUcJqzjs7clmZRE029Nwd5CXwDak5I9N9h0WRK7mW0mRa0wT/XfFW46aUmW3eyIH/qqj2FX5KmLfb794v1JapeUezRVshT9kj5UDgMIgJLPL+TvDScZlcy6fb1CF8iygRSN3TDYMNpjt0FeNJ3qWIjn2e0jTYefgjAZNn9qOA35+uJNOHuHDXTTaVxyXLrcEfNCodwMPC/yZ0nZxanOrA3mPlgsyHsJ4UqFTbgZkovMy13QTAKfbX2X+b7TYyEkx9RK94E1Efk3dt9l66SVAELfHsqMQ/a5nERFDnRjsS62RheMvHBwl59W3iol2hqHMNCsNhfhzxtsxtuhfkqUiM7O+XJrud6Ba3eaYvL4Vz++aY1bF+zkHKByAnJW7sJ90uhWyyziQbwmpU4N8T7C6LJvQJlrL6M2YaUFAgDQ0o4poxayrN2pILsF6usz7H3l7hGfnWy91GIgexMtnW4LU=",
+      "encPayload": "8iWXGjf6sYonlR/PUAGazw4DmcYj/C9UuifR73TkEScxuga/XjMAt/kGCelxhL+xVcIxu8vsL4RenS25AukM2yWnCAzvraaTHHYdV7CLTeYbcMqk9Kok9ohONAuWnGB9X2VckBruU+zK1lZcvX8WwF2pjVDsmLj2iGgFP51pOz7NBbF71hKn9i6rdRTRHDfzf9H0MLYnTVMo+D77N/n2/4s6B2bFF321sMZ+t/j9GOmY+FYmpaWV7AaCijYJCVGC4gOXMSu6cD9My6/Y7Z05kq6OLQosyPzshyuciWk5DlytlubkMw/U943sxn/z/VOxFKVkWG9zG4Y9U0ynaqGb9PL3xoByVyAjBwi8AC7zi2uytoytT72bu0tGvYC4TJokEpI9as7GdK1A8BuZ1pw/juxgU0OOazdlZg1Z9BCkp3BuS4eidoOPoxagu+XyK9uLRtrOaLvhMOGyh+HhwlAvQ8qDVWqM+eYA1xjqB/BIBp2yoNWHJFQE9AR7GbNdCuqoL9uwbpWENpkKOls6b0lwnPYP/l6Z1DAnqsb0YVtfBgajf34Q9fO6PQ5PWjiBUP5EljFGS5h7SEPoZe03yBg8kV8jnuBHIgtoWnwlm7QwYZMM0gJHRFfbCx0KxoMDqjrSHA+z3SaJ1EWxTFNHlskgoUhJv4YvAz2FE0KT1MPFhaig740EGSKJkWVth9240pFoOdTvv88kVE0Byt4wp8HS+5ppX8N/wFMe4CA8YRzscFyli0XeqfXlsANFAgTCABmOtMe68AESz8y/MzAz4mYx7ky7i5QAHX5frMddr61lyiNL9Zkj7YCQ6q/hKwhQtqEF8cTd7LfmFec6XtLiCPTYLCBYmLk3TZX/klZjo09EsyqLbufGE4/u87ViXmT5cQsF8BmE/sFiWt/qY6yfZYIqU5eB+tQ=",
       "isPreGameRedacted": true
     }
   ],
@@ -850,7 +848,7 @@
       "alertedAt": "2026-12-03T19:48:57.981435+00:00",
       "status": "PENDING",
       "auditHash": "a7b4dd1d1288",
-      "encPayload": "aFZIOaeVc8an9nXEgrsvJtUYv+HZ8YkoXZqWhdMAYtCnUUtRh9j3aVTnWvv2UZKeqVYa+RiZ548CUC6mbBzTqigxtI2iBgVxeDUKJVKPS1LeqKbd3iViL9RF+XjuAmaqC7hRwStZpE8kPhjtVHPX3WmjciQTmpyptcKEl48ojOEnHD2w6BXPZWtHEB9G8iZPYQZYTypIJfCI5xFtogLLPdOOec3ol81VKtb5jMJuFzujZPYAT3htnuEVKQHEgdkyNaQ6/yPduebk7k2CxXhVDr6QpEQOrGNO8pgCeJdXK6Do27t6oKd6FMaC9aBG",
+      "encPayload": "h8Eu2SH5mead7WwQl4IaNOuBc5KWcXhdEeOmU/w8+REzT1HN5IXwQ/7LEtmGcOM5ndOsp4OD4AFdlOk5TPTMW6S/tJuvmhBdwWT1VrgBATFiZvb12XvC11qrCJzlJdNL4UMkVntcV67NW1AgoD1ozQqCokQo1itMJXado1AYH/3KvOIu+jKFutH2RQTzI0mttHLHKikDFAPmNfbiu3Y40sxDyptmi64wSwshBI1HjZob1pbAix5XkpBHLOE8WMB3cFS2ARw9pGfhFWe4x6C4e5OB6ZXt0QN9kcMM9y8LTYySpQfHZDiTTyG8bxWb",
       "isPreGameRedacted": true
     },
     {
@@ -1022,18 +1020,18 @@
       "clvBadge": "",
       "ticketGuidance": "",
       "auditHash": "4719aa3a14a1",
-      "encPayload": "vXTzCfvSLXWOY3HcSb2eDcUMnlHZ7ZAhLCxq+CzVDMWNagUfkX29bdFFh2ttXAuNyPCKAvci7TyMEEFGZuJOeQ2ONGMW2pLLA4FhEoKZahPKxedduQrrbQ1zCZQkyG35sEr1gEAC5c4wbwFCTKQYMLyzxkZx4MuahPDtcauv2DaV7Rg6bIRbg7ZlV605T53XmvvfOjJjCXur4e9YCh8A96o/3Ju22JremDD0rb5DqRJaKElsnZfZVA644VQkuvUerHPmQuvp4J5sqyia09MxOoEPgwd+MxSsc3sua1gVlOvB+0qBTR52KI5Iy1Wj+H7P4CzRv9SVICFwte3UDQDnpyGxndv62YFn2qTUkND9L7a/B7gJ38iBLNYDlhwd5gzx50ZjBlr50l+pb3pxsRO3Kb4rWb6qKJlkPi/vjvZ1nHfvHZK/aHfcWiIBL8Km0ayezkAP8R1rth7psAlzE7gXob90lOZDKuQtHN8KfI7g+fiur75YVs7j6x19h2AH0s841gzS9a1QWG2+kq71rxaGRHhuKKhdwjpLlvgEPcRkYljWpSs4fAkKeQLnSFh8k9IfYe6BrvEmrDK2gVyXF3NnCD/fKpW4irEmNIFlAO+MGktBLw3kc3XUsg2e+uvyBBZR9phU1JMtk0GrWrQuZc+glKviX0KfBACedDqmsmZlKn+JxAelyacQ4NwcOTdRo/qu0ob+Nftyt/v373jsKl1TsQLDbUgXFHhi5oLgYBW3n/C4hP+HXShaqWPgpdPc+D73haY1WkSFDQ0lBD7cZQpcdgEeRlSV9YIsuMQh5nqL0E6EN+sytZKGt5bbwn+w7bnLi6gWG6DCEHrHVRhYbEc97TaSXizZortc6bgoeedIEDe74t7BSLYrt96aopAppQ76k6RSQTBv1jWpvWROr1scV+APWsU=",
+      "encPayload": "Y9OuMq4pNM/sIbGFXOh/dsRgqSdAcvdnHAfUH/SalGTmJojgMcwCPu7kQ+EtsDuRm0FYlNowclb+mjv3pSmA12BH1S/rJt7BGAo01OrL3zuy4zHUfGxmzPCmXQb+pn/O5CcOIRAWX+GVThhE3i/Kac9mDFf+45kU1BCXJr2nilxk+3oNSU2w5XCw0/bWPmOvl7IczhxI8WjtezIUMsUOG+bzPDg0ZFv+gDUkmJ+CZSFHiwREjbFyhYmlRdAVmKTf+A9pCFx3JkhePrKyQlSnoTnoN07lb05D9+1mPFdqyw4EwlBh9J3N+93Qe1iJQe0ztZyIT8Nrob3e4RGjpQoyyeus2eoH7qnYtuEYkBHA9zinRyE7LyzU9vFuR2+D7ALzFJVsSj1/URC8trFtiOsckPkL/qoqSu9UbLDwWfNCZOxlApIhnYnC71EG1jj4rxFgKD7aNDHi6N3MBAVSqdU+I+Bww4XzaTFJ9CXzREgVx0kNpMB6i9kxmpknXasp1TV4JOpEzLxSuXBm61Cojg4nxSh3VytsNIY2N3ezLShOHPxqqLs7OjQZ6hFMszLQfJz50ulVJn99v7wOMTVMDawo+CK2i/A5tm3LOW0EThrcxuDBeaXTjFwXDxtvkwG7Y/MFG7GEuFJli/IBXahTIxsTYqdniei1i2g2p0C9j8Njb9pNBJ4mfPSszzJqqVD3yeN62tCyCY7pD0+VzZKM4C6HP33q0zIJQu8WJ9yO/2qc7USvnjrueAmreEsCyvd/TMfJqTuMyYCn2YMsJ4WVqQJ3/9p8sI5KkArAHZ3y78KxwZvUBPhp0HpVwXgcWTTHDRQYP+c9ZtqhrgUbXDISIdpFLHOzvpNo4u2GLEne990dCU351iqmoad5379dwcLlPa8ceSGBQZHnAkaixQ+rXB2eLtDuS0I=",
       "isPreGameRedacted": true
     },
     {
-      "signalKey": "redacted-f2dac6a52a26",
+      "signalKey": "nhl-nj-ott-2026-12-03::TEAM::Senators",
       "sport": "NHL",
-      "eventSlug": "redacted-2026-12-03",
-      "eventTitle": "Unblurs After Opening Quarter / Period / Half",
+      "eventSlug": "nhl-nj-ott-2026-12-03",
+      "eventTitle": "Devils vs. Senators",
       "family": "TEAM",
-      "side": "Blurred",
-      "pickLabel": "Blurred Signal",
-      "primaryTitle": "Blurred Signal",
+      "side": "Senators",
+      "pickLabel": "Senators (-1.5)",
+      "primaryTitle": "Spread: Senators (-1.5)",
       "tier": 0,
       "tierLabel": "Multi-Sharp Alignment",
       "recommendedUnits": 1.0,
@@ -1064,17 +1062,15 @@
       "unitSizeDollars": 25.0,
       "dollarPnl": 0.0,
       "maxBuyProb": 0.3873,
-      "playableUpTo": "Blurred",
+      "playableUpTo": "Playable to -1.5 (+124 / 43\u00a2)",
       "lineMoved": true,
       "clvCents": 7.5,
       "clvFavor": true,
       "ticketAction": "STRONG_KEEP_CLV",
-      "ticketVerdictLabel": "",
-      "clvBadge": "",
-      "ticketGuidance": "",
-      "auditHash": "f2dac6a52a26",
-      "encPayload": "lQLjmwpgWggtmw6qnKDx1NBUUCMw/GfmJwj4aURHUP+cOS+unyE4PWYfD/tgFSpFL+HLIMs4AmM/2vh/eN5MYKsm4HVX8sx0T5zSsoi8f0XpqSfomzTGLbLgdcnCJyrtZK6l58dQNuxHjygN+Q7FKGyKZH9TjjRyJB0Ck0kBPon2xbOcfLoyv9F/RNf/EhI5x4td+jC41i2RJDKkNnuc7rSiNntJEcWR1OL0T2DjElrJEh5m6c+dQ6CFoPoU7Q3ogq/wzKPZCybT7Rn/TU/rxu9s1spKMqfopACa9SxzCZu+0DEFcT1iAE2vlf50Ona1Qnroe4My9g7JkwWYbPHY/Y+2yxOQoBuiFrIPaBJ4rOaH8ZTio2BjhxtJFSvxi5D9uEnaMbqTBjINOYNyamLWNH+4+kLTseLKRg2pk/2J9zYeH+EDxTNAeMjq5nceaViqxxCEtLK1m7IGKJTqxE+geKUGEPYgWui/WVQZ8HnoXM58PD6KE8F1F7jKZHCE0QO9ikRQFHaBDIGJsxg9XDCx+ct74gwJm4JnsBveU7JIIqioG8Gz7+BuX0+XNa1sQXZO9i1836Cr1afSKxCSJEhr+Zd7Fkw2dLSuTxsQ1+ROT/Aq04F85QsmNYRx2/hsR2q2KEtug6Fjv12Skn9N/rq8OnM6hznnMn+mL1VTrNk9m8E6zxdTe8O0p/u/xz4myTZfYC8c7miWaHmrRIdYx9mwJnAN2+pLSUrJ0CharRjv7BAHycKvxbUg4Fbi/ywK6fSwZudsdR6AWuqJgdwRCPAZiiTq89hSWawb3y4bnO3mACbkcYcTz0ua2xjthv0yqD+Cn7wCrcKecR+h8qdQ90vRJ0VjtstYiEfctdVMpLDs9Fe0BkNwU7I=",
-      "isPreGameRedacted": true
+      "ticketVerdictLabel": "\u26a1 +7.5\u00a2 CLV In Favor \u00b7 STRONG KEEP (Pass Late Entry)",
+      "clvBadge": "\u26a1 +7.5\u00a2 CLV (34\u00a2 \u2192 42\u00a2)",
+      "ticketGuidance": "Best Spot to Keep Your Ticket (+7.5\u00a2 CLV): Market steamed heavily in our favor (34\u00a2 \u2192 42\u00a2) with sharps still aligned. Already in? Keep your ticket \u2014 you beat the closing line! Not yet in? Pass chasing the steamed price.",
+      "auditHash": "f2dac6a52a26"
     },
     {
       "signalKey": "epl-hul-not-2026-12-02::TEAM::Nottingham Forest FC",
