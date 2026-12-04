@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-04T02:32:44.503275+00:00",
+  "updatedAt": "2026-12-04T02:35:37.341719+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -21,8 +21,8 @@
   "overall": {
     "wins": 40,
     "losses": 25,
-    "pending": 1,
-    "total": 66,
+    "pending": 2,
+    "total": 67,
     "units": 4.33,
     "unitSizeDollars": 25.0,
     "dollarPnl": 108.25
@@ -40,8 +40,8 @@
     "NBA": {
       "wins": 9,
       "losses": 10,
-      "pending": 0,
-      "total": 19,
+      "pending": 1,
+      "total": 20,
       "units": -4.78,
       "unitSizeDollars": 25.0,
       "dollarPnl": -119.5
@@ -104,14 +104,23 @@
   "liveOverall": {
     "wins": 0,
     "losses": 0,
-    "pending": 1,
-    "total": 1,
+    "pending": 2,
+    "total": 2,
     "winRatePct": 0.0,
     "units": 0.0,
     "unitSizeDollars": 25.0,
     "dollarPnl": 0.0
   },
   "liveBySport": {
+    "NBA": {
+      "wins": 0,
+      "losses": 0,
+      "pending": 1,
+      "total": 1,
+      "units": 0.0,
+      "unitSizeDollars": 25.0,
+      "dollarPnl": 0.0
+    },
     "NFL": {
       "wins": 0,
       "losses": 0,
@@ -137,25 +146,25 @@
       "nAligned": 2,
       "totalStake": 31860.07,
       "avgEntry": 0.5586,
-      "curPrice": 0.575,
+      "curPrice": 0.545,
       "convictionPct": 92.0,
-      "startEt": "LIVE \u00b7 2:00 - 2nd (LAR 7, KC 6)",
+      "startEt": "LIVE \u00b7 1:19 - 2nd (LAR 7, KC 6)",
       "gameStartUtc": "2026-12-04T01:15:00Z",
       "gameDateEt": "2026-12-03",
       "alignedNames": [],
       "whaleDetails": [],
       "exitWarned": false,
       "isLivePlay": true,
-      "liveClock": "2:00 - 2nd",
+      "liveClock": "1:19 - 2nd",
       "liveScore": "",
       "isIntermission": false,
-      "minsAfterStart": 76.7,
+      "minsAfterStart": 79.2,
       "alertedAt": "2026-12-04T02:29:40.592793+00:00",
       "fanduelOdds": "-141",
       "fanduelOddsInt": -141,
       "bestBook": "Polymarket Live",
-      "bestBookOdds": "-135",
-      "polyOdds": "-135",
+      "bestBookOdds": "-120",
+      "polyOdds": "-120",
       "steamEdgePct": 0.0,
       "polySavesVigPct": 0.0,
       "recommendedUnits": 2.0,
@@ -169,18 +178,130 @@
       "maxBuyProb": 0.6036,
       "playableUpTo": "Blurred",
       "lineMoved": false,
-      "clvCents": 1.6,
-      "clvFavor": true,
+      "clvCents": -1.4,
+      "clvFavor": false,
       "ticketAction": "ACTIONABLE_NOW",
       "ticketVerdictLabel": "",
       "clvBadge": "",
       "ticketGuidance": "",
       "auditHash": "71f1e762ca61",
-      "encPayload": "OgY/rDctwEskoGaR9RPXXmonq3fhDe3CWeiBGPYNiGPamRluesnKU7ndxPh9cuWul58DsUgw9EvaLGZI2cPB2XhpOe38MMxj4LiDmtniuGD7biW7dLGjmW4/RjIaF7E9YGbKnpoFswkhdJDb/Sud0Y9aFx6mjdKcleHb615Vu2QfZ/093U8aMYYk66MQ1BAIpTjpyfzqo8A6w7CAu2luQkDbXB3g3BJSuyhYB0qOzpPFzcDMQB16QgXCs81vYdGp6bFXsQopfqYZFFTmyRQRRx6F0uQ2ujNG/lLc/GTZCTJDhQyEe7mP5qRg8fhGJGCAp1h13WkpNOhb3F9ozws5cHolGRieaR5rSCXxPOg3taifQFURVfQJtpDYzRaJVIVhju/qwUc96JxIYdOQAHEgSN03aoP5LmsfCK7VKVRgaa06h669fTr0ZuiTwonFJg04wjA8rnbWjBYrmW1kG5+hRNqYSYUY6oWBxdJaaYgp8kyKu7QehrTv0BWJ5wT7fB2Vj2gkg/B0YFQxjSozp6b4Lfi6VCAP1cH4qk2tCwddNOoL",
+      "encPayload": "szODeaCOLBD7WtY5DAvRjhOfy8iWKtzcqy8C0M5MDVR+8Mtp1uRfaamHfQ1CTbUdpO1tp1WYS/TXtCxZZ7hKrq9C7v3NI4LuA3x1Y+IGsRTko2Slj6D2qoIgP8sTlHG8TyVRZF3VQ0oCWMSvi7ID/EZ+m50JNnaG7raBqx1QDdNAzVAqCjQ+Nd3JcfbStzgXHLQ7QdvTI4o9BObRBYd88I2y0I85Mc02HC04TmRD0bK9C+iyQC8c+0xjMSHtIUWe5Dn3JmQw/9R/wRj41sMx4u3vV8J4CWfmbHFRduf6dNvrfU4u4M7xBbfriGJYgviPahrH9auj+3NVoYWhjAnvMsh8522T+E3VFF5bhceY65wmHgkNbbfmTh/ZtK/QwP1irVtEwuw/320Zv78h19q9qKdhplJXBVc6i4a9tMJoLmIzDZEv7fwg+nr7vxwABTiUTfuK9OVWs7lJEFjppVKL1zNtr5zu0Sjz6vRJVA3SvrLptFLDPphXAA==",
+      "isPreGameRedacted": true
+    },
+    {
+      "signalKey": "redacted-67e84090ba13",
+      "sport": "NBA",
+      "eventSlug": "redacted-2026-12-03",
+      "eventTitle": "Unblurs 30m After Live Alert",
+      "family": "LIVE_TEAM",
+      "side": "Blurred",
+      "pickLabel": "Blurred Live Signal",
+      "primaryTitle": "Blurred Live Signal",
+      "tier": 0,
+      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
+      "nAligned": 2,
+      "totalStake": 28257.12,
+      "avgEntry": 0.5635,
+      "curPrice": 0.5071,
+      "convictionPct": 92.0,
+      "startEt": "LIVE \u00b7 8:46 - 4th (MIA 89, WSH 90)",
+      "gameStartUtc": "2026-12-04T00:30:00Z",
+      "gameDateEt": "2026-12-03",
+      "alignedNames": [],
+      "whaleDetails": [],
+      "exitWarned": false,
+      "isLivePlay": true,
+      "liveClock": "8:46 - 4th",
+      "liveScore": "",
+      "isIntermission": false,
+      "minsAfterStart": 124.2,
+      "alertedAt": "2026-12-04T02:34:16.465786+00:00",
+      "fanduelOdds": "-144",
+      "fanduelOddsInt": -144,
+      "bestBook": "Live Line",
+      "bestBookOdds": "-144",
+      "polyOdds": "-103",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 50.0,
+      "unitSizeDollars": 25.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.6085,
+      "playableUpTo": "Blurred",
+      "lineMoved": false,
+      "clvCents": -5.6,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "",
+      "clvBadge": "",
+      "ticketGuidance": "",
+      "auditHash": "67e84090ba13",
+      "encPayload": "Jmme5H/A5g+mwlZfDdds7qBBwSbTxlQWMMGkLvghQsk/WtOAsuz6j5cgLFHIzbxZwCibnnRoEpHe7P4QHbOpcRxKxBWMH1iBhUTtY18oKgy63ea/TabDBuX+l+T13YRGX3R5+IWaHKgLgt7OehRxMucHnGV59bFqUwy4Us81yNWa6OHrv0DNYO77GF9Nr0RVNSNE2tCl030WSOc6nwagCmpH4qC7MIUvBZ2ApmCmY3f368FfRVzid5CrKodWRz8Ri5ZGqn8dTevEbzg4hAR7BY3DhCZ1SVzeCZ4ASrHLrLLQnZ7sjet4Dd+LZzn+/9wziJInefmM859PchywARwjVklxwxU9ZjbVSmEQLS4okpWBmrob/jZ9pgeCrLIH4Cy/3XOMqkNT4YFML8GTfMOczhV7vhVW1rItMrHZ8cs/Qonrleb1Tut2tYEm1ucm30uW45Z9OoF1wahXEVjQlsOUUgR9BmC0JIhU97w6poN0P9iSMZlh/+d4nvAqZwpvXMqr3D9aNSA=",
       "isPreGameRedacted": true
     }
   ],
   "livePicks": [
+    {
+      "signalKey": "redacted-67e84090ba13",
+      "sport": "NBA",
+      "eventSlug": "redacted-2026-12-03",
+      "eventTitle": "Unblurs 30m After Live Alert",
+      "family": "LIVE_TEAM",
+      "side": "Blurred",
+      "pickLabel": "Blurred Live Signal",
+      "primaryTitle": "Blurred Live Signal",
+      "tier": 0,
+      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
+      "nAligned": 2,
+      "totalStake": 28257.12,
+      "avgEntry": 0.5635,
+      "curPrice": 0.5071,
+      "convictionPct": 92.0,
+      "startEt": "LIVE \u00b7 8:46 - 4th (MIA 89, WSH 90)",
+      "gameStartUtc": "2026-12-04T00:30:00Z",
+      "gameDateEt": "2026-12-03",
+      "alignedNames": [],
+      "whaleDetails": [],
+      "exitWarned": false,
+      "isLivePlay": true,
+      "liveClock": "8:46 - 4th",
+      "liveScore": "",
+      "isIntermission": false,
+      "minsAfterStart": 124.2,
+      "alertedAt": "2026-12-04T02:34:16.465786+00:00",
+      "fanduelOdds": "-144",
+      "fanduelOddsInt": -144,
+      "bestBook": "Live Line",
+      "bestBookOdds": "-144",
+      "polyOdds": "-103",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 50.0,
+      "unitSizeDollars": 25.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.6085,
+      "playableUpTo": "Blurred",
+      "lineMoved": false,
+      "clvCents": -5.6,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "",
+      "clvBadge": "",
+      "ticketGuidance": "",
+      "auditHash": "67e84090ba13",
+      "encPayload": "ptRheJxsefKzWBfTcvnZQQZuX1cHb39GMikWSu6kMphYaCHkYUgaJXylF2gLZ/D0DAXs1o/owJdLlMrEsyZibZcSlHrUcSiDrMpAm8sSQslOzHjib0df0CF+bDEoMSWga84Wf+VeF4sc8YN0c5aGZe8DDTTdwjfE1TW1j8FydBTu3t26kZUA0d/SpCLLG7Gayx+iaBKT9N5a10Utd5DoI6AQMiBw2xUBqR+vhyFzW8UhrMGhzI8fg065petVjtlq6odjMY0gXwNYX9qwe79QCZPjWtcV5xSG5Qf0UhikBvf1FyMJajV+TPwi73S9mheAnicC0aFanDVxkypGspIWJk8um5NvS1kwizaQ4So8NKOAa2xOkodacLOHR1FiA5B/X1Es+LO5uQ++8ryMUeAbKIiWN5BIj0tckGXoRiVetVJhjvlhZ89spfDF7rjusF4G1TJwUL1GIWnzifELBFxkYT3pHt7uZJk90Hw+8UQCyxCK6LaLsTMwCupB0ZFM4sRzuU9MbLc=",
+      "isPreGameRedacted": true
+    },
     {
       "signalKey": "redacted-71f1e762ca61",
       "sport": "NFL",
@@ -195,25 +316,25 @@
       "nAligned": 2,
       "totalStake": 31860.07,
       "avgEntry": 0.5586,
-      "curPrice": 0.575,
+      "curPrice": 0.545,
       "convictionPct": 92.0,
-      "startEt": "LIVE \u00b7 2:00 - 2nd (LAR 7, KC 6)",
+      "startEt": "LIVE \u00b7 1:19 - 2nd (LAR 7, KC 6)",
       "gameStartUtc": "2026-12-04T01:15:00Z",
       "gameDateEt": "2026-12-03",
       "alignedNames": [],
       "whaleDetails": [],
       "exitWarned": false,
       "isLivePlay": true,
-      "liveClock": "2:00 - 2nd",
+      "liveClock": "1:19 - 2nd",
       "liveScore": "",
       "isIntermission": false,
-      "minsAfterStart": 76.7,
+      "minsAfterStart": 79.2,
       "alertedAt": "2026-12-04T02:29:40.592793+00:00",
       "fanduelOdds": "-141",
       "fanduelOddsInt": -141,
       "bestBook": "Polymarket Live",
-      "bestBookOdds": "-135",
-      "polyOdds": "-135",
+      "bestBookOdds": "-120",
+      "polyOdds": "-120",
       "steamEdgePct": 0.0,
       "polySavesVigPct": 0.0,
       "recommendedUnits": 2.0,
@@ -227,14 +348,14 @@
       "maxBuyProb": 0.6036,
       "playableUpTo": "Blurred",
       "lineMoved": false,
-      "clvCents": 1.6,
-      "clvFavor": true,
+      "clvCents": -1.4,
+      "clvFavor": false,
       "ticketAction": "ACTIONABLE_NOW",
       "ticketVerdictLabel": "",
       "clvBadge": "",
       "ticketGuidance": "",
       "auditHash": "71f1e762ca61",
-      "encPayload": "1ZYDc7bOiES/qtWDDtUVSXIh/XdCb5IFWmx/5iFa2a3cc3f7Dlnldaqd3XzNurOuIr0IOkpqrjq267U30X0C/QDik9rhhEk4fI6OafCHB/O0hi4IsNeN1bj9Res5SluHIEddNgdIDYkUeigB6kmLMUdzOZgYxNW7LiYuUEP+lr0lhhxZotWh+m1FirO1qCQs+owpXBrMuby9C4d7aHgti2SNSj7Jh8+3maIarh85in9NgCPLFGucsDkYutpto5nqXXyBf27tliM3dectYNJvY7MqcNkgqM6FhR35ww+lHwSRIgnRR1veIi1NrU7AWvwUKf4INpwJBq/k5I+tLBO/YnekbHGWLmHFy2ZsaGlovhgQPuwtkwG3DP3530QlDzk2RqqtMBELFjCEZR1MQaTPFA+cD2hhjCiLTm74kV1lVZTOdhcqOG1twSrUctyhpfa9cnPdFtvEcERfauaE6pBPnDoTFp83V+QBRypLy2lGdTJ0VtX+6gyrXh8s29kxwYStr78QznCGoj1hoCYryMCoRThXgwqCxuAYxPso34wiZgr7",
+      "encPayload": "DKLwFIcSKKE5R0MdV6IEwzNGgnPoClIZ5Jd10XieNrN3s0cFhWThPheZlEYj1UtpSuxXqCVsx9z1A+jqC6DPPqbmUEqUndMgobcmGGEisqunn67JlQyedW4PjyginItwC9YbN+JKaP1KUxEFlqcvZxlWXRsvZA9fKQY/1o6DiMbUUK5r/XNMIIxU5FTG+zsllm+IVXj4YX6VLu2dVPQj4jiGg5yNuP2QKvcJiqjL8VjyenA2q9tDFEtyiiFagHla0yJMWmw6Gc0YwBhkszN5Lt4/BzzLwNX87AgYJtSiDDKJw9D4Mwt+AOyIrfNPacuWdOtmt9DDYJQfPAlRyylU5TVGn+8Kl1egIeVU8AwIibIuIWs+trKQJjHFaFVpv5KvziUzYA3i3DaPLvxjAOEAKUbXFEd2sLiESvc/d3NPfxsRBxFCOCl99TQu7bV4G4i0lo7D0ZnrWLHDAuyAjmO6HjFyVnHDwxTdIndtgFeTRXD7ipParL1pZg==",
       "isPreGameRedacted": true
     }
   ],
@@ -250,6 +371,182 @@
     "note": "53,976-fill Polymarket /v2/activity audit across verified positive-ROI in-play snipers ($10k+ unhedged live entries, excluding tilt accounts)."
   },
   "teams": {
+    "NBA": {
+      "NBA Totals (Over/Under)": {
+        "wins": 1,
+        "losses": 2,
+        "pending": 1,
+        "units": -1.09,
+        "dollarPnl": -27.25,
+        "staked": 102071.83,
+        "winRate": 33.3,
+        "picks": [
+          "Wizards ML (OPEN)",
+          "Over 225.5 (L)",
+          "Under 234.5 (L)",
+          "Under 222.5 (W)"
+        ]
+      },
+      "Kings": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -25.0,
+        "staked": 24911.0,
+        "winRate": 0.0,
+        "picks": [
+          "Kings ML (L)"
+        ]
+      },
+      "Grizzlies": {
+        "wins": 1,
+        "losses": 2,
+        "pending": 0,
+        "units": -3.17,
+        "dollarPnl": -79.25,
+        "staked": 841168.66,
+        "winRate": 33.3,
+        "picks": [
+          "Grizzlies ML (L)",
+          "Grizzlies ML (L)",
+          "Grizzlies ML (W)"
+        ]
+      },
+      "Magic": {
+        "wins": 1,
+        "losses": 1,
+        "pending": 0,
+        "units": 0.04,
+        "dollarPnl": 1.0,
+        "staked": 178098.63,
+        "winRate": 50.0,
+        "picks": [
+          "Magic ML (W)",
+          "Magic (+1.5) (L)"
+        ]
+      },
+      "Trail Blazers": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.93,
+        "dollarPnl": 23.25,
+        "staked": 65827.53,
+        "winRate": 100.0,
+        "picks": [
+          "Trail Blazers (-9.5) (W)"
+        ]
+      },
+      "76ers": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.02,
+        "dollarPnl": 25.5,
+        "staked": 75682.1,
+        "winRate": 100.0,
+        "picks": [
+          "76ers ML (W)"
+        ]
+      },
+      "Jazz": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -25.0,
+        "staked": 203847.46,
+        "winRate": 0.0,
+        "picks": [
+          "Jazz ML (L)"
+        ]
+      },
+      "Spurs": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -25.0,
+        "staked": 119187.22,
+        "winRate": 0.0,
+        "picks": [
+          "Spurs (-9.5) (L)"
+        ]
+      },
+      "Heat": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 1.07,
+        "dollarPnl": 26.75,
+        "staked": 617475.02,
+        "winRate": 100.0,
+        "picks": [
+          "Heat ML (W)"
+        ]
+      },
+      "Pacers": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.62,
+        "dollarPnl": 15.5,
+        "staked": 180440.66,
+        "winRate": 100.0,
+        "picks": [
+          "Pacers ML (W)"
+        ]
+      },
+      "Raptors": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -25.0,
+        "staked": 30519.4,
+        "winRate": 0.0,
+        "picks": [
+          "Raptors ML (L)"
+        ]
+      },
+      "Warriors": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.31,
+        "dollarPnl": 7.75,
+        "staked": 246970.05,
+        "winRate": 100.0,
+        "picks": [
+          "Warriors ML (W)"
+        ]
+      },
+      "Bucks": {
+        "wins": 0,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.0,
+        "dollarPnl": -25.0,
+        "staked": 23000.86,
+        "winRate": 0.0,
+        "picks": [
+          "Bucks (+10.5) (L)"
+        ]
+      },
+      "Hawks": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 0.49,
+        "dollarPnl": 12.25,
+        "staked": 97052.03,
+        "winRate": 100.0,
+        "picks": [
+          "Hawks ML (W)"
+        ]
+      }
+    },
     "NFL": {
       "NFL Totals (Over/Under)": {
         "wins": 2,
@@ -531,181 +828,6 @@
         ]
       }
     },
-    "NBA": {
-      "Kings": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -25.0,
-        "staked": 24911.0,
-        "winRate": 0.0,
-        "picks": [
-          "Kings ML (L)"
-        ]
-      },
-      "NBA Totals (Over/Under)": {
-        "wins": 1,
-        "losses": 2,
-        "pending": 0,
-        "units": -1.09,
-        "dollarPnl": -27.25,
-        "staked": 73814.71,
-        "winRate": 33.3,
-        "picks": [
-          "Over 225.5 (L)",
-          "Under 234.5 (L)",
-          "Under 222.5 (W)"
-        ]
-      },
-      "Grizzlies": {
-        "wins": 1,
-        "losses": 2,
-        "pending": 0,
-        "units": -3.17,
-        "dollarPnl": -79.25,
-        "staked": 841168.66,
-        "winRate": 33.3,
-        "picks": [
-          "Grizzlies ML (L)",
-          "Grizzlies ML (L)",
-          "Grizzlies ML (W)"
-        ]
-      },
-      "Magic": {
-        "wins": 1,
-        "losses": 1,
-        "pending": 0,
-        "units": 0.04,
-        "dollarPnl": 1.0,
-        "staked": 178098.63,
-        "winRate": 50.0,
-        "picks": [
-          "Magic ML (W)",
-          "Magic (+1.5) (L)"
-        ]
-      },
-      "Trail Blazers": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.93,
-        "dollarPnl": 23.25,
-        "staked": 65827.53,
-        "winRate": 100.0,
-        "picks": [
-          "Trail Blazers (-9.5) (W)"
-        ]
-      },
-      "76ers": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.02,
-        "dollarPnl": 25.5,
-        "staked": 75682.1,
-        "winRate": 100.0,
-        "picks": [
-          "76ers ML (W)"
-        ]
-      },
-      "Jazz": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -25.0,
-        "staked": 203847.46,
-        "winRate": 0.0,
-        "picks": [
-          "Jazz ML (L)"
-        ]
-      },
-      "Spurs": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -25.0,
-        "staked": 119187.22,
-        "winRate": 0.0,
-        "picks": [
-          "Spurs (-9.5) (L)"
-        ]
-      },
-      "Heat": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 1.07,
-        "dollarPnl": 26.75,
-        "staked": 617475.02,
-        "winRate": 100.0,
-        "picks": [
-          "Heat ML (W)"
-        ]
-      },
-      "Pacers": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.62,
-        "dollarPnl": 15.5,
-        "staked": 180440.66,
-        "winRate": 100.0,
-        "picks": [
-          "Pacers ML (W)"
-        ]
-      },
-      "Raptors": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -25.0,
-        "staked": 30519.4,
-        "winRate": 0.0,
-        "picks": [
-          "Raptors ML (L)"
-        ]
-      },
-      "Warriors": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.31,
-        "dollarPnl": 7.75,
-        "staked": 246970.05,
-        "winRate": 100.0,
-        "picks": [
-          "Warriors ML (W)"
-        ]
-      },
-      "Bucks": {
-        "wins": 0,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.0,
-        "dollarPnl": -25.0,
-        "staked": 23000.86,
-        "winRate": 0.0,
-        "picks": [
-          "Bucks (+10.5) (L)"
-        ]
-      },
-      "Hawks": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 0.49,
-        "dollarPnl": 12.25,
-        "staked": 97052.03,
-        "winRate": 100.0,
-        "picks": [
-          "Hawks ML (W)"
-        ]
-      }
-    },
     "CFB": {
       "Utah State": {
         "wins": 1,
@@ -892,25 +1014,25 @@
       "nAligned": 2,
       "totalStake": 31860.07,
       "avgEntry": 0.5586,
-      "curPrice": 0.575,
+      "curPrice": 0.545,
       "convictionPct": 92.0,
-      "startEt": "LIVE \u00b7 2:00 - 2nd (LAR 7, KC 6)",
+      "startEt": "LIVE \u00b7 1:19 - 2nd (LAR 7, KC 6)",
       "gameStartUtc": "2026-12-04T01:15:00Z",
       "gameDateEt": "2026-12-03",
       "alignedNames": [],
       "whaleDetails": [],
       "exitWarned": false,
       "isLivePlay": true,
-      "liveClock": "2:00 - 2nd",
+      "liveClock": "1:19 - 2nd",
       "liveScore": "",
       "isIntermission": false,
-      "minsAfterStart": 76.7,
+      "minsAfterStart": 79.2,
       "alertedAt": "2026-12-04T02:29:40.592793+00:00",
       "fanduelOdds": "-141",
       "fanduelOddsInt": -141,
       "bestBook": "Polymarket Live",
-      "bestBookOdds": "-135",
-      "polyOdds": "-135",
+      "bestBookOdds": "-120",
+      "polyOdds": "-120",
       "steamEdgePct": 0.0,
       "polySavesVigPct": 0.0,
       "recommendedUnits": 2.0,
@@ -924,14 +1046,70 @@
       "maxBuyProb": 0.6036,
       "playableUpTo": "Blurred",
       "lineMoved": false,
-      "clvCents": 1.6,
-      "clvFavor": true,
+      "clvCents": -1.4,
+      "clvFavor": false,
       "ticketAction": "ACTIONABLE_NOW",
       "ticketVerdictLabel": "",
       "clvBadge": "",
       "ticketGuidance": "",
       "auditHash": "71f1e762ca61",
-      "encPayload": "1pU6U1/UzsdEqIBOsKkFJXflcd9NQm5Si5lgWrAl/4f3QQeNbYZ+1CPkdexCVm9NoW7eWAfQtf/C7e7QR/asTHmzgn3nbB48FQ+lqaY2L+4Q2LeX61nYRWVA06e7UuWaPsQb9jBBqhmdsMxSlf61PH5j5uLkEzZgH5rX6XjW2cA7sd/Ko+sasanVFYQEN0GQvlqqiqj+af/4WJKe2CY9ZnsT+lN6ImEX1cy5VAB2zm5gGxx97L/IuUmpYCH9uOxeuBysaM0Pqen6wNTgyxpWq50V9n2DpsBoJXNjo43dK1lCf1SVdIjKVPmsww+eQPDhZzK0SI3NQ2XIH5uNVF8hWEKMvdi0/zkd6ebeZlJduIXJPvEKo9ImjVVjspU+yKm7fYuHEpepy4frUI6VuVjhYwrXtpLq6iLLF7RTL2x7D6bMP02EmWxbGEyW/FxjZQK6Ezrbrnkc4K431umgmC5Rv3sj6CHKYLGMn6mEP419dE7W3Ed3LDmIwmzRsiLRl+icTvCTkOskmfZnUdHoYmgc5geKDe6pBgKDQu/DO+snAfqG",
+      "encPayload": "kKBhpfgq6EH3+ngO1m6wC9NIb9ssuCntATo0xcnR81hgjABOb/6RqD/MrdxtXulAVAvUXADhjnhczK64yjNxbGhiIABaN29Z8dwRTNyNF15Zv16K6GJWJ26oWTWaCAkp3J2/by7oOb6eMQ1b6qGrdZ/KODzOLy64pPZkVcO53OJeCJWArC8QFRWzA3hDifMuX6bZt1TTyivA7ieq7KvglM35rqd/zkBdbqSvF/BsJ8yUqr7BWTn2U05Z3G3RXVPA8q77q3EbQg9h3n32wGBYj4hiryK8twbjqYSSJ2S9/y5WCh5MDuXCQ2V7UQ2mPBZUTkW40Mp2b8r0JdCjCTilIrl652IIt7W3MMCTnkpKVaWcg1IYtfAnCDrbqgdastqgnzOuLJWBws3Gvq/sk6DlwfJQLzFyS71skc7Q0W5VbXe8Yj09dcQhJcrEc6CPbL0CfVmoLF6tgO56Zl0xoBUGJ2jplMgEPav/zKRkaJEpn6I+5ocPxMS0oA==",
+      "isPreGameRedacted": true
+    },
+    {
+      "signalKey": "redacted-67e84090ba13",
+      "sport": "NBA",
+      "eventSlug": "redacted-2026-12-03",
+      "eventTitle": "Unblurs 30m After Live Alert",
+      "family": "LIVE_TEAM",
+      "side": "Blurred",
+      "pickLabel": "Blurred Live Signal",
+      "primaryTitle": "Blurred Live Signal",
+      "tier": 0,
+      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
+      "nAligned": 2,
+      "totalStake": 28257.12,
+      "avgEntry": 0.5635,
+      "curPrice": 0.5071,
+      "convictionPct": 92.0,
+      "startEt": "LIVE \u00b7 8:46 - 4th (MIA 89, WSH 90)",
+      "gameStartUtc": "2026-12-04T00:30:00Z",
+      "gameDateEt": "2026-12-03",
+      "alignedNames": [],
+      "whaleDetails": [],
+      "exitWarned": false,
+      "isLivePlay": true,
+      "liveClock": "8:46 - 4th",
+      "liveScore": "",
+      "isIntermission": false,
+      "minsAfterStart": 124.2,
+      "alertedAt": "2026-12-04T02:34:16.465786+00:00",
+      "fanduelOdds": "-144",
+      "fanduelOddsInt": -144,
+      "bestBook": "Live Line",
+      "bestBookOdds": "-144",
+      "polyOdds": "-103",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 50.0,
+      "unitSizeDollars": 25.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.6085,
+      "playableUpTo": "Blurred",
+      "lineMoved": false,
+      "clvCents": -5.6,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "",
+      "clvBadge": "",
+      "ticketGuidance": "",
+      "auditHash": "67e84090ba13",
+      "encPayload": "fNmkZFzcY+efZNjMzqA83U/c+OaqWEjBlfdjGeGb1lvQYZ4CAsU8uKCjQ8hp3zmXGLfRZrdEKMCXbfImeM3NO6S9hdxxz6FYD4ZviDh/8sLLWlNocGAQBGmVIxBMAa+V5zR3ZBc2bAmzhLcO5xoqX7ZxlDe2MyhfGsFsLGsPRD9TVbJ52/T+O6/c7asv1+KyczEudjgfdAm7kC9IGsXn4/qMstYVvKR+3LGCP/++iHYw5MSdHR2HtSaAhNKVOEh3KoFYLUSKFXrem0Vb93rlKWqWqx0r8UQuu/uj758qpIhbHnBkt6sZqbsuPthAA5LSe8W66/75O8W2S58SfLRtwTbSNOzsHKXZ1Pmh2BPPdVHGwBfdS1UJHp48+pitEjtH7FI3GwU8AoPSo6AJQqwm5w6Tsv8+zpv89t0n5eOq+kP8aUwzP0kW5JzD27j8TTbdiZQYD2IeBc0VyXrI/NqZli8yyO2Z3ta2xZFiyMz5zgl9IdH7L2Q5wmO3xkqYCK3r4cz3Syk=",
       "isPreGameRedacted": true
     }
   ],
@@ -1124,6 +1302,62 @@
   ],
   "picks": [
     {
+      "signalKey": "redacted-67e84090ba13",
+      "sport": "NBA",
+      "eventSlug": "redacted-2026-12-03",
+      "eventTitle": "Unblurs 30m After Live Alert",
+      "family": "LIVE_TEAM",
+      "side": "Blurred",
+      "pickLabel": "Blurred Live Signal",
+      "primaryTitle": "Blurred Live Signal",
+      "tier": 0,
+      "tierLabel": "\u26a1 Live Multi-Sharp Sniper (2 Sharps)",
+      "nAligned": 2,
+      "totalStake": 28257.12,
+      "avgEntry": 0.5635,
+      "curPrice": 0.5071,
+      "convictionPct": 92.0,
+      "startEt": "LIVE \u00b7 8:46 - 4th (MIA 89, WSH 90)",
+      "gameStartUtc": "2026-12-04T00:30:00Z",
+      "gameDateEt": "2026-12-03",
+      "alignedNames": [],
+      "whaleDetails": [],
+      "exitWarned": false,
+      "isLivePlay": true,
+      "liveClock": "8:46 - 4th",
+      "liveScore": "",
+      "isIntermission": false,
+      "minsAfterStart": 124.2,
+      "alertedAt": "2026-12-04T02:34:16.465786+00:00",
+      "fanduelOdds": "-144",
+      "fanduelOddsInt": -144,
+      "bestBook": "Live Line",
+      "bestBookOdds": "-144",
+      "polyOdds": "-103",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 0.0,
+      "recommendedUnits": 2.0,
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "countsTowardRecord": true,
+      "recommendedDollars": 50.0,
+      "unitSizeDollars": 25.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.6085,
+      "playableUpTo": "Blurred",
+      "lineMoved": false,
+      "clvCents": -5.6,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "",
+      "clvBadge": "",
+      "ticketGuidance": "",
+      "auditHash": "67e84090ba13",
+      "encPayload": "a4lwhRQuNMwJLGlxrG2hl++ySjnKfs7Oewcy3is6tu9sYcW4lrJJVtTbtwEivYSPHw62mgWODM9tZuX57TsDNIMB4pUkZ5JQYdp0icQZ6HEypvvaMKI6JiYFSyeuKepzQXWKxZpwc3glTI3J1qtY9vVJWYUOvafLPXyCrJeRwrr2fuH2i6PjeDa+RSH5QnwQcDgsqLqRmBlCnOjtqkX64341VQBN52+SQQm5Cw5Z0cwlf/erpAoI+rkmsAQRAX1ndKaK6dJ45GfzPlurIW0Bm86ydk/b6EGJhhOTGTVcESJgPdTBCg4R8sFVFIP4vN5DdJ27/9wn3UtOapFKl1ciRYWeOS2AvIKvFmIMntnUHzh2tY5lYfry7sKdV0vsxAIcnrvkGvIkFtaKTIyUouJ47lDbLtaYdx+TriHlDwDb11ZdyxcxFr44iKHIABhdzSp8yBXWKFyQCWWMg8llSqsEra5cA3u5RoXQXX6WDYir5lI8AjS7cG/3Jt+tc382+BXODgY3FzM=",
+      "isPreGameRedacted": true
+    },
+    {
       "signalKey": "redacted-71f1e762ca61",
       "sport": "NFL",
       "eventSlug": "redacted-2026-12-04",
@@ -1137,25 +1371,25 @@
       "nAligned": 2,
       "totalStake": 31860.07,
       "avgEntry": 0.5586,
-      "curPrice": 0.575,
+      "curPrice": 0.545,
       "convictionPct": 92.0,
-      "startEt": "LIVE \u00b7 2:00 - 2nd (LAR 7, KC 6)",
+      "startEt": "LIVE \u00b7 1:19 - 2nd (LAR 7, KC 6)",
       "gameStartUtc": "2026-12-04T01:15:00Z",
       "gameDateEt": "2026-12-03",
       "alignedNames": [],
       "whaleDetails": [],
       "exitWarned": false,
       "isLivePlay": true,
-      "liveClock": "2:00 - 2nd",
+      "liveClock": "1:19 - 2nd",
       "liveScore": "",
       "isIntermission": false,
-      "minsAfterStart": 76.7,
+      "minsAfterStart": 79.2,
       "alertedAt": "2026-12-04T02:29:40.592793+00:00",
       "fanduelOdds": "-141",
       "fanduelOddsInt": -141,
       "bestBook": "Polymarket Live",
-      "bestBookOdds": "-135",
-      "polyOdds": "-135",
+      "bestBookOdds": "-120",
+      "polyOdds": "-120",
       "steamEdgePct": 0.0,
       "polySavesVigPct": 0.0,
       "recommendedUnits": 2.0,
@@ -1169,14 +1403,14 @@
       "maxBuyProb": 0.6036,
       "playableUpTo": "Blurred",
       "lineMoved": false,
-      "clvCents": 1.6,
-      "clvFavor": true,
+      "clvCents": -1.4,
+      "clvFavor": false,
       "ticketAction": "ACTIONABLE_NOW",
       "ticketVerdictLabel": "",
       "clvBadge": "",
       "ticketGuidance": "",
       "auditHash": "71f1e762ca61",
-      "encPayload": "euvPnadJMbqPL+Osek034iZ2FYXkR6wbvwfbX0QsSN54JqI2046r1wxl3jesSaLqK7j2araewggXLotiXCgU2pEC7G94ojn7L0DbBHLIWIhL6DfWXAQjKW4ke65t1lblU7Il8kOpekUeBbHZpDrxPX2SBAEF9a8gNfxSWvv9IKQ+csW07m9p5XJEqA+8kTQlGlCOBwDTAvfqjG0rIONVDTkGoPBlBKxiIca9WwhjuZkPrzTf/eTCAxTUqgDKzGLN7RgP3CkXyTVTvJtIdpUovY75zECar78MQsEyf+LXGt/+2FETGp/5HPte+9WYrZ8LUGfyUoKpJ24kX08MldZfTFQGX7ULoB/4jMGNMaPP102P+UT/SWpci44ao9yBKbfysv6iBbjqeGwaJxjZebgMu5Olv8843IGeCLuNKLfWF3SuG8n1S+E7PWvbbtU5eqISpOywQDU6zvRHuq3PwU9SevSB9Gs3100WcjWUi9SuOnnaHI2MMDMYtTccVyFJzs7TP5KhC/CxtzDnc6c5CmiROmS6odJ/3+1iwiVNdcky4mN5",
+      "encPayload": "FhMLPEcgNWlx31jHLW5TqpzFc1/fpItLHEXC7ovyPCAkO718fOBLEOk1+n80xgpSMLRmyF8cyURhi2w8fGuGogyIQ49wCxD9gNAi+3vJj0hrQbLcf8QjgJflq4ATMG35/CXfY5PEwZbUPaxn4LnGaWFKQadWL0wskCy5UnIUvF1VuY4U//tK6G08Mg0Gg/O5AoFic6snr5xanZS56q1tVbrbFsBHhxgbbaVJ2G84BTDjEElWuRMISyxM9CCyrvDXVYkMp3n/amt4/0Zi2CCb9YAtB7Fn/wa02HZ5vNZmfLIDFKfJ4khyi92Um8Iq4u8zxJdjDivJ5+i9qXuxrZAoCanXQ5ihMm+DZvezqiCuhdXazySXb8vgzuA1e8w1j70gFksLiFwizp+/7j768kXPSj8Afg1NXnaqkP9tD4y6QK9fIYXcvpbrx7rb+QPTI4cLRNJVnzmUTJHxWA1cjr+YGB8rJ3YODk9l2kc/4LnpIpySOeh3UCwaNg==",
       "isPreGameRedacted": true
     },
     {
