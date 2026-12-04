@@ -1,5 +1,30 @@
 [
   {
+    "id": "nhl-sig-3c6152c9273d",
+    "sport": "nhl",
+    "market": "moneyline",
+    "title": "Blurred Signal",
+    "selection": "Blurred",
+    "line": "Blurred",
+    "game": "Unblurs After 1st Quarter / Period",
+    "kickoff": "2026-12-06T03:00:00+00:00",
+    "confidence": 62.9,
+    "odds": -113,
+    "impliedProbability": 53.1,
+    "edge": 9.9,
+    "expectedRoi": 18.6,
+    "recommendedUnits": 2.0,
+    "recommendedDollars": 50.0,
+    "rationale": "Subscribe to SharpAlign ($25/month) for instant pre-game access.",
+    "source": "FanDuel \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
+    "updatedAt": "2026-12-04T21:42:06.458195+00:00",
+    "status": "qualified",
+    "playableUpTo": "Blurred",
+    "auditHash": "3c6152c9273d",
+    "encPayload": "Dcr1WB4sj7+/SgqlLEP4mXR8xhLuoH738B06NrnG3DL2PC3CDMvzcgIPhKt08MxTDxXk8KtTOZIhDSxapUk+VaCJUeaqpYL6/uFlAWno5i26fI+/DwWDnN1JZsoARpAunDygXnI3R8mnYfXKk29gi8xx+b5TxRCK1b5xdEGLLCNi3dp9KdUkwIN0Dp+r3GdAeau6QuW1LrrqzDAsH5MhgBOsxir78OhvB8kKZHSEvXfrKi9JfXrsJZNnb1BHv/6cMmDBfRtgk5h6u/CtPSTfD5BdM6kswVbevue+T8GIs8T+wKXjQBdJJ4P5IpNq03TGz2COwm14zubG058hdOr748mfI0xbFMhJh4+8InBjPbuWDk7UahliRk53Gn2AgH2IUMjkfuU8Wv3z3cW3HWFgKP9yEyI+p71bIbYKss5JrG4EKtFVLipEFdRVoo5ZQOuFE+BQMYGpBxxOJCJLSc5vhICaY1qsQTJ1OsXyRSf++B/bXy+g86iwxUJnz0TdJ/fPVF4/2U5OFA4HRhqTgLMofuWiHs2eL5DOqCTCX1WzFBUBpQLG5TKGgW8WY+o5OtbrKR+4+WBkGmFSgcqST5OU55uAg+Ow57KB5MDUzaHKhwlv7eRoqwbzUSopMn9YnwkxrasWKJrxvKCx+GMTU423WP/rGqVsbP1QLEXV7UvsJC4E2FjRvyfPgMk0+6ogdNJRLmBBPoRpYSs86Dn76NGGOgUwiRQhSkHnQjQoT3oCxxHBE573ZFlcJWSzQFwIjFKyId7n7HUSbHpMOyq41xYvtdBR7HRXQjK/PR9Sl53cqNCcCQebKypbW/xVtHWRXKtW5ig9PtN7spHNFgrUoI37hvu0JCWId3ASkoiXhTaX1Z5YYcCBP7S3ekrrc+zP3zLFZX388mJjshR1gwydLn+GybKzm9cYeR8KGc4rXWf8PKrfwspWjB9qSU+cwg0xWBbOA0TcM28FyZZcdWsenSuxQeM4yTu+SHmsGNjZf/YdU747qqloSCUps9XtrprNY2zTfurDbjTjia79kvA8yArIR/062gsEbmdL6h3EX900ieVVsUl2CW3yRNOSdgLI7Vg9ZMDNtd/DwS02fvMzPCdv3VUP93m0jB2rFzs+D+MXmzNuIViIn1aUIoHJF/B2PC6hWnyOpb4oDHCO7LuYrbp3KfK77BVTeGKafgVGLq0eA9WGYyrxTKhUuaZc3CYeSAFS+wvRsctjtqgQqWBq94qwj5GWulkAttM2xRw+hKCQ8lSYgv600A6GvakwcYTCihNI/QETij8m9SNs5qEmkZL19zZ6PCr3mgwPkyOWNBmYXD6Xgx+1PkEdH2BEfoVp+4xmjBrvpcw=",
+    "isPreGameRedacted": true
+  },
+  {
     "id": "nhl-sig-872c99fff272",
     "sport": "nhl",
     "market": "moneyline",
@@ -17,11 +42,11 @@
     "recommendedDollars": 50.0,
     "rationale": "Subscribe to SharpAlign ($25/month) for instant pre-game access.",
     "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
-    "updatedAt": "2026-12-04T20:45:23.185052+00:00",
+    "updatedAt": "2026-12-04T21:42:06.458195+00:00",
     "status": "qualified",
     "playableUpTo": "Blurred",
     "auditHash": "872c99fff272",
-    "encPayload": "qB5JeWgHpDbSUOrW5EHC6m2eKVicbueM2wWyiH20q7D6HrXK5yqjcdTEiyAuXJksq1XcsKChXa7jRIr8OZOUJ9c4MQTjLjDrMQxqdIrbOGnc1F3RpFzhqKufGe3A6t98z3ZUZFmMr5HqTLkhISdxKqjaDHBIQz9rPRu6cAamfCqLRdjEWqUaVEmyYRj6tM12jW1cNhGAgbZHSw4TFCJ500BypzCmyC6AvcVvWoJwLt4kIpJ6QTGbp79Fbi3QrT8o88IxwSq+CivjyG85hO5c3vLz3ueAEbzBzOhv8R7giauSB7eCSyx7tnzno/kQvEveaXADTCD1xoGUztB3DsaD6GPW35ltOO2bdL2miFzxkI9eZGDSMztJM1NfW6Gh0+xKmrKxWYOudeiS2uwqV5VzgZpYDy/TyjtoiZyJsOpmPm4JDQI+STKD2SJ27mBqdIetTfxLq5sKU4ha6tvUEmXK001ZsfPfLJcwnTjazgiVI9vYCRpabXUAexhfqhckSVATPrM/g65MixFRl97VowQzvo1SzMBQpWmsMMyrHboRWoQxUTHg4Ih8PbeVOrbZNMvDc18q7tb9HeuLmAoBmDlHfnR+wRrEOqns8OQotYnNGdztoEMQUDnVfmhYadIaIyUzQvQfjlKeuNs8yfEQU1sWaNO9SAn1NPJXcBYpFuu+2CSjxOVCfsDo9Kf4G0GsH4AyOowSiJgHQpj4jLazIFL+XwKjcP2F6mH8oj6c98d6VuFyfIEqDc0gGWsMKB7xFYnQ052yMRZtLGfohXQfjqb0HeqAwmhV6ML1F/WnmHovc2kf8xO2u3YPDMriRuPWscptzZORH9pTnLvNqexIWyjBo0vKad965FG6amxiNBDGsDpcvGgqs7ZY5jY5/2zWL+Em7ptV9ZIVvrCXVOjyTaOwI8JgJ2c1opOEiC9xd0PpZgFUbSdRNLL4c2K/LSGbtCZ/90DN0l5n7m1TukNARPCw5WP3nVz4aNttpAeVGjVSguM45X9Qrw0oaGbauuZD8PFPFbpcxEJL7E0pddCSqnaC7qf61emBgc+RG+EMF6PvzhOFecpJk2PXlnuM9I+sn0eHpp9nKuz6MmH+mQGGRQK8CuQPnnmHM6/L8C/njJIPHuQPl46imVxibPpMvx3vlsfUc9aLf+VQIirDdN2/KcoI9V1XDBeZNAKKMssqALZkHrhfV9HqCULwJpMa5WTqi88iCNw7zXciGTPs5MJfBhE+20CowKm73zZUsCHflYB4+p/SyQAeyOko9yL3CQ7y8vOj7Z4xQqaZSAcPrWXzqKV6kqvjowk3GWU=",
+    "encPayload": "X+MEm/Oe6YQJxDnNFfND9NLYWDm16YDnMEG1WRdk8WPiv2PV822G3GUU4Ybrz7wmWYuWxmXBL46YviCPVeMXsHWwTFDj1Qdc92u1rz+8oku0R0EBb6rYEBe2nqFFMHFxIM/zlxHdGXpTo3I6kN8oUCJZK0kQJGBGnH0hxazYzJ4lsydMlbpybCGKFKuOAj+/cs/tgZ1xDHrx49VPVquLFvTLLgUEfUc5a3HAIMstIZz2HzGqTecl0ScdR0NcruICmjTyvxxZzGhbM3UFVUkTiL8NVpuiBjdrUrg8U03eVN2V0Yp/6pwhqhr9mS9yOi4qLE4ZaSV14NA3ACDs/rpgXUKVwDm2dJeaIoIcGTYUpxEtIEP2X3vbk4v3jbf4AgLVV692ppOP2AISvmlYmj0McBstQC2BQuIfYbAZFPNnEEelfiyBVICgsGhquOZy3BM1f1QzU62D6vi44WmOnDRivDZ0P5zidphw3BrmeUyO4dZUG956C3zE/HmjBXgzGcVizMCqC2ttnEzKhSAu/Kp96Epj6FTZPNmPwckarMOOtYNsUpEt0CUZHbfQMbzUyx79qAr3L7BW+fyvI7v9jIve3KWCqgVwJ2lMSn1xnYrlaUw/C4yuHiyCXbYqRtdlVP1cKZpZAHWParMvOxZlMvB2NjFNuZqmx40JAh92sOn9mdKgPK5JMT/PZmtBSAsW0kIbXQi7pHcD8wdikndq159PCc6mEd0QQDTBwWag8nfO5tdpDqxXL+aq2vDPfgkF2O/jVnaGhxgBafmd2vuIdCjUtpNSEzrLjVHGkNLDLbQQAh9im5z9yqegSSb3pgtncMau+p58R3E3c8yw439OFE3TtSTOHLreLNxD/ZiFZkkh09/cg/LK+Apv3ldkqHjXfYOVm3ut9mbrb3gAe69zG5VkbZi8kLeVKQbQW/r7oZx07OKyTV4MsLMqDFAMPVUPX6nbyW0YHUXn6vG8yTwY2aYBJUdRi+0mDY+K/lF3lvwizeaEBPCK12OQ+BPkzpe3P1GxpctP3hlM0mN5HbUZ7hi4PJdstlzIJVTn6IutDge8QnTuYJLirmZLVcTKhKeZT11HaD0vVIK45d2YNc16TIWKQLIr0JHuiDXLKUMxPKNjhf9Is2FIYlTJYrPEgau+BZecGgU64Z1vzbUqRg46X/zeKoYba63InH6urHK1viYL5OgGWTlCzq0sFBpBGmfRixjF3QxIllF1J/Z25ugpZB+JlWFWkOKN/L3FyebcDguAzxXhiqSsInUyJ3ZymHlMuJ9NKXpM4DVk/F3df9jxnkXQXY9T4RdM+aI=",
     "isPreGameRedacted": true
   }
 ]
