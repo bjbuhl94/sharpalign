@@ -1,12 +1,13 @@
 [
   {
-    "id": "nhl-sig-925019581ba0",
+    "id": "nhl-hybrid-2026.1-8f1a45901639-ml-edmonton-oilers",
     "sport": "nhl",
     "market": "moneyline",
-    "title": "Blurred Signal",
-    "selection": "Blurred",
-    "line": "Blurred",
-    "game": "Unblurs After 1st Quarter / Period",
+    "title": "Edmonton Oilers ML",
+    "selection": "Edmonton Oilers ML",
+    "line": "Edmonton Oilers ML",
+    "team": "Edmonton Oilers",
+    "game": "Washington Capitals at Edmonton Oilers",
     "kickoff": "2026-12-04T01:00:00+00:00",
     "confidence": 58.6,
     "odds": -118,
@@ -15,13 +16,13 @@
     "expectedRoi": 8.3,
     "recommendedUnits": 2.0,
     "recommendedDollars": 50.0,
-    "rationale": "Subscribe to SharpAlign ($25/month) for instant pre-game access.",
+    "goalieSummary": "Devon Levi (0.905 reg SV%) vs Logan Thompson (0.885 reg SV%)",
+    "bestLineTelegram": "\ud83c\udfe6 Best Line: DraftKings -118 (beats FanDuel -122)",
+    "rationale": "Best available price at DraftKings (-118 vs FanDuel -122). NHL Hybrid Model (nhl-hybrid-2026.1) using shot-share (SOG% 50.0% vs 50.0%), Bayesian-regressed goalie SV%, schedule fatigue, and PDO regression. Goalies: Devon Levi (0.905 reg SV%) vs Logan Thompson (0.885 reg SV%). Skater availability: Jakob Chychrun Out. Offered odds imply 54.1% vs 58.6% conservative downside estimate (+4.5% edge).",
     "source": "DraftKings \u00b7 NHL Hybrid \u00b7 nhl-hybrid-2026.1",
     "updatedAt": "2026-12-04T00:21:14.576800+00:00",
     "status": "qualified",
-    "playableUpTo": "Blurred",
-    "auditHash": "925019581ba0",
-    "encPayload": "/R9eFnyhPbzLtDjz1UmAP5ky/KsFhFILTPyTvsKkLp2pi39NYN1lUOcABmgnoBc3SKwOCM/c9UDm/++z5RwcQVJ25MHFEY3lfbj/Bgbty/t8IvrP74NVTaB6mFkiljPQze16Ph51X7gXJa+waslA+Ivpnt6/N8TwHvMRYzaW09lwkoJ/Zzt+xMlI/om2+5YGYfnzJWclNrWoY90WR5bkey5x9G8VjpLcLIQFDzKF3zsfuOL6ekOjehlpHlC98wNKQ5rUziAkuGU+wcLRd0EBHEDzgwlpQy4tIr2qFXpu0+0D5YctgQtyaRRBceOXtEPxD5i2x8QN+aaTEJdBlr+liAmGx7LNYJVXLWJuZaqftvoMpyBdbYyMLGWsbHjSn65lFDZQr1Sxb/RA39/wgK5ofW1Qd8CAPBJdKNvAdumDlbtQjtYBxhEGmGjF9xpNZULEfx7G2qcYRMKGKLQhCPQ0YAg7ubaZZrjLNjj6GisCuYObz2Pw7rtgE4ph7VEpZItws4zDXnwuvXWPlcC+hvIICl/2/M6zP8n7gjwQ6LwWhJFYLhdLhj/mLCp2PAHevWPgofVILb24gsnPcm60cXsQRm4Y5FHZAwx9OI46TbPSemBNezvptt6DTwTmrKmj/stFr59JnblUsoNAxgNLaP2y61MBHH8MXohQdYAHr0zNBAdPjgpi9wo/E3kkW99Hf05mI8g5Dpfj7LD7W29XBOj24Rz4X+OUQreLpWfGakeOf7Lf6xxyDyYWZsBycrLuC6pT43OseQVwTDm6knOkA2tZGA6krkSG4POBsMvl58G84HTg/WDyiR/8VmMbEcCHwfhQD+VcaGcT5KCMgQ3C7kde18AFEZH1vPcckaHzZABR/jQOgV4k8Ua8GI0LeWYX7ZWwC7HUKiTOzEhGN18lYkSVtDa0kC7JI2lNuQRhwnWyfRJ0SQ5WAjnoql1Ibv4pjpXPoV1j7VTGvYnzIzS2xXwC+ZrxhNj4jJmhdyIdgQa5HfzmAC9rdZQwO3y3XHid9LSv1fojSD3yKmzlkcScwRUP1leLNkdx9uxPxnXkKzdo6wMZuEBRBkLaA1yypiFuD+MEkNpYeYoR2iUDmy+UFJfwmudokRrClB3Fx6/11X/Gw0lF9dmVbVbLnllIP6zRCTUCRCBIHaFdiRVhwuETFVikrDRbNj/9C9U5T+gZ0QGSgEF4GtkDj0XWucO5B/pTm3h8YO1a5ttqn5yJY3Pr8Ts/I912MkYeSo3sWlNx5B31milfrX7gr9LfPYVhLtMrHAm2MXS+q/OL4DKoNsL0IA==",
-    "isPreGameRedacted": true
+    "playableUpTo": "Playable to -126",
+    "auditHash": "925019581ba0"
   }
 ]
