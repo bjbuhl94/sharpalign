@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-06T11:47:31.368446+00:00",
+  "updatedAt": "2026-12-06T12:30:07.248473+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -21,17 +21,17 @@
   "overall": {
     "wins": 40,
     "losses": 25,
-    "pending": 3,
-    "total": 68,
+    "pending": 4,
+    "total": 69,
     "units": 4.33,
     "unitSizeDollars": 25.0,
     "dollarPnl": 108.25
   },
   "clvStats": {
-    "trackedCount": 45,
+    "trackedCount": 46,
     "beatOrHeldCount": 37,
-    "beatOrHeldPct": 82.2,
-    "avgClvCents": 0.82
+    "beatOrHeldPct": 80.4,
+    "avgClvCents": 0.79
   },
   "summary": {
     "NFL": {
@@ -91,8 +91,8 @@
     "SOCCER": {
       "wins": 3,
       "losses": 2,
-      "pending": 2,
-      "total": 7,
+      "pending": 3,
+      "total": 8,
       "units": -2.5,
       "unitSizeDollars": 25.0,
       "dollarPnl": -62.5
@@ -109,6 +109,18 @@
   },
   "teams": {
     "SOCCER": {
+      "CA Osasuna": {
+        "wins": 0,
+        "losses": 0,
+        "pending": 1,
+        "units": 0.0,
+        "dollarPnl": 0.0,
+        "staked": 220008.14,
+        "winRate": 0.0,
+        "picks": [
+          "CA Osasuna 3-Way ML (OPEN)"
+        ]
+      },
       "SOCCER Totals (Over/Under)": {
         "wins": 2,
         "losses": 1,
@@ -157,7 +169,7 @@
         "pending": 1,
         "units": 0.0,
         "dollarPnl": 0.0,
-        "staked": 85853.61,
+        "staked": 85969.48,
         "winRate": 0.0,
         "picks": [
           "Jaguars (+2.5) (OPEN)"
@@ -809,7 +821,7 @@
       "ticketGuidance": "",
       "shortReason": "",
       "auditHash": "cb68238dbf20",
-      "encPayload": "Uq0GubXjhzWsVTh8r+ZHOFIsyQYQom3HwcCPb8xBx2VrNliw/NjhTwp+/qjGClfD0yV6ZIFXr7ZDmExi5hX93r16MRbPw28Hv2NjV/SSNkiJg9BLuxln1zWdry0wxUF/2YMkrK2uOq3gxv+ErNP2H49kB2Nmgs0PkgCbukYLWGRAsLHUn9S1vPzQ6VwrSNC+xsbt6OPkIoyfUxcQKmv8I9AeU9J21UYL0F50Sjb/b8kPTLxsO9NrkjDaEpvwhs81NcyqKVcX0ErIFiMow8Ihc89I0uGG3x/aDIQWei7SuQ07BAZUlgFs4EM9Z+aN7unlfPVwnWAWRqRdyGbq/U+wxYkR+a+aJimZwZ+1KBKi47UwMGoKvLgrcMzItF0rT0VYCh1oSIQdZhJjReJ22RVaacvVO5YCkPBiHu5Wc4GosgCWeHYML2DbqXA4IryMLmGGDaVhBqNPL8qKjkLn/kE+1ZM3XLpyTGJrFa9wT68mUO+UOynehufl1rpeh+nTUNWPlwkz1jZLc5RyNHhjnGIKFA3K4v2QadokCX7JnLd9U6uRbEdzM61+oAvkQGcDdS1ClGE5KAJXZBIpM1Rm6nrSHIIukf825z2yyhDN6QhyKw7BShgIxmebDsCLIYmbV9bnE/r+SUzfSmqf5dr0++4J3eASH8nVyI24CnrDNzGBZMEr2h5fod9hRq3Llny6NvckHA7ylmI6aDFbqfsYJpCv8iNDnCP7JlZI",
+      "encPayload": "bnBEUXqcieUwwoyUI7liAKdC2dcaW0aJqh6oheWG4sSjZpPLICtc4u0Oy5oFCpR/OCJ/byA6m7RzxSAePdP3BAMiYBD71RtjgVgeWb/NCoEU2iOJzkbxfibQh+9U5H+Z4OHC1zDDkAEe10mr+a2bxx3GByx3AF2hQED3fgveIqITe+hUnyISGjGQ2YAjgoDZ+jF89r2XYyVP5EakJZ6Zkv+JLvi2yh5j0ZdrVDRJ7OQ9WZwR0o6ZRbftgmQzEG8KmKXpp/EaQGV5kvDxaZpt3XYPbY5m2X+8xEIhcqkaFLFhWnHK9L2CtZ8okpkfnSYs+AWz/HHvfK1aejDpl1I1Mk6kjnFyHnwnFs0Zf8ITrecaCSG587Km1sf/rtA1v5gYnmpwgU0M1b4WQFNYMN2fLnqJncdjuVywHxIdgMNOcUqjOEkQfYMu2iCR1OAQq9mL/+1hna7wPUZ5uh6tKY/EsV+6pZMkIVZjSkt+GUwUDrzk9lE+EJYp4p+iq0xtcqUFYpU3spi42GViL54/DIQ7pvzQazLwRVU6ENxxNkE0pfoI1E0uXFYJe58ujkSD6+MxDyVxCN7QLe4bkpiku/n9+q83TQh7wQ65z4MzlRieRV9YsHGSFjN9F69REqIczoHgaGH5lF1y/5K/a1qn+kj0uHli2djnCy3CcB5AtfZwNn7wI7w2f06haxIzMp4+nT7PEsi/v9ZPW/k4ZAXKdJRrRmevMsTLQ+3p",
       "isPreGameRedacted": true
     },
     {
@@ -864,6 +876,58 @@
       "isFreeSample": true
     },
     {
+      "signalKey": "redacted-01f30655e967",
+      "sport": "SOCCER",
+      "eventSlug": "redacted-2026-12-06",
+      "eventTitle": "Unblurs After Opening Quarter / Period / Half",
+      "family": "TEAM",
+      "side": "Blurred",
+      "pickLabel": "Blurred Signal",
+      "primaryTitle": "Blurred Signal",
+      "tier": 0,
+      "tierLabel": "Multi-Sharp Alignment",
+      "recommendedUnits": 3.0,
+      "recommendedDollars": 75.0,
+      "nAligned": 2,
+      "totalStake": 220008.14,
+      "avgEntry": 0.5299,
+      "curPrice": 0.525,
+      "fanduelOdds": "-122",
+      "bestBook": null,
+      "bestBookOdds": null,
+      "polyOdds": "-111",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 2.5,
+      "polyUnitsPnl": null,
+      "convictionPct": 82.0,
+      "startEt": "8:00 AM ET",
+      "alignedNames": [],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "gameStartUtc": "2026-12-06T13:00:00Z",
+      "gameDateEt": "2026-12-06",
+      "kickoff": "2026-12-06T13:00:00Z",
+      "alertedAt": "2026-12-06T12:29:42.458381+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 25.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.5749,
+      "playableUpTo": "Blurred",
+      "lineMoved": false,
+      "clvCents": -0.5,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "",
+      "clvBadge": "",
+      "ticketGuidance": "",
+      "shortReason": "",
+      "auditHash": "01f30655e967",
+      "encPayload": "jQWmmIcvpQH9zvE6Wfl0t1Oz7PMuGAklt7vqn8JfVZqwP4CfnK82kwKap8Ln2uJZSY912d65sos+bZ2eHibr0yNoXn8ZThZlFnSI5PLFuwb0UwiZyfQ7+GocIcXcPkCLl9ZJeeMSo3/Ync78utymxJ4oIjeeFcMvu3gd2rdp5X2+YNhjHY1uwz66wlGnw3u+PouOmiM4srFpVsM+Sah972yXibDOL0OUwKgoIpmCKbSVchxOsUUXKSZbndM6NEjFcZCnjEWZMyEQccnQDCDXJdKP69j1RTiUXIQdkn4q1E/cNCgNG1zALD7a6M24vu3blRYmR4lPxgSqAW91wQUQsVugOc1X4EreHB+zHc/5bCDcGuLsXPRYBNFM8cLrJb2GwUzdHm/z1Tl63BM8mvgOvpp/4p3eqyUA5u2mn00G4j6Th2PeXAnZgz8PM2eg9M+CdQUYLxgYKArEZ/h5KjgA0ZcVKDa6cZsY/Sue+ukmm4Xhpu1RfZlxm2HsLlocHmh5Tt7fnD0QuUDBZjyyoVIeM4hXUDYmdBaSRaQaMkfkxg0lwq5J6m2XDIb2Bavxuo7pyhOwrvbF8vBGvmxL7gNJ01Tp1g75Mejs0s31Hk7JP6YYxrRno3zpofYzZXPXb4XdRbWpA1Dve7R7ypJXT1OlvN0IlacJZaCwlOLB0kPpRf58USCknBlj5Z4MHQXzErBJGtM=",
+      "isPreGameRedacted": true
+    },
+    {
       "signalKey": "redacted-8437694bd6b7",
       "sport": "NFL",
       "eventSlug": "redacted-2026-12-06",
@@ -875,9 +939,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
       "nAligned": 3,
-      "totalStake": 85853.6067,
+      "totalStake": 85969.4813,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.43948918226984635,
+      "curPrice": 0.4394831314923846,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -918,7 +982,7 @@
       "ticketGuidance": "",
       "shortReason": "",
       "auditHash": "8437694bd6b7",
-      "encPayload": "JGkHHBGpryuAOAT7nFoVy7Zwt0iMrbcBl73HXVStgwBSQf7YbR5OmiSkEsPCHJlwHraLk7QSc9UGodxoLSAzs0O/b3BiTRj9e2eUzFHHfqqXJCNFYdArcDDbR2WeGpnyK7PMQ6wiucIya3AOo5Hhxr9sPP+qhladMmys450YhfaqyJ0l222MsU+jn60rzP9rLFQomV7gCAHoRAbMUOFX1FrbfzpXt1dKTAprNIQemCbiOemQZ6v7uXvqAuOlMLyeJxeOy351pepObN1nFhkt/2jbxVfuh097kpBZq04Dr3s/ZNzEJHw6j+XAZHOIqGxtxIr2gs8Wt/m2dBy0Z49CBKsOLJ6+IkCUhRSbNicPFZLynMcH+9QAZOVwUPezi523yhqk1lJeOLm+RNWbSyDa23byCkSgu40XJiaR8tLTb8oUlzCHM0QbVTSagYqSUjD8C1aJHT6nTnCgEH3HswfipwTUEwGaW+62AaLFM2hM5wrcX32jK4q8GcOj+XyuY9U/LvnDalh3MMz8FLRx9rYYS+RbC0U7t6KyhU6kRcW4Hw8GzRpeIzm/srnh+YKw4skT+CF9dQQlScmi/QzVWd87VjgQNWKCBhomLwXJewfkr6ycyhPvPzjH7CSvWvkfpYdL+ZFJle1yDXfJ9DNnA7v9FjANxZYhOldk",
+      "encPayload": "2YMnqxDuR0+b1R1bqcSASSg3GCPXKfBC322l2bkALaM0rvl3nWFr6QO4J0gnjwELIo3g/6ifMNepoxROBBN6bE3wMnBJ/eDjkvNSfgxIOjyaJTKx76pRScCIlyKM7UHjQUTkTYlu3S8GU1jhV6InIUnEnulrZFqAc7v3c3mu/nV7j5cvd3iFhINmSFBxv6aZfOWuz+2rSjM1A0BVcFg9YAFel222ZWOVrnoPEUM/riC/BA4a2s8AqdT0tlQr8w5sa7uQs3wwn/7iXk4zD+XBdoeU/x73FBc6FARBqipZLzeKZOzjjkmYlOM5KFLvrY12u72h2Wr+42A8VZjpi9TWlq5r70DAv/TG0fF+ozqofBewYbyD2GjctrABM3ov2dqrJ1AnWfRKF1LlE7AmLnt0FWaLfYG4iO93YdsfNJ5tKIte9qKJPop3jqKbwLDN4yMkGvnK9cOJ31ezr4ozTodHDdXUVBhtjICNwbPulAGYjosq4FHV4009FRL7/seNBXZCumCu3LPkjgr+7MFVAK5kXWZwisEIYx4k22xH7J19Leh4hyOxsGumNW9rFN4+Mcm286My/+PgCduOId+9bZg7M6+GEVCkjFpDtO6dXsFLfklroF28/ryr8GElqfspa9LSqM2da8MoUMLtGgQGTzERxrS02XDdn1ua",
       "isPreGameRedacted": true
     }
   ],
@@ -1071,6 +1135,58 @@
   ],
   "picks": [
     {
+      "signalKey": "redacted-01f30655e967",
+      "sport": "SOCCER",
+      "eventSlug": "redacted-2026-12-06",
+      "eventTitle": "Unblurs After Opening Quarter / Period / Half",
+      "family": "TEAM",
+      "side": "Blurred",
+      "pickLabel": "Blurred Signal",
+      "primaryTitle": "Blurred Signal",
+      "tier": 0,
+      "tierLabel": "Multi-Sharp Alignment",
+      "recommendedUnits": 3.0,
+      "recommendedDollars": 75.0,
+      "nAligned": 2,
+      "totalStake": 220008.14,
+      "avgEntry": 0.5299,
+      "curPrice": 0.525,
+      "fanduelOdds": "-122",
+      "bestBook": null,
+      "bestBookOdds": null,
+      "polyOdds": "-111",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 2.5,
+      "polyUnitsPnl": null,
+      "convictionPct": 82.0,
+      "startEt": "8:00 AM ET",
+      "alignedNames": [],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "gameStartUtc": "2026-12-06T13:00:00Z",
+      "gameDateEt": "2026-12-06",
+      "kickoff": "2026-12-06T13:00:00Z",
+      "alertedAt": "2026-12-06T12:29:42.458381+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 25.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.5749,
+      "playableUpTo": "Blurred",
+      "lineMoved": false,
+      "clvCents": -0.5,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "",
+      "clvBadge": "",
+      "ticketGuidance": "",
+      "shortReason": "",
+      "auditHash": "01f30655e967",
+      "encPayload": "Am+shTQX9cTFzWinD/tZKTkqHymIEDkuYu/Od3gTyIyJexDqBFhjaapZxFsTTxpyoFmmo2dq5y3occIg6r5TbBV8VpHiNZa0q32B5f/k+yvOYKa48TaWZD/2/VTu6VB4aLv0eWxmgjFWX2uIJ5lsMhVojNNHLeoMWA2KbsVOaXvrH9ohFD2Br2FwrKK3oRbSk7T3DQKYkR9N1lCjDcdfqds4br0Rl8yui9cn30DtHOQD/a2/2ERCC/9bQXzc0OXjATP9KgLOUDVDwPcH+7i0MVe2f0ZWLsrf9eLXqoxYCp13U6Ix9f3jx7lkvI7ly0tIUAyJplSnjH5q4sN4jcJA5B6f/5md6etxEq3VkMNZsI6LshD1Y0e3ylBeJXzjUkf/mpO2CWNeqHPoIQ4rZzVxhfWU37nrFsl72tzLHV9IxcoITcz+limXo4EslFnTjA9AbULjkE06YOVFnN5ybJ4E+KSGaqg2hz36x/X4CmiZ6watiw1GQwyRCSEGyeWIFlQ5v5G+K/W+DeNBqCyUdszQbnCdH9yOnm9q6xUFGgogHu/ukmL8rsnaQu+kwHtx3b2nmVYJeqYr+3ygjvRhOGrXxFiXUG+806VAWAXxyXOM3KtXRCGTDV5yEui3xI3k2uHzFvPb5RPb6zZVPPr21H35VS43UIpXUOpVKSDUKiT5JElMKiZX5ufUGAXOi9xQvZLtBfo=",
+      "isPreGameRedacted": true
+    },
+    {
       "signalKey": "lal-bil-rea-2026-12-06::DOUBLE_CHANCE::Not Real Madrid CF",
       "sport": "SOCCER",
       "eventSlug": "lal-bil-rea-2026-12-06",
@@ -1170,7 +1286,7 @@
       "ticketGuidance": "",
       "shortReason": "",
       "auditHash": "cb68238dbf20",
-      "encPayload": "kmAdsiy2MCxwpXM1ocluNudeeZ8g7QC8qX2IJjrbR+pmmUYOC/nem+CuQfXhQwpEDKNZxW1t2Ky3zzA73+VcaT9HQp/9cFlL5WL05yrcxvfbUkPqTNdqF+WD0oHcs1ZpvqWEW585Hs4NcUdKvdsw9nqfj7QwRGfTfQlnt4tez9I++fIOXSHPf4wz1qJDCC+I9AQ7GfnKrorRri6M68yQCcVL+cXM5GqadAUfi8RNt12Te0Tl+/Y4nj0NPA0QXZwVaCiYljVJ5NhjGpf+99CurJmbz3YLb/NjjqtDfe1W+DwlrWuF8xRRZew4E8zJXyH3QvsQc79Jo66bx1AhUAKUTNX613PNoWBooGcDMDDNNnQntaXQmiVPn2CJxLQ2tV6wORQbp4fov8U1n9oqSf1Fw3/WVWKfcRoA3WwzTIF8ST8zGXZ4+t7JwN9hmwPfsTkBo3H591qBiXfahbyFA4gU2/j+bTetfJTjCNCuHzZ/ssPb0eh/eiYxbQ4EGUdwPXB/UecUaGtbmhXFnD2flBSuCuDA447YvBaVaLG4mBMJEJdTffreEnkO3klLZsNkPylGJDlXUiKyXtzho46EHmA+vk0GivFMF57/YqBGoLo0FTNK6t+PFNyFfRcDloVG5lqSRzbkH0FDdF5tFYJaAC244NvOLw+A7f8hPOLoRNm9zCvq+nSAs0p6EHZd4lpkYR943XO7AjtbhKzXUEYLZ93ULPVA/886uRpf",
+      "encPayload": "uI6INcz8MtI3syUGszXpldYvWfYvTc5+2mvJomF1nZ8Ndl1UdEPjUnMYjqP6i9lmlhR1JOCBiBrKtPFATDXyclhWOEgxZv+4sX0muMosjmMSPmdAqun68i/+I9Hkl+r0HZtg506fe+63OgN9M/0vBZ5e88oD4B4xUw+A4zBXUsOjcmRCiDIKQZCIkRzMV6qijfymAqIE7tllS/Sec4+ToPjLanYd1WCZFlMiPdnOVhGQlrc1beGIumvj5UjxT4lCHAffMJQ1QY5cDa8SHHF2nhauEYSLWPp0KbvH85YfbGQagYvTbmt9CD72vSwOXu6hOE90XNOEth+LEhUDg+PA3b5vXKUIgM3EX1XGAX66PLUxd5Ov32ubQgw55Lv5tBGZIQ7AM4ZSjZMSCoYCu3xZhycGn7OtwrlnMfyeve1PX90PNLdBlUwgtA217UAM96hNNTzYyu1i5biCLIovWol7mkD0tFbdIGLcOfGe5m2o1KMq090ugwEUm/CSE2O6rZgbcDJSdfhFTOEtOUVBpuBUezOdLF/MsVDaInoR/HLzr008GMdokHzrya41Vf+7ixXRY+/lW8lJH7KPPa48sil+Of6Wa5jU703HSeuuA0GGWDiI1+tQNVodcvFwzehaHyQ1YaZCFbcMA8UxMFuHAcwwpTcPovXPEOneviPnenY91gX7LkEgh97ZJKHBh18wJqimS9Axvk9dVREEIdidol8fmj25swy0IT7d",
       "isPreGameRedacted": true
     },
     {
@@ -1185,9 +1301,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
       "nAligned": 3,
-      "totalStake": 85853.6067,
+      "totalStake": 85969.4813,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.43948918226984635,
+      "curPrice": 0.4394831314923846,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -1228,7 +1344,7 @@
       "ticketGuidance": "",
       "shortReason": "",
       "auditHash": "8437694bd6b7",
-      "encPayload": "EMjy+WznF8YSeyVJ86tTIGHiq6xeJK4cu8f58ErGBG7yDRIy8N8ObbVAxLAquvYcYIDsMfW6wOS3gu51EXEHKSyCoPbbdBAQL73ViCm+lZ1C/F4mYh/cgnerNnuHs9pWWbrxuL8iH5gPGlqQeaxXt6AuyrGwqpfXMS95RColvGWN12LAsx53ngIJ1qs6z9XgfdIb1KGPyCC5YndKu/W3c24Eug1sxyzFKcJTbd9WSPZZQ+zUaLuCvZqfPXl1mr7WHLIy5LnsWwFXFIuLV8qqzhZ7DQaVB9iUA0ikOKlMLLyC7fXWd3AovfwLu2iuPIciA2olCzJ9Aqgq7ibqaTNsQ9e45qE2RWQ1q2/Py1JcqIvAvSG2ZeiYkRRPPytldItZm8YDT9GQ0Q7+GKijIl+s9WNyo/IHr8DVqnD3C+yNENqX62tix8eYt426jT2d9LoSBFZ/eQrliM9W+BUf56VhSQ9oT47o8AP6bDVbzQUY2tKaW3z5NIvgmGSeul/1Q4mH7rUeDX4/FGb6osl8SFDYe7DVzoi/IxTIEZiu23yGKTklR0ZpT2N29vV/DYAApQrAICqC8BWu5NwC0X6r7evmW7JAXu6TUIh8KkcV7TicxdKlaew9hJmTY0gmtrIa9jS/UTHBe7Ebsrm5vYWHnLNhSPRWWhy7Ucld",
+      "encPayload": "+6ILT2DBxSRDExvMmKVEaMpUdZmDMo+8P3eTdCED9PAZBWa/hfGPby8SieEjuPd+KtqE4Is/O5jGMEHdm2iXAIH0HME9FyyuPKBCVwjrh+kHxKjfp+GBOqd0yrMGQg62kJVT0uxNB0BRmRAOJBREGbRwHi+Oy+EDzk5RRbhEmneTzEacu0AXbUh+olyWlL9K0LjDkgAsMtDUlKZtugEQ5C9UkgcaED4V3JXIstXpNGxCo5YwdoLq2eM/Aobwv5bNQFN0Ij9rM9xLqnwMk3hHq6MCt/j3dDDd40ymPTR+RmQUVBE/IeD4c16myQTPbQIWFNXpiMg1YjuMpSLISDioFR8eQg/Nrm6cxG1AcwCL5T5iLtxh0ZUfdSItoy+tzhPih49oTPwU1SehlcgmZplZ95Po01Vg3OHriop8uQhmKz+9VShmQyJlLwnFZ1xgUu8KmKlHFWodW/vpoGuhEL1M2jTW7Xf6eQ1p9oGV27qgIGnr7hw8Fz9SedIpqKrTCoTWwX3SDKzA5w8Z3yCGilxlrDdRi4h16+HZgFd9vHEZE9cg/nUYK7Cyt6TC/QXuEz5HVF9hHCx2OP5mMhfezBpEQCIRPRIgjAkBv/YJJzXaIW1K0IOhggJA8BxfjOLbz5zOzrA0oRwWM61RlUMl392ZDbr4VKMowBwu",
       "isPreGameRedacted": true
     },
     {
@@ -4395,7 +4511,7 @@
           }
         ],
         "auditHash": "4aa661600e2f",
-        "encPayload": "2bXI4RyGBGwiWF1LmwcNHOl5eA/tAEjzeNNEvJKebNPaxpnsJH42dtYPsJl60nKYmdsUt4rnh75oaPC66Q1TyNUrltrY+9sts6b4+aN64myol7SlzpXrQA9UP4i+MxmeN6oFLXHd+zANlbhrdXMcQR1DDJTpuQoCIoPB9BiVyBcsE3VJwgAMkNsdB5lp/cG8RBVk77lDGO+K5TzaOkuKiChnCWJnrRYk/+fQgiArZ2d8v/w/5j9IBRbhByrD5ERkJuT/eCsH",
+        "encPayload": "mtQDV9BZBSYRq6Upo+kHequsavDm9xgTruOXm0Aj4MegvmBm1m5qj8fTYyXiO/w7/eq4kpy44Dt8rFBiHmIq2/a2cSK2cEi9PFsXHU1Jm/zsJQQmufJuSx1Bdn4ZX/sm6rsLbWFJu6fYLFDCPenLD1uttPSL4SA25zrHZVaDlnPpuVX5o33vH9lx/dTkYI8V9Mo2IFXFr2hvHLyujHjL4LMyDEw48txnfN70bgj948Sz3tGgvLwkG7rrgb85AGgQ8VN/qofg",
         "isPreGameRedacted": true
       }
     }
