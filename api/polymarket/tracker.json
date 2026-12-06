@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-06T00:42:34.965231+00:00",
+  "updatedAt": "2026-12-06T00:48:20.854832+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -4047,7 +4047,7 @@
           }
         ],
         "auditHash": "4aa661600e2f",
-        "encPayload": "LxPjScqcj5X2suOBLx0bHfZOVos0neoub+avBNptS/ni/h4cz7dr7UMrjUwb59F/Ytj6pTfbysK2d7F9oS65pFT/XOsbF8Nn69Ip/tsU8j4rtI92l+bDrvchhpFCMNFYRySNQHwuoanXjUcbp/14Rdk/vJHbHh8/bG8yknRgKe3dZ8+y55bnyndoQt9rKbUshPFGNn/2xrdwjPh7XD5HaOBqxF8qmWRLSME3u9q/7RWjexxyrGf4buIwYPg2vqk9JVdmTpuP",
+        "encPayload": "hziNKzp6gAd36tFTa6P5Jty495noaZe5OPasMayJvd3+WeAxWMurASAH/sWUPsmKPcj3shKzATViNSnpfkDZDAQmev2Ylad6BU/2yejqT8revCkcvodcXyCSydhrLzOvzBjkqqKC17cb3wD87+nr+8mwne9rSOLFVaOHePhUP9ChSUIekEHfk4vBCPvP8f18mrxH+5s1adQZbq1e7kklUyCEcDcy2XEcaDlJcXvY17hFoQbIn3AdQRtM94eGYSjgJ9tFIKnr",
         "isPreGameRedacted": true
       }
     }
