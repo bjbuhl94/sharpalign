@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-06T14:56:19.732619+00:00",
+  "updatedAt": "2026-12-06T15:12:26.790256+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -156,7 +156,7 @@
         "pending": 1,
         "units": 0.0,
         "dollarPnl": 0.0,
-        "staked": 88528.79,
+        "staked": 88732.97,
         "winRate": 0.0,
         "picks": [
           "Jaguars (+2.5) (OPEN)"
@@ -821,9 +821,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
       "nAligned": 4,
-      "totalStake": 88528.7944,
+      "totalStake": 88732.97409999999,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.43874216390548737,
+      "curPrice": 0.4386244453909271,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -848,8 +848,8 @@
       "status": "PENDING",
       "won": null,
       "unitsPnl": 0.0,
-      "closingProb": 0.4435,
-      "clvCents": 0.3,
+      "closingProb": 0.4433,
+      "clvCents": 0.2,
       "countsTowardRecord": true,
       "recommendedDollars": 25.0,
       "unitSizeDollars": 25.0,
@@ -1077,9 +1077,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
       "nAligned": 4,
-      "totalStake": 88528.7944,
+      "totalStake": 88732.97409999999,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.43874216390548737,
+      "curPrice": 0.4386244453909271,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -1104,8 +1104,8 @@
       "status": "PENDING",
       "won": null,
       "unitsPnl": 0.0,
-      "closingProb": 0.4435,
-      "clvCents": 0.3,
+      "closingProb": 0.4433,
+      "clvCents": 0.2,
       "countsTowardRecord": true,
       "recommendedDollars": 25.0,
       "unitSizeDollars": 25.0,
@@ -4286,7 +4286,7 @@
           }
         ],
         "auditHash": "4aa661600e2f",
-        "encPayload": "5bfiAhIDFFZqSkTz00AztfnglWNx07zXJCnPSRSIMKEleilfGS9P/+VH9AkmSEvfY3ueCEr8fDJRmYfvNll3xUaJx0w4mX99YMoyCNBaUHu+eixijUs4caB5yoyO5tco94x4oALc1yK+PiaudTQG8lKgZHLni0Qvj2DSV+c3uMI+gcWplr8iAAHVm4zj4r5Xl/ySLKiGmka+f3mAxZtdIKstBjMIvsfzWxYio/CWJ+2aFnuizMGAttjJ/UowB3a0XeVX03m6",
+        "encPayload": "MjhbmkGEKBOItMJ9tAjC64q0y0nsSDQfNfAD3gjJC/NSI2OczbExZZkHqabkY6Rzp9scRJ9NM9SrvUmquDQPuQ0BA4s4G2VG5BMs0KMBtfj6sQ45JYukZBzPwJvQmPb6qstZyxQFH/++HoYTj8USP6k9U9dICcxAbW6qLZvirIXlS90MpVWUogsx5ja+oTJOq4IxKAZSZbnwjwPJB/z8YU/yF4wlypQ1dA84TK/R5MgLmAfHqn/EVsd3Cnpwx8VhnqaUz+BP",
         "isPreGameRedacted": true
       }
     }
