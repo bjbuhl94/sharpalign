@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-06T12:37:58.543568+00:00",
+  "updatedAt": "2026-12-06T12:44:48.674462+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -21,17 +21,17 @@
   "overall": {
     "wins": 40,
     "losses": 25,
-    "pending": 1,
-    "total": 66,
+    "pending": 2,
+    "total": 67,
     "units": 4.33,
     "unitSizeDollars": 25.0,
     "dollarPnl": 108.25
   },
   "clvStats": {
-    "trackedCount": 43,
-    "beatOrHeldCount": 36,
-    "beatOrHeldPct": 83.7,
-    "avgClvCents": 0.85
+    "trackedCount": 44,
+    "beatOrHeldCount": 37,
+    "beatOrHeldPct": 84.1,
+    "avgClvCents": 0.84
   },
   "summary": {
     "NFL": {
@@ -91,8 +91,8 @@
     "SOCCER": {
       "wins": 3,
       "losses": 2,
-      "pending": 0,
-      "total": 5,
+      "pending": 1,
+      "total": 6,
       "units": -2.5,
       "unitSizeDollars": 25.0,
       "dollarPnl": -62.5
@@ -108,6 +108,47 @@
     }
   },
   "teams": {
+    "SOCCER": {
+      "CA Osasuna": {
+        "wins": 0,
+        "losses": 0,
+        "pending": 1,
+        "units": 0.0,
+        "dollarPnl": 0.0,
+        "staked": 221484.27,
+        "winRate": 0.0,
+        "picks": [
+          "CA Osasuna 3-Way ML (OPEN)"
+        ]
+      },
+      "Nottingham Forest FC": {
+        "wins": 1,
+        "losses": 1,
+        "pending": 0,
+        "units": -0.64,
+        "dollarPnl": -16.0,
+        "staked": 227349.73,
+        "winRate": 50.0,
+        "picks": [
+          "Nottingham Forest FC 3-Way ML (L)",
+          "Nottingham Forest FC 3-Way ML (W)"
+        ]
+      },
+      "SOCCER Totals (Over/Under)": {
+        "wins": 2,
+        "losses": 1,
+        "pending": 0,
+        "units": -1.86,
+        "dollarPnl": -46.5,
+        "staked": 387744.72,
+        "winRate": 66.7,
+        "picks": [
+          "Double Chance: Leeds United FC or Tie (L)",
+          "Double Chance: Nottingham Forest FC or Tie (W)",
+          "Double Chance: CF Am\u00e9rica or Tie (W)"
+        ]
+      }
+    },
     "NFL": {
       "Jaguars": {
         "wins": 0,
@@ -115,7 +156,7 @@
         "pending": 1,
         "units": 0.0,
         "dollarPnl": 0.0,
-        "staked": 85853.61,
+        "staked": 85969.48,
         "winRate": 0.0,
         "picks": [
           "Jaguars (+2.5) (OPEN)"
@@ -368,35 +409,6 @@
         "winRate": 100.0,
         "picks": [
           "Kraken ML (W)"
-        ]
-      }
-    },
-    "SOCCER": {
-      "Nottingham Forest FC": {
-        "wins": 1,
-        "losses": 1,
-        "pending": 0,
-        "units": -0.64,
-        "dollarPnl": -16.0,
-        "staked": 227349.73,
-        "winRate": 50.0,
-        "picks": [
-          "Nottingham Forest FC 3-Way ML (L)",
-          "Nottingham Forest FC 3-Way ML (W)"
-        ]
-      },
-      "SOCCER Totals (Over/Under)": {
-        "wins": 2,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.86,
-        "dollarPnl": -46.5,
-        "staked": 387744.72,
-        "winRate": 66.7,
-        "picks": [
-          "Double Chance: Leeds United FC or Tie (L)",
-          "Double Chance: Nottingham Forest FC or Tie (W)",
-          "Double Chance: CF Am\u00e9rica or Tie (W)"
         ]
       }
     },
@@ -748,6 +760,58 @@
   },
   "activePicks": [
     {
+      "signalKey": "redacted-01f30655e967",
+      "sport": "SOCCER",
+      "eventSlug": "redacted-2026-12-06",
+      "eventTitle": "Unblurs After Opening Quarter / Period / Half",
+      "family": "TEAM",
+      "side": "Blurred",
+      "pickLabel": "Blurred Signal",
+      "primaryTitle": "Blurred Signal",
+      "tier": 0,
+      "tierLabel": "Multi-Sharp Alignment",
+      "recommendedUnits": 3.0,
+      "recommendedDollars": 75.0,
+      "nAligned": 2,
+      "totalStake": 221484.27,
+      "avgEntry": 0.5299,
+      "curPrice": 0.535,
+      "fanduelOdds": "-122",
+      "bestBook": null,
+      "bestBookOdds": null,
+      "polyOdds": "-111",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 2.5,
+      "polyUnitsPnl": null,
+      "convictionPct": 82.0,
+      "startEt": "8:00 AM ET",
+      "alignedNames": [],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "gameStartUtc": "2026-12-06T13:00:00Z",
+      "gameDateEt": "2026-12-06",
+      "kickoff": "2026-12-06T13:00:00Z",
+      "alertedAt": "2026-12-06T12:29:42.458381+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 25.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.5749,
+      "playableUpTo": "Blurred",
+      "lineMoved": false,
+      "clvCents": 0.5,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "",
+      "clvBadge": "",
+      "ticketGuidance": "",
+      "shortReason": "",
+      "auditHash": "01f30655e967",
+      "encPayload": "jQub9WQBq9LKPrzbTpf8HEWVejmA0hlxJUfx6/DHJHyy1FdMPopSlx3RGXaqkWdSYObED4WVCwfabzAZU8GPUkKAz9Q/VxHtyv+iE1gyFImPxiUl0s53QfglUfP8037Hk7wGOZtPJxW1+6jKhd3yrU77daOcOPkavGnXZiWpChvhOn67gpILlDD47bAw/broQz5vpy547dLVTnL0OEgaivig7i0NVhE1Afo0lRxC8BS1a8PZ2+ZGITQOdZTv+IoHvFSw4UOhKq20xlQGixWkqdxDoUh7eI8ujd0roHLRsSdnXzLu3tUE5oMSCnmExCo2mwFW/1dmZVWgvScCHtCIxy+AXiAd/qHDYk6R+D05H0ZprmUY0+wkVdtlaiuszGCD8YZy6Sk6leegAsHm1LtiWNCv0hFuJkLUXPcKsaH3Q8UaTOntPfekFpBJRxo1Q5Du7S+MON0IeumTZJWjk8fEIavaQe+6kr44T357/6RCQwMIW3Y1gv29S/hmT6QqmywUc+xvtjMOpsgLrONsVak3x3d0h/Xkr8UrgeLBOIPjS7TMaQ8p2X7ERaMKEXAtMwgxSh6ibPj/3xvEUKwKQ/iIPgPCeG+IuhbSxnHFbOyly8aXgT+xuUsryvsZSec4zPprxg4PNu0k+DEcx95h5jdfc0qcUg8ddO0ri/5fbT3fjVhDB6+SwwWCzSw0v39uyD6HikM=",
+      "isPreGameRedacted": true
+    },
+    {
       "signalKey": "nfl-jax-chi-2026-12-06::TEAM::Jaguars",
       "sport": "NFL",
       "eventSlug": "nfl-jax-chi-2026-12-06",
@@ -759,9 +823,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
       "nAligned": 3,
-      "totalStake": 85853.6067,
+      "totalStake": 85969.4813,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.43948918226984635,
+      "curPrice": 0.4394831314923846,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -954,6 +1018,58 @@
   ],
   "picks": [
     {
+      "signalKey": "redacted-01f30655e967",
+      "sport": "SOCCER",
+      "eventSlug": "redacted-2026-12-06",
+      "eventTitle": "Unblurs After Opening Quarter / Period / Half",
+      "family": "TEAM",
+      "side": "Blurred",
+      "pickLabel": "Blurred Signal",
+      "primaryTitle": "Blurred Signal",
+      "tier": 0,
+      "tierLabel": "Multi-Sharp Alignment",
+      "recommendedUnits": 3.0,
+      "recommendedDollars": 75.0,
+      "nAligned": 2,
+      "totalStake": 221484.27,
+      "avgEntry": 0.5299,
+      "curPrice": 0.535,
+      "fanduelOdds": "-122",
+      "bestBook": null,
+      "bestBookOdds": null,
+      "polyOdds": "-111",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 2.5,
+      "polyUnitsPnl": null,
+      "convictionPct": 82.0,
+      "startEt": "8:00 AM ET",
+      "alignedNames": [],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "gameStartUtc": "2026-12-06T13:00:00Z",
+      "gameDateEt": "2026-12-06",
+      "kickoff": "2026-12-06T13:00:00Z",
+      "alertedAt": "2026-12-06T12:29:42.458381+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 25.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.5749,
+      "playableUpTo": "Blurred",
+      "lineMoved": false,
+      "clvCents": 0.5,
+      "clvFavor": false,
+      "ticketAction": "ACTIONABLE_NOW",
+      "ticketVerdictLabel": "",
+      "clvBadge": "",
+      "ticketGuidance": "",
+      "shortReason": "",
+      "auditHash": "01f30655e967",
+      "encPayload": "s/21a+jpqYQ6Gx/N3K8llxu69qLsv8ULTW58PEApXOH6Nb/jSYFddeuwE24XgmVmCw8VQyZlImraJjhe5kHAMJ25QJ1BHrDKl/YIFlUIiznXlFjMsksE0S6cr6i6NDZOhIdSPWWOxLwrL9R5H5emIGv/97ZlSKT8cnzBpVtRHc1eAuLBfuK42BXi2QgBHiyoXSMhfo3V6bIlhGAj677B5evZvqvIjm13PDdQ5n1QeI538alJNBKNCk0WgciRgtWijf3NjSdKR1RGJLk9yZwyEQvL6lF89F+ouVBN4c6DdbEqVlrn0ur9c6rV0f9sDzBBQp4J7gzlG5iiwhSxHIxH10BkAiswrszoT/kpC6JekxW+yZljlJYhvRaJ3uGuwAW+8XDQA1OHPa1kRmmUnBHXUewATSzL86r7ZYhBcRuLS0XEmn+qULj4OGzMQitIz1sbXYKbqXdf/vbeqeHyvKzwVLvmIpy9ICuLrodToxub0vpZdmaHWma9EGuPyMyq2IKT9uPTGCldmGfBVrDygvulPDQtHIMmb69xryANoms1253RCFpEFH40hfRGUjTSRleo/4wrH9e9klOOfwPU6I3P2ILCYEmi05bAhdlGvZrQfkThKMr2hWeF+KA2kUSkbMeLeJK0kGZp5XJqPmor3lIz7/rgfKvYsdLgBW646XTQodx3US47tRXyMozDduApcDzEG/U=",
+      "isPreGameRedacted": true
+    },
+    {
       "signalKey": "nfl-jax-chi-2026-12-06::TEAM::Jaguars",
       "sport": "NFL",
       "eventSlug": "nfl-jax-chi-2026-12-06",
@@ -965,9 +1081,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
       "nAligned": 3,
-      "totalStake": 85853.6067,
+      "totalStake": 85969.4813,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.43948918226984635,
+      "curPrice": 0.4394831314923846,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -4174,7 +4290,7 @@
           }
         ],
         "auditHash": "4aa661600e2f",
-        "encPayload": "NZhgdZwBPiQ7EHpa9VpTMEYbCJGPOgZbDgSRaWfSPujomb//RhtS/ni/5bL0XXyFwUPUCcMZlKU43s0+MzjmB8hzklhfTLGmopgtUlOGJM7V4+f1WlF2Wcva7IbsjgPinBCsBJsnIfxa/ZT/53LYbHxODbHPLf6/XVd4DADypo3qc19UzC1rCUpf8fgiqoQ4gEMZs+NSJodYdYF5pxop0o6gMhP26frO7iBBY4hRQbM+I1nFzMqddyL/z0IMUFMhBIIdxu1o",
+        "encPayload": "kKJ87HEthvDQtir1gcEkVht6iM6xfQG9OZ1+7WbFf4b+E/QVSlba6n2FWxODyyUmmkB14VTbUfXd788EQb4mlV0IqW8/1eP8u1m2H4o4OFfX8pBqaeE48+Mvy+O7gvuWRsDuWYDoVWcEmCZpx7NruP5BMYZl1dH4Yr/pAoRiPeCg6T/wbNY37ke3yO66F4JS+rFapAinayc1rcLNcZuNTFKdQI0yn8Aju2rD5SK481XblwRlGreNVMYv9yVvXzX41YHteSjB",
         "isPreGameRedacted": true
       }
     }
