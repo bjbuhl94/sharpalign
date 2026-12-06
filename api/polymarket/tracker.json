@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-06T00:38:28.786798+00:00",
+  "updatedAt": "2026-12-06T00:42:34.965231+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -26,6 +26,12 @@
     "units": 4.33,
     "unitSizeDollars": 25.0,
     "dollarPnl": 108.25
+  },
+  "clvStats": {
+    "trackedCount": 42,
+    "beatOrHeldCount": 35,
+    "beatOrHeldPct": 83.3,
+    "avgClvCents": 0.87
   },
   "summary": {
     "NFL": {
@@ -918,6 +924,7 @@
       "maxBuyProb": 0.4579,
       "playableUpTo": "Playable to +111 (46\u00a2)",
       "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start.",
       "auditHash": "022703b8e19a"
     },
     {
@@ -965,6 +972,7 @@
       "maxBuyProb": 0.5246,
       "playableUpTo": "Playable to -119 (52\u00a2)",
       "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start.",
       "auditHash": "d03689b60cc1"
     },
     {
@@ -1008,6 +1016,7 @@
       "maxBuyProb": 0.3873,
       "playableUpTo": "Playable to -1.5 (+124 / 43\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($13k staked \u00b7 80% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "e8805bbb78d2"
     },
     {
@@ -1051,6 +1060,7 @@
       "maxBuyProb": 0.5658,
       "playableUpTo": "Playable to -141 (57\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($172k staked \u00b7 83% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "7f38bfa88cd0"
     },
     {
@@ -1094,6 +1104,7 @@
       "maxBuyProb": 0.4264,
       "playableUpTo": "Playable to +127 (43\u00a2)",
       "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($211k staked \u00b7 90% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "d314e31f6bff"
     },
     {
@@ -1139,6 +1150,7 @@
       "maxBuyProb": 0.515,
       "playableUpTo": "Playable to -114 (52\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($25k staked \u00b7 90% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "d03df349ae22"
     },
     {
@@ -1182,6 +1194,7 @@
       "maxBuyProb": 0.6249,
       "playableUpTo": "Playable to -183 (62\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($75k staked \u00b7 84% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "287118125127"
     },
     {
@@ -1225,6 +1238,7 @@
       "maxBuyProb": 0.54,
       "playableUpTo": "Playable to Over 225.5 (-127 / 54\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($21k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "6733be9763f8"
     },
     {
@@ -1269,6 +1283,7 @@
       "maxBuyProb": 0.64,
       "playableUpTo": "Playable to -3.5 (-196 / 64\u00a2)",
       "lineMoved": false,
+      "shortReason": "6 tracked sharp accounts ($585k staked \u00b7 98% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "b99199726e2e"
     },
     {
@@ -1312,6 +1327,7 @@
       "maxBuyProb": 0.4194,
       "playableUpTo": "Playable to +130 (42\u00a2)",
       "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($197k staked \u00b7 98% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "33ea195058db"
     },
     {
@@ -1355,6 +1371,7 @@
       "maxBuyProb": 0.4417,
       "playableUpTo": "Playable to +4.5 (-104 / 49\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($48k staked \u00b7 81% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "bd201484f219"
     },
     {
@@ -1398,6 +1415,7 @@
       "maxBuyProb": 0.5448,
       "playableUpTo": "Playable to -129 (54\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($67k staked \u00b7 80% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "f8b68e99f353"
     },
     {
@@ -1441,6 +1459,7 @@
       "maxBuyProb": 0.5401,
       "playableUpTo": "Playable to +13.5 (-127 / 54\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($61k staked \u00b7 88% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "1899a91e3610"
     },
     {
@@ -1484,6 +1503,7 @@
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
       "lineMoved": false,
+      "shortReason": "4 tracked sharp accounts ($16k staked \u00b7 81% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "5872e88cd9ca"
     },
     {
@@ -1527,6 +1547,7 @@
       "maxBuyProb": 0.6538,
       "playableUpTo": "Playable to -221 (66\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($97k staked \u00b7 96% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "b38d1f247704"
     },
     {
@@ -1570,6 +1591,7 @@
       "maxBuyProb": 0.535,
       "playableUpTo": "Playable to +25.5 (-124 / 54\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($89k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "4b25caa4d36a"
     },
     {
@@ -1613,6 +1635,7 @@
       "maxBuyProb": 0.6242,
       "playableUpTo": "Playable to -9.5 (-183 / 62\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($66k staked \u00b7 90% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "46e493552702"
     },
     {
@@ -1656,6 +1679,7 @@
       "maxBuyProb": 0.5795,
       "playableUpTo": "Playable to -150 (58\u00a2)",
       "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start.",
       "auditHash": "f591a2446daa"
     },
     {
@@ -1699,6 +1723,7 @@
       "maxBuyProb": 0.695,
       "playableUpTo": "Playable to -250 (70\u00a2)",
       "lineMoved": false,
+      "shortReason": "4 tracked sharp accounts ($108k staked \u00b7 88% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "e0cdd622287b"
     },
     {
@@ -1742,6 +1767,7 @@
       "maxBuyProb": 0.4059,
       "playableUpTo": "Playable to +136 (41\u00a2)",
       "lineMoved": false,
+      "shortReason": "Verified sport specialist ($56k unopposed \u00b7 87% conviction) aligned with market value.",
       "auditHash": "c645bf54cdaa"
     },
     {
@@ -1785,6 +1811,7 @@
       "maxBuyProb": 0.5777,
       "playableUpTo": "Playable to -149 (58\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($69k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "82a92d8461e0"
     },
     {
@@ -1828,6 +1855,7 @@
       "maxBuyProb": 0.5649,
       "playableUpTo": "Playable to -141 (56\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($115k staked \u00b7 80% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "c36d80feb4f6"
     },
     {
@@ -1866,6 +1894,7 @@
       "maxBuyProb": 0.5172,
       "playableUpTo": "Playable to -115 (52\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($76k staked \u00b7 90% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "d5f3fca68289"
     },
     {
@@ -1904,6 +1933,7 @@
       "maxBuyProb": 0.5955,
       "playableUpTo": "Playable to -161 (60\u00a2)",
       "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($209k staked \u00b7 94% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "84b0c355df78"
     },
     {
@@ -1942,6 +1972,7 @@
       "maxBuyProb": 0.6384,
       "playableUpTo": "Playable to +1.5 (-195 / 64\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($82k staked \u00b7 87% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "7b0ba075d2a4"
     },
     {
@@ -1985,6 +2016,7 @@
       "maxBuyProb": 0.5539,
       "playableUpTo": "Playable to Under 6.5 (-134 / 55\u00a2)",
       "lineMoved": false,
+      "shortReason": "4 tracked sharp accounts ($36k staked \u00b7 91% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "1b8daa170b16"
     },
     {
@@ -2028,6 +2060,7 @@
       "maxBuyProb": 0.3448,
       "playableUpTo": "Playable to +180 (34\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($21k staked \u00b7 91% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "ba3ab51f2a4a"
     },
     {
@@ -2066,6 +2099,7 @@
       "maxBuyProb": 0.5473,
       "playableUpTo": "Playable to Under 54.5 (-131 / 55\u00a2)",
       "lineMoved": false,
+      "shortReason": "4 tracked sharp accounts ($110k staked \u00b7 96% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "2f0769ae87d4"
     },
     {
@@ -2104,6 +2138,7 @@
       "maxBuyProb": 0.4989,
       "playableUpTo": "Playable to -107 (50\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($204k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "6da93ab2761c"
     },
     {
@@ -2142,6 +2177,7 @@
       "maxBuyProb": 0.5844,
       "playableUpTo": "Playable to -3.5 (-202 / 65\u00a2)",
       "lineMoved": false,
+      "shortReason": "4 tracked sharp accounts ($126k staked \u00b7 92% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "4005e982300d"
     },
     {
@@ -2185,6 +2221,7 @@
       "maxBuyProb": 0.4868,
       "playableUpTo": "Playable to -1.5 (-102 / 49\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($54k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "ce5d6cf5305a"
     },
     {
@@ -2219,6 +2256,7 @@
       "maxBuyProb": 0.4644,
       "playableUpTo": "Playable to +108 (46\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($40k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "7e0606ff26bc"
     },
     {
@@ -2262,6 +2300,7 @@
       "maxBuyProb": 0.5665,
       "playableUpTo": "Playable to -142 (57\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($51k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "58c2e99b2e24"
     },
     {
@@ -2305,6 +2344,7 @@
       "maxBuyProb": 0.5774,
       "playableUpTo": "Playable to +17.5 (-149 / 58\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($17k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "416cf225c50b"
     },
     {
@@ -2348,6 +2388,7 @@
       "maxBuyProb": 0.5484,
       "playableUpTo": "Playable to -131 (55\u00a2)",
       "lineMoved": false,
+      "shortReason": "4 tracked sharp accounts ($19k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "0c6e5f435209"
     },
     {
@@ -2391,6 +2432,7 @@
       "maxBuyProb": 0.521,
       "playableUpTo": "Playable to +2.5 (-117 / 52\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($30k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "3cd9b57b77d1"
     },
     {
@@ -2434,6 +2476,7 @@
       "maxBuyProb": 0.5731,
       "playableUpTo": "Playable to Over 47.5 (-146 / 57\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($30k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "d5607d753cb2"
     },
     {
@@ -2477,6 +2520,7 @@
       "maxBuyProb": 0.5103,
       "playableUpTo": "Playable to +4.5 (-112 / 51\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($118k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "77d285864a95"
     },
     {
@@ -2520,6 +2564,7 @@
       "maxBuyProb": 0.5712,
       "playableUpTo": "Playable to -19.5 (-145 / 57\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($16k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "c32edc74e5f1"
     },
     {
@@ -2563,6 +2608,7 @@
       "maxBuyProb": 0.4258,
       "playableUpTo": "Playable to +127 (43\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($45k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "eda318616dc8"
     },
     {
@@ -2606,6 +2652,7 @@
       "maxBuyProb": 0.7075,
       "playableUpTo": "Playable to +1.5 (-250 / 71\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($22k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "cbeeb9da0661"
     },
     {
@@ -2649,6 +2696,7 @@
       "maxBuyProb": 0.5628,
       "playableUpTo": "Playable to -18.5 (-140 / 56\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($25k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "0b21cd00b6d6"
     },
     {
@@ -2692,6 +2740,7 @@
       "maxBuyProb": 0.5527,
       "playableUpTo": "Playable to -21.5 (-134 / 55\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($15k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "8577507e2db9"
     },
     {
@@ -2735,6 +2784,7 @@
       "maxBuyProb": 0.5372,
       "playableUpTo": "Playable to -125 (54\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($56k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "62e24dd69aba"
     },
     {
@@ -2778,6 +2828,7 @@
       "maxBuyProb": 0.645,
       "playableUpTo": "Playable to -201 (64\u00a2)",
       "lineMoved": false,
+      "shortReason": "Verified sport specialist ($45k unopposed \u00b7 86% conviction) aligned with market value.",
       "auditHash": "3415797bad49"
     },
     {
@@ -2821,6 +2872,7 @@
       "maxBuyProb": 0.5391,
       "playableUpTo": "Playable to +2.5 (-126 / 54\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($45k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "5f13e600a991"
     },
     {
@@ -2855,6 +2907,7 @@
       "maxBuyProb": 0.5254,
       "playableUpTo": "Playable to Under 234.5 (-119 / 53\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($16k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "178ff7f780c0"
     },
     {
@@ -2889,6 +2942,7 @@
       "maxBuyProb": 0.68,
       "playableUpTo": "Playable to -9.5 (-238 / 68\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($119k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "8bc6614a1202"
     },
     {
@@ -2923,6 +2977,7 @@
       "maxBuyProb": 0.5062,
       "playableUpTo": "Playable to -110 (51\u00a2)",
       "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($617k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "fe8d5c8a1821"
     },
     {
@@ -2957,6 +3012,7 @@
       "maxBuyProb": 0.6157,
       "playableUpTo": "Playable to -3.5 (-176 / 62\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($144k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "40e5cd843f2c"
     },
     {
@@ -2991,6 +3047,7 @@
       "maxBuyProb": 0.6363,
       "playableUpTo": "Playable to -193 (64\u00a2)",
       "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($186k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "2be49af30021"
     },
     {
@@ -3025,6 +3082,7 @@
       "maxBuyProb": 0.6708,
       "playableUpTo": "Playable to -227 (67\u00a2)",
       "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($273k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "c96a1238c0a9"
     },
     {
@@ -3059,6 +3117,7 @@
       "maxBuyProb": 0.4458,
       "playableUpTo": "Playable to +117 (45\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($276k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "ead97b7c12be"
     },
     {
@@ -3093,6 +3152,7 @@
       "maxBuyProb": 0.6344,
       "playableUpTo": "Playable to -191 (63\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($180k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "e62f2bae853b"
     },
     {
@@ -3127,6 +3187,7 @@
       "maxBuyProb": 0.4381,
       "playableUpTo": "Playable to +121 (44\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($31k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "ad6abff9deb4"
     },
     {
@@ -3161,6 +3222,7 @@
       "maxBuyProb": 0.5249,
       "playableUpTo": "Playable to -4.5 (-119 / 52\u00a2)",
       "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start.",
       "auditHash": "0898b24aaa02"
     },
     {
@@ -3195,6 +3257,7 @@
       "maxBuyProb": 0.5658,
       "playableUpTo": "Playable to -141 (57\u00a2)",
       "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($368k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "99bf4c095f61"
     },
     {
@@ -3229,6 +3292,7 @@
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
       "lineMoved": false,
+      "shortReason": "5 tracked sharp accounts ($168k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "eb7699896a33"
     },
     {
@@ -3263,6 +3327,7 @@
       "maxBuyProb": 0.5595,
       "playableUpTo": "Playable to Under 222.5 (-138 / 56\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($37k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "5ec11046a7c2"
     },
     {
@@ -3297,6 +3362,7 @@
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to +14.5 (-250 / 71\u00a2)",
       "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start.",
       "auditHash": "c60916f9d8df"
     },
     {
@@ -3331,6 +3397,7 @@
       "maxBuyProb": 0.5345,
       "playableUpTo": "Playable to Under 44.5 (-124 / 53\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($20k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "abc90be7b8c4"
     },
     {
@@ -3365,6 +3432,7 @@
       "maxBuyProb": 0.6031,
       "playableUpTo": "Playable to +3.5 (-166 / 60\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($47k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "aecc98d69516"
     },
     {
@@ -3399,6 +3467,7 @@
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
       "lineMoved": false,
+      "shortReason": "4 tracked sharp accounts ($247k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "a06ba09197f6"
     },
     {
@@ -3433,6 +3502,7 @@
       "maxBuyProb": 0.5449,
       "playableUpTo": "Playable to +10.5 (-129 / 54\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($23k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "1c9011f39c72"
     },
     {
@@ -3467,6 +3537,7 @@
       "maxBuyProb": 0.6874,
       "playableUpTo": "Playable to -247 (69\u00a2)",
       "lineMoved": false,
+      "shortReason": "3 tracked sharp accounts ($97k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "64189a5563e8"
     },
     {
@@ -3501,6 +3572,7 @@
       "maxBuyProb": 0.465,
       "playableUpTo": "Playable to +2.5 (+108 / 46\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($116k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "cb527db3ac17"
     },
     {
@@ -3535,6 +3607,7 @@
       "maxBuyProb": 0.485,
       "playableUpTo": "Playable to -101 (48\u00a2)",
       "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start.",
       "auditHash": "a1bb8364b2a8"
     },
     {
@@ -3569,6 +3642,7 @@
       "maxBuyProb": 0.565,
       "playableUpTo": "Playable to -141 (57\u00a2)",
       "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start.",
       "auditHash": "e17cedc015f3"
     },
     {
@@ -3603,6 +3677,7 @@
       "maxBuyProb": 0.565,
       "playableUpTo": "Playable to Over 46.5 (-141 / 57\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($11k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "62f3a9b00880"
     },
     {
@@ -3637,6 +3712,7 @@
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
       "lineMoved": false,
+      "shortReason": "Verified sport specialist ($257k unopposed \u00b7 86% conviction) aligned with market value.",
       "auditHash": "4deed70b043f"
     },
     {
@@ -3671,6 +3747,7 @@
       "maxBuyProb": 0.615,
       "playableUpTo": "Playable to -175 (62\u00a2)",
       "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start.",
       "auditHash": "ee927b9a1cab"
     },
     {
@@ -3705,6 +3782,7 @@
       "maxBuyProb": 0.555,
       "playableUpTo": "Playable to +2.5 (-135 / 56\u00a2)",
       "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start.",
       "auditHash": "871c2e1d493b"
     },
     {
@@ -3739,6 +3817,7 @@
       "maxBuyProb": 0.525,
       "playableUpTo": "Playable to +2.5 (-119 / 52\u00a2)",
       "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start.",
       "auditHash": "a51f49848bf4"
     },
     {
@@ -3773,6 +3852,7 @@
       "maxBuyProb": 0.625,
       "playableUpTo": "Playable to +5.5 (-183 / 62\u00a2)",
       "lineMoved": false,
+      "shortReason": "Tracked sharp flow exited pre-game \u2014 scratched at 0u before start.",
       "auditHash": "ec2efc966ef3"
     },
     {
@@ -3807,6 +3887,7 @@
       "maxBuyProb": 0.7143,
       "playableUpTo": "Playable to -250 (71\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($84k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "330d1a5a0b0c"
     },
     {
@@ -3841,6 +3922,7 @@
       "maxBuyProb": 0.535,
       "playableUpTo": "Playable to -124 (54\u00a2)",
       "lineMoved": false,
+      "shortReason": "2 tracked sharp accounts ($13k staked \u00b7 86% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "8e4276c62434"
     }
   ],
@@ -3965,7 +4047,7 @@
           }
         ],
         "auditHash": "4aa661600e2f",
-        "encPayload": "Zc/K1XjhWqa1gAumanmM+ERYnAlJBI4Ytr56a8+zRNX14ZSCWRhDJoXsm7A5jGGVBHjAiXH/q9qTnQQBwf9vi4V9uGx/NKNpuh7XYU4qlExbpZPjOcNyPTDaE4WCdqr5ZOBcssAhKsbloAFkT01oBct4pRuqNByd+cZPz6Cun3re9tp3fqyKYsGG5oUAbCI1qRVV9UZUQEfMeem0YDnwvDt1sBwF9KLUTZnQ9+XZqkTRW/UBwm5dselhf7ubrIBdMO9S0nqh",
+        "encPayload": "LxPjScqcj5X2suOBLx0bHfZOVos0neoub+avBNptS/ni/h4cz7dr7UMrjUwb59F/Ytj6pTfbysK2d7F9oS65pFT/XOsbF8Nn69Ip/tsU8j4rtI92l+bDrvchhpFCMNFYRySNQHwuoanXjUcbp/14Rdk/vJHbHh8/bG8yknRgKe3dZ8+y55bnyndoQt9rKbUshPFGNn/2xrdwjPh7XD5HaOBqxF8qmWRLSME3u9q/7RWjexxyrGf4buIwYPg2vqk9JVdmTpuP",
         "isPreGameRedacted": true
       }
     }
