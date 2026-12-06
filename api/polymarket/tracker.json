@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-06T16:19:58.469866+00:00",
+  "updatedAt": "2026-12-06T16:26:24.839555+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -21,17 +21,17 @@
   "overall": {
     "wins": 41,
     "losses": 25,
-    "pending": 1,
-    "total": 67,
+    "pending": 2,
+    "total": 68,
     "units": 6.79,
     "unitSizeDollars": 25.0,
     "dollarPnl": 169.75
   },
   "clvStats": {
-    "trackedCount": 44,
-    "beatOrHeldCount": 36,
-    "beatOrHeldPct": 81.8,
-    "avgClvCents": 0.83
+    "trackedCount": 45,
+    "beatOrHeldCount": 37,
+    "beatOrHeldPct": 82.2,
+    "avgClvCents": 0.87
   },
   "summary": {
     "NFL": {
@@ -91,8 +91,8 @@
     "SOCCER": {
       "wins": 4,
       "losses": 2,
-      "pending": 0,
-      "total": 6,
+      "pending": 1,
+      "total": 7,
       "units": -0.04,
       "unitSizeDollars": 25.0,
       "dollarPnl": -1.0
@@ -108,6 +108,48 @@
     }
   },
   "teams": {
+    "SOCCER": {
+      "SOCCER Totals (Over/Under)": {
+        "wins": 2,
+        "losses": 1,
+        "pending": 1,
+        "units": -1.86,
+        "dollarPnl": -46.5,
+        "staked": 440068.37,
+        "winRate": 66.7,
+        "picks": [
+          "Double Chance: Tottenham Hotspur FC or Tie (OPEN)",
+          "Double Chance: Leeds United FC or Tie (L)",
+          "Double Chance: Nottingham Forest FC or Tie (W)",
+          "Double Chance: CF Am\u00e9rica or Tie (W)"
+        ]
+      },
+      "CA Osasuna": {
+        "wins": 1,
+        "losses": 0,
+        "pending": 0,
+        "units": 2.46,
+        "dollarPnl": 61.5,
+        "staked": 221484.27,
+        "winRate": 100.0,
+        "picks": [
+          "CA Osasuna 3-Way ML (W)"
+        ]
+      },
+      "Nottingham Forest FC": {
+        "wins": 1,
+        "losses": 1,
+        "pending": 0,
+        "units": -0.64,
+        "dollarPnl": -16.0,
+        "staked": 227349.73,
+        "winRate": 50.0,
+        "picks": [
+          "Nottingham Forest FC 3-Way ML (L)",
+          "Nottingham Forest FC 3-Way ML (W)"
+        ]
+      }
+    },
     "NFL": {
       "Broncos": {
         "wins": 1,
@@ -256,47 +298,6 @@
         "winRate": 100.0,
         "picks": [
           "Patriots ML (W)"
-        ]
-      }
-    },
-    "SOCCER": {
-      "CA Osasuna": {
-        "wins": 1,
-        "losses": 0,
-        "pending": 0,
-        "units": 2.46,
-        "dollarPnl": 61.5,
-        "staked": 221484.27,
-        "winRate": 100.0,
-        "picks": [
-          "CA Osasuna 3-Way ML (W)"
-        ]
-      },
-      "Nottingham Forest FC": {
-        "wins": 1,
-        "losses": 1,
-        "pending": 0,
-        "units": -0.64,
-        "dollarPnl": -16.0,
-        "staked": 227349.73,
-        "winRate": 50.0,
-        "picks": [
-          "Nottingham Forest FC 3-Way ML (L)",
-          "Nottingham Forest FC 3-Way ML (W)"
-        ]
-      },
-      "SOCCER Totals (Over/Under)": {
-        "wins": 2,
-        "losses": 1,
-        "pending": 0,
-        "units": -1.86,
-        "dollarPnl": -46.5,
-        "staked": 387744.72,
-        "winRate": 66.7,
-        "picks": [
-          "Double Chance: Leeds United FC or Tie (L)",
-          "Double Chance: Nottingham Forest FC or Tie (W)",
-          "Double Chance: CF Am\u00e9rica or Tie (W)"
         ]
       }
     },
@@ -749,14 +750,65 @@
   },
   "activePicks": [
     {
-      "signalKey": "nfl-mia-den-2026-12-06::TEAM::Broncos",
+      "signalKey": "epl-tot-ars-2026-12-06::DOUBLE_CHANCE::Not Arsenal FC",
+      "sport": "SOCCER",
+      "eventSlug": "epl-tot-ars-2026-12-06",
+      "eventTitle": "Tottenham Hotspur FC vs. Arsenal FC",
+      "family": "DOUBLE_CHANCE",
+      "side": "Not Arsenal FC",
+      "pickLabel": "Double Chance: Tottenham Hotspur FC or Tie",
+      "primaryTitle": "Will Arsenal FC win on 2026-12-06?",
+      "tier": 0,
+      "tierLabel": "Multi-Sharp Alignment",
+      "recommendedUnits": 1.0,
+      "recommendedDollars": 25.0,
+      "nAligned": 2,
+      "totalStake": 52323.65,
+      "avgEntry": 0.481,
+      "curPrice": 0.505,
+      "fanduelOdds": "-112",
+      "bestBook": null,
+      "bestBookOdds": null,
+      "polyOdds": "-102",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 2.3,
+      "polyUnitsPnl": null,
+      "convictionPct": 93.0,
+      "startEt": "11:30 AM ET",
+      "alignedNames": [],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "gameStartUtc": "2026-12-06T16:30:00Z",
+      "gameDateEt": "2026-12-06",
+      "kickoff": "2026-12-06T16:30:00Z",
+      "alertedAt": "2026-12-06T16:26:11.339996+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 25.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.526,
+      "playableUpTo": "Playable to -119 (53\u00a2)",
+      "lineMoved": false,
+      "clvCents": 2.4,
+      "clvFavor": true,
+      "ticketAction": "STRONG_KEEP_CLV",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 \u26a1 +2.4\u00a2 CLV (Strong Keep)",
+      "clvBadge": "\u26a1 +2.4\u00a2 CLV In Favor (48\u00a2 \u2192 50\u00a2)",
+      "ticketGuidance": "Strong +CLV Spot (+2.4\u00a2 in your favor): Price steamed from 48\u00a2 \u2192 50\u00a2 with sharps aligned \u2014 prime hold if already in, and still within our playable range for new entries.",
+      "shortReason": "2 tracked sharp accounts ($52k staked \u00b7 93% conviction) aligned pre-game with zero opposing VIP flow.",
+      "auditHash": "143eafee868c",
+      "isFreeSample": true
+    },
+    {
+      "signalKey": "redacted-3e57883e0791",
       "sport": "NFL",
-      "eventSlug": "nfl-mia-den-2026-12-06",
-      "eventTitle": "Dolphins vs. Broncos",
+      "eventSlug": "redacted-2026-12-06",
+      "eventTitle": "Unblurs After Opening Quarter / Period / Half",
       "family": "TEAM",
-      "side": "Broncos",
-      "pickLabel": "Broncos (-17.5)",
-      "primaryTitle": "Spread: Broncos (-17.5)",
+      "side": "Blurred",
+      "pickLabel": "Blurred Signal",
+      "primaryTitle": "Blurred Signal",
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (90% Conviction)",
       "nAligned": 3,
@@ -792,17 +844,18 @@
       "unitSizeDollars": 25.0,
       "dollarPnl": 0.0,
       "maxBuyProb": 0.5387,
-      "playableUpTo": "Playable to -17.5 (-126 / 54\u00a2)",
+      "playableUpTo": "Blurred",
       "lineMoved": false,
       "clvCents": -0.3,
       "clvFavor": false,
       "ticketAction": "ACTIONABLE_NOW",
-      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "ticketVerdictLabel": "",
       "clvBadge": "",
       "ticketGuidance": "",
-      "shortReason": "3 tracked sharp accounts ($18k staked \u00b7 90% conviction) aligned pre-game with zero opposing VIP flow.",
+      "shortReason": "",
       "auditHash": "3e57883e0791",
-      "isFreeSample": true
+      "encPayload": "01cT6iyfKSZPi7fEtHzQzVlI+/0m02zpC1Qad77Gb9YUG9p6jsyXOC5eqL1j2ch5eix/Xl3cEmdDVYawBtGy+jg7LzEoZnSTGTu4IwL28Y1dL2CM6/5Q2ihUYhzrpSWvaUKcL4xoOA6yftlcQVps7TE3Vuzh2PiNYGwZgHt/JO1vUbgZwc3A43+nV6lnE/VmDvrQ3c/0bHAc+yZfliumRRixTmAVy4vao11yaMyLZFFKwHp5v6VQ6rxkec3Pgzj2IDfgO/cEHKjxTFjuHtXirs2MGJfkbH7Izj68Ek4ix8M0E6G2oLacTF0S8JvlZ7/UYfYu2j7gRVgbk3FJTpPWuFkhWD3E+n/0fK7qP12eW1n6h2gfAyCzvLtJk+9bTDf+x4NXmEmKvdfDAzg3mIMQ96BdKMWGATr893N8BgX3Zaky28g2gFzHgaYCrIuCdTKvOv7PHOUyfSETIoahroTMYVtXigZZcFiL79j1TrUEYtux/YomE1SOnEoF8woIOqfFT+xkasy4nHHz/JDUnLaqQ6fp4niAEF7MyOHy+YHLSWd50clCHMJmVbLQDNKqYczIKr253WLFja98G1+g1RwleIYvsjL38yCAy8emcxYUZCnjqyXSzer4LOeDrDt57h+Zms4aaI3GYIjVHAxK5nxhRZvg5pZFmQu/P6H0KEGYaRM=",
+      "isPreGameRedacted": true
     }
   ],
   "activeExitWarnings": [
@@ -862,7 +915,7 @@
       "ticketGuidance": "",
       "shortReason": "",
       "auditHash": "8437694bd6b7",
-      "encPayload": "W9dwbRGWaUrRIh8/Y5uyoQM81lhE5OxV/vhwT2LGzeOU4sBAlTcqTj/MaRrPOvglmbRHMgVjIVgLVGsigFIlLOy3v8WY2/7pmt3qANRtG1GmakeFXmEM0gjYzYxcyQUOkKkxlLFmT3FMlASAuDnDS6a4E8ua62TpJDzw2WeN2OVi4aNFKmQpXup7784G5TxYGIKECe+XdX0f8t6DU+WAVsyk6BDqHbGCmmgUAvSQNBcLrsB9I7AQvk1E2Nmgo25Cv5TWtPdvOT5ljIp2a8Ry+0wGsMiA+2pW3X/w+9FHovCjuvGzDC89eqTWIQEshN66pfVfacc6N9LExCbmwDaV/nJgpXcdkPxuy8AHYLGM73G1bSY1aQeF31Bo0xPC3EQlpbJ/tc7m/+jGsvYlnITsEU9hY7WldaQruw/guCKin0UYT7YagCD3VUhGEmhj1MK6+g9hGTQGWAFjETKriMojvARDa13jTMjDA3anUwI6QAKMpTc3eM1hRWknlZtuxI+FNPDpONVjM7075/ljUkqgPiu9Dr4BzX6+4SpdizfWzENf1jDi67Hw8FlWkry92bW8N+m6DFBUzLyvnSa9fpcR8VVFEgSmLdVmrMZRR39rVnR3DTvrxCS2F5zKjIa+ejDscwSveiLiKYiPIaExYJgBzbGM6wVs4oL0iaKfqTvcScNwivRMrXujZgwuoEM2o2uH8WUeX0+FbuLxueuaFPHFFIQ6ZRLfyPsHv0RvsquNp6KTLljIprb0H0RQVmObBgtnfYwg/OHhLuaMebeaGIS93TlYeclReaanmp+Gz9Ct1/aXUH6zWasztmEDT1A9AZ8D60l4HVpDQayTjzgd3/jiy31yyPlnQjcXsK6zeS3y2+nFFKGoCY/eENh98GOfoqP3c9o6KYg49o6SQhO9mYqg3Dx7n9jl3NEfh2KRxozncRcTxUhfzj+b5hkJSP/fMqpZpS8RjP4OHFahDf/88UCeRW8Xng==",
+      "encPayload": "WHS+tFZI1bqUMXZ5xbts9z5png8W4SMXwOgA+0abm1qG1dnYn81QNgTFfo1gcD9MJ2A0nE5oGl6Z+HcBIEqBq0xAGROmAiRmPCoNXMdQQfLgdX0Acv4qcJUNZM28QEfTOwGryV4qELRcvqNiagFI8Up4rsZ+LW3XwR9quR3LUtGCAPbL0VZwvmuE53clsp/IBItUhN43bYS8waFYzHrFv/VLCdbZmZxKT55ffLX9akDbCx3gvducEKx5fcvHLhqLGGT2paNIipg3D3XLg0rrgIw2N5Adq7PQBAycqV9vyqXj47ZZJZqQwuUbeoCaS2CMR56+r2GpPzVs4ciuatcL4CmEIUzpNNHZn4Q/j7GBEUvbnuirmfcj2hPczl/jP+9RwNw1zftBQpGsxBN8hYdbcd2HZsIJ6REojOhXmqaLPBD4EFslS0zFidmgDIVz1wwHdvmcbbpDSLNwcObQTKi1PoNx9To5a4IggeYzQIFrr3DuHfknKqYZ19s/jpsMGSge04tkeXRzZwpR7eQD/VRuSOEr2JZyTwDIjHutpx/b2WOHp+N1NzJjWfdtCOKll/fF3OVFOcQFqG1ewcEEnRvkxD+4gvUZ5ZKD4wjfgl4BWMMwoVwhAaFBDgEc+qxfFDoWU+sDs65n/nv8KD8fOuN6HYOyHbkXlsB7GE2qLjkhp1f0gWlP9Nkf73U7oW1AMW+ANiATjkJ4k71Ii4YQDYUv2Ki9QnIeV3qfu0ipi1+zQ1v47KsEY81ljOJXneEq1koqD0F2gvSuts2SPoKrfdp0z0nbTlbB1lICx7KjiHh1xUqr3oduLNtx2idxO5nQUcGR0f/0JRMuvzYqJ14p3iezKYuc8kyIjqdHehJIL0fptQLGs0eTo3rWa67XPZKoVuxUAkqBLQ4cWmEA1pqgASE4qJGgnW4cFGXj9OG6/tLB3z5/7i4nCXMvYy8TT9bT9MT3PSsSrbHmn44t6CFKJ10uYsWVQw==",
       "isPreGameRedacted": true
     }
   ],
@@ -880,7 +933,7 @@
       "alertedAt": "2026-12-06T05:37:14.848672+00:00",
       "status": "PENDING",
       "auditHash": "1b8bee7ed1bf",
-      "encPayload": "xPmbs10lWPfGlcm9LbepAeWjHWujmgjKGARiaylmosKYbidL/cr0lbzMhowlqyZG/AYOmKJlfSQt1rkcgiTJrSNvH9FoKuwMrmpKbUk+Sqf0/ByOTR4ek9pppnMTxAK4MnDMHUdBhpS8jTJiUl2a/plkt3NbJkcNDpADdBfiXZ71lUeoOnh1QipfeCuE+pcQ7mDHlStm9j86XKUriaSaZx8ucXUnG9Zuuk2GTY+UZzSNkrEDFdFiPY6ovfasV5iwJxtO8/glekaONhxX3k7NyL3Ph0s+poMajZb05hHJxBJA365ogHfgCCXZ1ad3IbSvWdRw29Cioipi4YYARwPPHyieKp3b62lH9skwrgoS9EXy6lrEc16K7tC0ZbML/I8g4VRahT2uHBZszOYbhQ==",
+      "encPayload": "dbBwDFjMuaAWPp1z/r1h8xXpeng0bYX7ZM77ZVPbpsuQ5AIANC1JyFhSlxXf2uoY0GGtmZAFxnSxU2w6El41JNzqnJx5nevcG6rOoDfCcKa1bEW3TmUon+v12ZQkvrr5qXUacUUTHi8h/4zrILmV8/CzS3WyJDe/e7FFjkh7kWiiVEs9D522WSy4i1r/dA3ICUZIpG8Y4CYM6GRcuUPe1ZFfJtLNC0K5DCDTDjnHkaiqb7vOwUen6ITvLFVPVf6jJ/eyAXS8NLU7tpFmyt8QjBoQJTlOa+LZNzg8p/rAKRKVJLxzUpJmYXQ/+faydPQsv4nlWApQeTfjeEenJXud+FGlp8ShG48FbOrOT7WmgEVkYjAXshqhDzBWVLEhFf9MWaZr4nIgDHvHBqVx7A==",
       "isPreGameRedacted": true
     },
     {
@@ -1029,14 +1082,65 @@
   ],
   "picks": [
     {
-      "signalKey": "nfl-mia-den-2026-12-06::TEAM::Broncos",
+      "signalKey": "epl-tot-ars-2026-12-06::DOUBLE_CHANCE::Not Arsenal FC",
+      "sport": "SOCCER",
+      "eventSlug": "epl-tot-ars-2026-12-06",
+      "eventTitle": "Tottenham Hotspur FC vs. Arsenal FC",
+      "family": "DOUBLE_CHANCE",
+      "side": "Not Arsenal FC",
+      "pickLabel": "Double Chance: Tottenham Hotspur FC or Tie",
+      "primaryTitle": "Will Arsenal FC win on 2026-12-06?",
+      "tier": 0,
+      "tierLabel": "Multi-Sharp Alignment",
+      "recommendedUnits": 1.0,
+      "recommendedDollars": 25.0,
+      "nAligned": 2,
+      "totalStake": 52323.65,
+      "avgEntry": 0.481,
+      "curPrice": 0.505,
+      "fanduelOdds": "-112",
+      "bestBook": null,
+      "bestBookOdds": null,
+      "polyOdds": "-102",
+      "steamEdgePct": 0.0,
+      "polySavesVigPct": 2.3,
+      "polyUnitsPnl": null,
+      "convictionPct": 93.0,
+      "startEt": "11:30 AM ET",
+      "alignedNames": [],
+      "exitWarned": false,
+      "countsTowardRecord": true,
+      "gameStartUtc": "2026-12-06T16:30:00Z",
+      "gameDateEt": "2026-12-06",
+      "kickoff": "2026-12-06T16:30:00Z",
+      "alertedAt": "2026-12-06T16:26:11.339996+00:00",
+      "status": "PENDING",
+      "won": null,
+      "unitsPnl": 0.0,
+      "unitSizeDollars": 25.0,
+      "dollarPnl": 0.0,
+      "maxBuyProb": 0.526,
+      "playableUpTo": "Playable to -119 (53\u00a2)",
+      "lineMoved": false,
+      "clvCents": 2.4,
+      "clvFavor": true,
+      "ticketAction": "STRONG_KEEP_CLV",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 \u26a1 +2.4\u00a2 CLV (Strong Keep)",
+      "clvBadge": "\u26a1 +2.4\u00a2 CLV In Favor (48\u00a2 \u2192 50\u00a2)",
+      "ticketGuidance": "Strong +CLV Spot (+2.4\u00a2 in your favor): Price steamed from 48\u00a2 \u2192 50\u00a2 with sharps aligned \u2014 prime hold if already in, and still within our playable range for new entries.",
+      "shortReason": "2 tracked sharp accounts ($52k staked \u00b7 93% conviction) aligned pre-game with zero opposing VIP flow.",
+      "auditHash": "143eafee868c",
+      "isFreeSample": true
+    },
+    {
+      "signalKey": "redacted-3e57883e0791",
       "sport": "NFL",
-      "eventSlug": "nfl-mia-den-2026-12-06",
-      "eventTitle": "Dolphins vs. Broncos",
+      "eventSlug": "redacted-2026-12-06",
+      "eventTitle": "Unblurs After Opening Quarter / Period / Half",
       "family": "TEAM",
-      "side": "Broncos",
-      "pickLabel": "Broncos (-17.5)",
-      "primaryTitle": "Spread: Broncos (-17.5)",
+      "side": "Blurred",
+      "pickLabel": "Blurred Signal",
+      "primaryTitle": "Blurred Signal",
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (90% Conviction)",
       "nAligned": 3,
@@ -1072,17 +1176,18 @@
       "unitSizeDollars": 25.0,
       "dollarPnl": 0.0,
       "maxBuyProb": 0.5387,
-      "playableUpTo": "Playable to -17.5 (-126 / 54\u00a2)",
+      "playableUpTo": "Blurred",
       "lineMoved": false,
       "clvCents": -0.3,
       "clvFavor": false,
       "ticketAction": "ACTIONABLE_NOW",
-      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
+      "ticketVerdictLabel": "",
       "clvBadge": "",
       "ticketGuidance": "",
-      "shortReason": "3 tracked sharp accounts ($18k staked \u00b7 90% conviction) aligned pre-game with zero opposing VIP flow.",
+      "shortReason": "",
       "auditHash": "3e57883e0791",
-      "isFreeSample": true
+      "encPayload": "W/YT+4aNo8UXQCCrm46nAC4fs87nVSxSMuUKHCGjTdXRLnBdrtXAwgJTM7F+/1SwXzPrYPpr5Ou9rEzxsbVfLlI2CNi0LxqppoLnK0xD7S6fn/5ZDpyc7A+FY5rVKyC+Mi448srqL6y2hFKx+fFfg5TXkMCPiHBZqjcLsFefXXUHWAT2ci5BfZ5I59CP2PtwGUmGmwx8V6bn7O7I/caig0sPFH1uf4lRADlGUZi3WeV4cWT35uxepSrFSAgd4lbXfOr5puHMEE8QbuTyn7/9pOxIjmNVtipBspsncsyAv1anmP7b6XqAU0iVdWjduGCY/yH6S85Ubh7J+uKTDa+ox9Go02jJG+EPK2aY4XH/XRZbfj6FY9lrNG+LDxpByvAvi8OW6aXpjwMrAB9Sbhoaf5XXrxEPYa5xjIU7XB8LsFjFULIpqcjOP7gMZSQ+i/HbM36oCelfXnuBqMVmoc7YSsypiTwPekYdq2279nLyRQEEnd9lFe2se+O5JRPoYilHuqXHw5EyvFFlYelYsdMQV5h3agHBnOrPfKSNx0JMPwnXZJkdDjzTG6iKyC1BgjtLk14ddSLV2BTUtQuAl+EXHwQfk8ZXptLhpw/rlRChCdUaXIGLRvuZJY1DcPWiX0UOZT4hwGOweUmPXEI2lsBHVAuDGuKxe3Raria0zAidOF8=",
+      "isPreGameRedacted": true
     },
     {
       "signalKey": "lal-osa-elc-2026-12-06::TEAM::CA Osasuna",
@@ -1184,7 +1289,7 @@
       "ticketGuidance": "",
       "shortReason": "",
       "auditHash": "8437694bd6b7",
-      "encPayload": "i68+9IiH8zG2TfCeg12f3v0+XHAqkkOvs+EYEwRlCJrTTLuctrIBi5w9BVEuyzBo7jcK0r0U/4wr7KykIHFraIV8XHMZZh6q9kGqejQvK7mqAGRoprTXfMubGplh6+Mcqe4m1dycMIw8/UqDSfW3utnwosuGCdYk/VdYRXR1GinDY58gAFlSShhg4dgE8lqQ02wtFylx8GHIWl8L8EzAflUGgCM+7dWBFQVwhKrhg+vw56iqMcvCFXlnIc2q4VB7BxI/LuBOVaz3eiKb7kRh1igw2c4/v82Dljd7BlHGcdrYl8ifBLkxgXI/oecX4dLTrOY1uhJrkQYW/v8NcE7KC6sjbrRJrwfAHxsWFc74xrqQgBmfAlLJNou/9/9LII2XBVeMO6Ca2illuRcuJXz9n7VwFMAoKV5FOr1bZcKNL87BYYR+2Wr7o1sY+knqtHlnLxQg8B1OlJEMh0TqNCzBzIwgMQc2d7U6k9mPUh+vihDxhsbPnBjDKmnuthgxFvrNxxDz2ACcyiiT0ufbZmwTKg4lVIIKn3u7EdY3e/YERufB4H6TYkscsT7hx+5n5x6oNuzHjih9i4j5VMGNE8+WPxkinAxDDMpUaWxxUlqNzC4DzfeQt2igdIevbDhLXMjR2Nskvh8ITt9kt5XTxNOlbInqBUOGayCeXsr+pbyA12mh7iUTER0lQkkAYBi5nGEY32optBgFn8yhoTDj19qJFcXSWLJoE9VXxL5UtpGVE1Hh9P/fL2uusTglIBhPNr6UuSp6gKLGA6ApMYXKuhMZY9VASMU3YpNGsTdqMU7tX0ArJRs6H8N4jsMbCDR0A8ZSrA2lpoBBZmQHKq0G1+RsWH2ggISjJGqPVf2CsE6R3ieiTZhA4LH/SGtQ0BvotVdzwA/UgLSByDgPhz6FxJIta9I7G/bOmBow0E4R9gWwI/07rA5JJ3LSIeQ9KFWPkzTZke4zg/uy9kpTxogzu5YVRkQnsg==",
+      "encPayload": "n0Wqt7klxy4+C3D0ppGVSTKYqCJpiNRKv/kdquCTPoq5Za1oqIx+c4sWwxUfyr6rUvyFAaX+2/1C7s6r6EELuahmIidOnka4SCqhkFtwVArnhFfE7YMajNrCdQxdG7UfPg3S4mkyinx8J5mBcqglKXxE2+OWg0lvEKFBYt7gGTZVgtfqXnWV61zuYjjoohqUdYxxUKBtngkWv624326x3yjuvuhKEWMN8DB9ITm9MaMwiDrLNbHMSe5ZuckIApDkPXqOQq0s/bmrFDvddDP84SUTTAbhV0OKdHSBMf8xorwhJlNH477fVN2p7fDNIr042MQFGtJHSzp8uyPYbyBK6MpRxaiYwMuJ/fUyiGbTt5zJzVZ5OaCRf1R7zgV7eLKAivCkjq4zHGU8ogKAIXz/oz5dPZQuioA1Bx4CpAUwYf8mgQexCslKnGQny9v/xIH3FhgK6oo6Q1ufyRQZt3PRBxcrLrAWboiLd857L/JK/5iq0/0SzaiECoXgx94CUucf9N4MU27zjPtz5Xe8C0lWyxws5nJjIqJJpeqT9T/OBDOeYXCYj6e6oco28Su5fRAU8WhRq65UTKDLqUVIkr4S/r+QzEOKEithviy/u40Mw9Juh6LG0AoODP2Pi7kGvgaVS9ZZdNrtm+fJbnIP/QUD18odGu3ALG11etXRMEDojA7/pUA55viTIHmP8cLvxn99PUatrsd+zraeeDfg0f3DE7pnPwvZdadDCSZQ1vqi3okIaijyG5V5wMrgVNXM+Sa7ChKAjmSVIxy1Tpv2XLTV86xqsc1UgiZgEKfphuILI9Pxxpj+DCmc9eUNnH1JKPgLSR3eyueJDNmj0PPwPIM5y672ghBibr19yi7cn7SY5MuxlycmMyrJjSMCkSM6zGJIge9hJRJ6eWpqy4RT3Z4GMCyQXwlsWbzon79mHgC+zLDsn8j4FaAAUzqaBMtmLt75nc43RQljzprrGwEIuhkkuk2BiA==",
       "isPreGameRedacted": true
     },
     {
@@ -4351,7 +4456,7 @@
           }
         ],
         "auditHash": "4aa661600e2f",
-        "encPayload": "fCzI1+0DPd4AxIM/iSKwoJ+kMLzP9D/drhQdJp9OJpUrcwswm7WHuruLlgG/7wnBjQDVAvOa5Wgip7dmfC5nWBLluhEDPDkiBVm33vQvI9bUSTsK7Lki/5Q/hISh7Cz+DprJhS+sja6Zx2/VOh6CBNmowRJWjJbaNkw0/6W7BtQXb3Cldw+26rdfHTuB3+7MAH5M4FmpOOkh1962Q7nu/CdOhfcLslUoTyiGQzHNYrVWgOSJ3b9jLcp2/wHrlMMXS1YT2/wK",
+        "encPayload": "YU4U49K/Jz4l6s8LEYLHApKv0znU9tpiuqz0tqNZl8s5NWfbUuaioDZdVjrK+exwEazyFLMlfIJABNIJOwDcjf+DZ9I2zc/iaJyWkKdnKU2DQDmzws6SfOenO3DqEpiBuvL8KH4TJiDEHeq7JSFZCqRexjSWaaHad2zqM6NtsizdGpzDJKjWOsuotRAzL498nX0/zlwfMkTvttK9l2U95o8fblUkwUpBJM0ALEBcvGYjtGDRbO3oqyw5MLHeymcPxjcdlFMa",
         "isPreGameRedacted": true
       }
     }
