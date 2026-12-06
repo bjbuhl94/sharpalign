@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-05T23:55:57.457221+00:00",
+  "updatedAt": "2026-12-06T00:02:08.261048+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -3846,12 +3846,12 @@
   ],
   "doubleLockParlays": {
     "unitSizeDollars": 25.0,
-    "updatedAt": "2026-11-29T21:29:54.774344+00:00",
+    "updatedAt": "2026-12-06T00:01:56.371996+00:00",
     "summary": {
       "wins": 1,
       "losses": 0,
       "pushes": 0,
-      "open": 0,
+      "open": 1,
       "units": 2.69,
       "dollarPnl": 67.25
     },
@@ -3910,6 +3910,63 @@
           }
         ],
         "auditHash": "3e46b2526916"
+      },
+      "2026-12-06": {
+        "id": "double-lock-2026-12-06",
+        "date": "2026-12-06",
+        "createdAt": "2026-12-06T00:01:55.799042+00:00",
+        "stakeUnits": 1.0,
+        "stakeDollars": 10.0,
+        "combinedDecimal": 3.6956,
+        "combinedOddsInt": 270,
+        "combinedOddsStr": "+270",
+        "estHitProb": 0.3647,
+        "evPct": 34.8,
+        "status": "OPEN",
+        "result": null,
+        "won": null,
+        "unitsPnl": 0.0,
+        "dollarPnl": 0.0,
+        "telegramSent": true,
+        "legs": [
+          {
+            "sourceType": "NFL_MODEL",
+            "sourceBadge": "\ud83e\udd16 NFL Pick Model",
+            "signalKey": "nfl-hybrid-2026.7-4d73b74d04f85db822e8bc9d235403c3-totals-Under-42.5",
+            "sport": "NFL",
+            "date": "2026-12-06",
+            "game": "Unblurs After Final Leg Passes 1Q/1P",
+            "matchupKey": "NFL::commanders::titans",
+            "selection": "Blurred Leg",
+            "oddsInt": -105,
+            "oddsStr": "-105",
+            "book": "FanDuel",
+            "trueProb": 0.6245,
+            "kickoffIso": "2026-12-06T18:00:00+00:00",
+            "startEt": "1:00 PM ET",
+            "result": null
+          },
+          {
+            "sourceType": "NFL_MODEL",
+            "sourceBadge": "\ud83e\udd16 NFL Pick Model",
+            "signalKey": "nfl-hybrid-2026.7-62c77b894f4af4c56bb3fbe158c08984-spreads-Detroit Lions--6.5",
+            "sport": "NFL",
+            "date": "2026-12-06",
+            "game": "Unblurs After Final Leg Passes 1Q/1P",
+            "matchupKey": "NFL::falcons::lions",
+            "selection": "Blurred Leg",
+            "oddsInt": -112,
+            "oddsStr": "-112",
+            "book": "DraftKings",
+            "trueProb": 0.584,
+            "kickoffIso": "2026-12-06T18:00:00+00:00",
+            "startEt": "1:00 PM ET",
+            "result": null
+          }
+        ],
+        "auditHash": "4aa661600e2f",
+        "encPayload": "epj12lFSsf1cnrSMc3wNL6uASBzA7/gugaQ2DvkX0RyxyRkdS8OFn1WlgBzyez1DEwUYfiz/iKhtMwwvb+WGLp5CoIxYXy0pJo7KRiXYNMQxPzk8enlR/yB27N1u6aZUofx+UUuFO2CirUyR4VNCln244uyC+EtvvPSIVxlhXixTcSEpZgvE7CfWDFy+XHnaIv9cX/ZMcSdkJBkK/05sbESJLQZo4Ord3FuZc6VZuKnP51WqNh09N2shFY0qIEqC4b8elK0H",
+        "isPreGameRedacted": true
       }
     }
   }
