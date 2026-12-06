@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-06T14:04:20.852227+00:00",
+  "updatedAt": "2026-12-06T14:25:22.642791+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -156,7 +156,7 @@
         "pending": 1,
         "units": 0.0,
         "dollarPnl": 0.0,
-        "staked": 86083.23,
+        "staked": 88528.79,
         "winRate": 0.0,
         "picks": [
           "Jaguars (+2.5) (OPEN)"
@@ -820,10 +820,10 @@
       "primaryTitle": "Spread: Bears (-2.5)",
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
-      "nAligned": 3,
-      "totalStake": 86083.2298,
+      "nAligned": 4,
+      "totalStake": 88528.7944,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.43947720758033165,
+      "curPrice": 0.43874216390548737,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -843,12 +843,12 @@
       "bestBookOdds": "-101",
       "polyOdds": "+128",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 6.3,
+      "polySavesVigPct": 6.4,
       "recommendedUnits": 1.0,
       "status": "PENDING",
       "won": null,
       "unitsPnl": 0.0,
-      "closingProb": 0.4437,
+      "closingProb": 0.4435,
       "clvCents": 0.3,
       "countsTowardRecord": true,
       "recommendedDollars": 25.0,
@@ -862,7 +862,7 @@
       "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
       "clvBadge": "",
       "ticketGuidance": "",
-      "shortReason": "3 tracked sharp accounts ($86k staked \u00b7 89% conviction) aligned pre-game with zero opposing VIP flow.",
+      "shortReason": "4 tracked sharp accounts ($89k staked \u00b7 89% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "8437694bd6b7",
       "isFreeSample": true
     }
@@ -1076,10 +1076,10 @@
       "primaryTitle": "Spread: Bears (-2.5)",
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
-      "nAligned": 3,
-      "totalStake": 86083.2298,
+      "nAligned": 4,
+      "totalStake": 88528.7944,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.43947720758033165,
+      "curPrice": 0.43874216390548737,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -1099,12 +1099,12 @@
       "bestBookOdds": "-101",
       "polyOdds": "+128",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 6.3,
+      "polySavesVigPct": 6.4,
       "recommendedUnits": 1.0,
       "status": "PENDING",
       "won": null,
       "unitsPnl": 0.0,
-      "closingProb": 0.4437,
+      "closingProb": 0.4435,
       "clvCents": 0.3,
       "countsTowardRecord": true,
       "recommendedDollars": 25.0,
@@ -1118,7 +1118,7 @@
       "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
       "clvBadge": "",
       "ticketGuidance": "",
-      "shortReason": "3 tracked sharp accounts ($86k staked \u00b7 89% conviction) aligned pre-game with zero opposing VIP flow.",
+      "shortReason": "4 tracked sharp accounts ($89k staked \u00b7 89% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "8437694bd6b7",
       "isFreeSample": true
     },
@@ -4286,7 +4286,7 @@
           }
         ],
         "auditHash": "4aa661600e2f",
-        "encPayload": "BMPda5Df9gkPwYehWZISAHdvL0Sd1BdRxn3dB35uHDM9XAh0N/W3YnVMcmn1i+h9YFpedzr4+Lfixp+vNBOGEH/zAIw4laWX3g8A9dC74fANRodFYp7nlC5vSFrLhWSRHMGMcTsGOrMmiuaAVK4vNj/07VTQLLMteTBMrQKpzW0ciwTf430hL5nSux4cs8J680bAzltS3n3bXs84GOwOVzgLg4qsBpb2R0F7o4hv+zfJ2gKyltcQLC+eWa8glqL0gkB5Yp7S",
+        "encPayload": "gR/slSo/cQjKZVb7ZqSoinIqXEOEkdn9aDwEh0w8dAn8qqCdgoi9RY/2jyxrr1lCX5JuiqpvaOp0tRT4HGQ18nP8OF/QgOB/WSXt/iOwHQqU07Pgm12T1VTjgmQxN0Ld9HBPdwbqV50mC3XO0KyAydDbK6vhVkrzIDPXAWrVaGqBZxRK5B5pgl1XWTWZ3Bu+syY1xzREstgCTAcWlknEALrAj4mTJYpwNwJxjDOLxfC9HAzyr2eF7ifEDZ71ZiQUG4ozeD4A",
         "isPreGameRedacted": true
       }
     }
