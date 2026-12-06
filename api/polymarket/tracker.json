@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-06T13:36:06.691458+00:00",
+  "updatedAt": "2026-12-06T13:56:14.279515+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -760,14 +760,14 @@
   },
   "activePicks": [
     {
-      "signalKey": "redacted-01f30655e967",
+      "signalKey": "lal-osa-elc-2026-12-06::TEAM::CA Osasuna",
       "sport": "SOCCER",
-      "eventSlug": "redacted-2026-12-06",
-      "eventTitle": "Unblurs After Opening Quarter / Period / Half",
+      "eventSlug": "lal-osa-elc-2026-12-06",
+      "eventTitle": "CA Osasuna vs. Elche CF",
       "family": "TEAM",
-      "side": "Blurred",
-      "pickLabel": "Blurred Signal",
-      "primaryTitle": "Blurred Signal",
+      "side": "CA Osasuna",
+      "pickLabel": "CA Osasuna 3-Way ML",
+      "primaryTitle": "Will CA Osasuna win on 2026-12-06?",
       "tier": 0,
       "tierLabel": "Multi-Sharp Alignment",
       "recommendedUnits": 3.0,
@@ -798,18 +798,16 @@
       "unitSizeDollars": 25.0,
       "dollarPnl": 0.0,
       "maxBuyProb": 0.5749,
-      "playableUpTo": "Blurred",
+      "playableUpTo": "Playable to -147 (57\u00a2)",
       "lineMoved": false,
       "clvCents": 0.5,
       "clvFavor": false,
       "ticketAction": "ACTIONABLE_NOW",
-      "ticketVerdictLabel": "",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
       "clvBadge": "",
       "ticketGuidance": "",
-      "shortReason": "",
-      "auditHash": "01f30655e967",
-      "encPayload": "3T05aCaHFrPriuNhvje7kawnhwBsicf2ab80O61YHkkArx7DtX+ainE/nARarAybtVUsa8oWqOarv2HM8ZC0CoS8C40OWTSp8bhv4sCibhgLf+2usP1KgUi4TVE7XfSJ97M8ePUSL+y0HalD9FZaaWxvYJ07meLfnVldcSG68CVdytMj/kFmkvv9RKkHqo7/izgdSRdfXKVwrQdxyWWDcYjm9U9ABj5aPtlAYMlVKAozfSTqY8SXMD2QnCrao/Dk1TOXu4VDGDbiisXp6T8TmxSKtn2+ONIQ8irHKxRIJx5aLXF9Clz1keHO/b6KUnjFzYs3N+vcTt/vvSx0p00Exs3quOh2AurOFQpLWjF6DLQIC3hMqjWiPIRStkqtyWJ+UZPApcQzWI6KPYuNZ+Sh0JpofeIPmUTEd0DfKa0JE3M3qybkx2co/SrC/UH1gtcBVWhl5X+AMPWrnWeumhUmasJCqkihkxliDraZFoc88rCJLWBIXQNLjUTSPuQFW+bDUkptyqTgZMoz1xCL/eLczV3g9e4kvWZDX8jE1xooaBa+Fi8bRroMxpeL0X+tgEtCWVHbhXouanWDuPQUnMi3OMVsnNUsOdqY+U7JBQTeJjfuw5tRQI534jkMIEToQcvqWPeR02kdmJRDCO0j5oFHF6gLyOgoxw4ocoIX2D5cCjtIJXzIvY4K1RqqW+Yu5GY4TOU=",
-      "isPreGameRedacted": true
+      "shortReason": "2 tracked sharp accounts ($221k staked \u00b7 82% conviction) aligned pre-game with zero opposing VIP flow.",
+      "auditHash": "01f30655e967"
     },
     {
       "signalKey": "nfl-jax-chi-2026-12-06::TEAM::Jaguars",
@@ -1018,14 +1016,14 @@
   ],
   "picks": [
     {
-      "signalKey": "redacted-01f30655e967",
+      "signalKey": "lal-osa-elc-2026-12-06::TEAM::CA Osasuna",
       "sport": "SOCCER",
-      "eventSlug": "redacted-2026-12-06",
-      "eventTitle": "Unblurs After Opening Quarter / Period / Half",
+      "eventSlug": "lal-osa-elc-2026-12-06",
+      "eventTitle": "CA Osasuna vs. Elche CF",
       "family": "TEAM",
-      "side": "Blurred",
-      "pickLabel": "Blurred Signal",
-      "primaryTitle": "Blurred Signal",
+      "side": "CA Osasuna",
+      "pickLabel": "CA Osasuna 3-Way ML",
+      "primaryTitle": "Will CA Osasuna win on 2026-12-06?",
       "tier": 0,
       "tierLabel": "Multi-Sharp Alignment",
       "recommendedUnits": 3.0,
@@ -1056,18 +1054,16 @@
       "unitSizeDollars": 25.0,
       "dollarPnl": 0.0,
       "maxBuyProb": 0.5749,
-      "playableUpTo": "Blurred",
+      "playableUpTo": "Playable to -147 (57\u00a2)",
       "lineMoved": false,
       "clvCents": 0.5,
       "clvFavor": false,
       "ticketAction": "ACTIONABLE_NOW",
-      "ticketVerdictLabel": "",
+      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
       "clvBadge": "",
       "ticketGuidance": "",
-      "shortReason": "",
-      "auditHash": "01f30655e967",
-      "encPayload": "Z52B1rOgh6APYX95pLVDQRuhUBsA6nA53o7YDb39SXpwG3/pG3HOwfdRyVkfPx2JPg3Vw8LpJOdvpGJb8Vf6dPl5OdFNEFqgHC6hygA+nVlESZVmGPBTeTqSBvVyUipSc+/eOBVjaIZF8mfkUw1pXlRPpP05otjPVUDxPHoIW4EIrG/e5cuvZamq4VlMF4/+3bna+js9FJ5Ln0Jv22dvPHLpM3fNHStlqnq3eM7HJCNTArfKmPrIg8wt3mVG+vF1O3HRiwtU/UXXEkb6tUtCujBPun/4m8v2hzJYF8Dq7ublB+3XnJVFJRzmFo0PiJLZQdSLU/4iOx87Yy0p//5Z7Rx40c4Fkl7Dhxjb5TK0OWxMjV7Wv3+HJXesfdCU5QsG3572unTj3K98V1K03S5CeuNsJWagmd3mGuHeFh9iExB3kk7H0Yz4wkg5E/213s/T/fqwJX9Hl55CTCGfuFb64QYFNCN22/Gzzc6MA7M8PMglqWUGVFApmW+27JMsZ9X/6uf5e0T8g5KelZXd+ytG8TTP6icCFOYmxOKz3Zyi8ITPqj+FC4VBhUGrZWlo5Roamhy+HAJG6VoJQ+ziGw/By6ysnem246QyV6y9M5TxssIJ7lU3kXBMoOn/ndbdkhd8ChHGm/tlqMipXSgmSaxMo/DyHNyuYb3/OgHhuC39dcSXVlSNY35yxx2364Mp3NVjUP4=",
-      "isPreGameRedacted": true
+      "shortReason": "2 tracked sharp accounts ($221k staked \u00b7 82% conviction) aligned pre-game with zero opposing VIP flow.",
+      "auditHash": "01f30655e967"
     },
     {
       "signalKey": "nfl-jax-chi-2026-12-06::TEAM::Jaguars",
@@ -4290,7 +4286,7 @@
           }
         ],
         "auditHash": "4aa661600e2f",
-        "encPayload": "6s2OyHUrT1o2w1eYWAqadCvLzaAzRANNAzJTafJrNGG8B0vI630oKmG4Cjjf1u/NE53DJo2/EYVSLxNaF/cA1qmWWXNaWO8rvjwTRQd0iwtoVGjMGUpYwrn+wMwO/4p80n7tyDB67jfLbXg0oyY/5cf+7gUQj12j27hJEruViz157cIe3CgtUdWysI29BTJWuUBmb8XQLxsmZe2W3UaFcTvxwJ9JxrU2y+tGLVyQbt7Di74z3Gh5vBO6kASZwm7mCQJRI5G1",
+        "encPayload": "m+b5EWUd1AcpO1T/Ifp5nNzSgfJmPxvFy7wRbcHKo4eqvcwnbjeW2oLKaNAEc44w/GTtMbu+8u5API05wcCq+O7guZBFsX7pKk/fKEv2K7eTTeplPe2CN898xwX3/l+CeBorwT08HNWZSdUyTU6g4mrQkptiZ5uCkoFdql8c5HfmRkjtzN5tGFPvUnpV9/SdcSGOyZwAB7VR8xsVjBLvuE0mehkf8pZ+HUD2VfvdhwhzVgH4YsrBBmtkbGh+Iq4nBzMAdTja",
         "isPreGameRedacted": true
       }
     }
