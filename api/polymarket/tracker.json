@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-06T15:28:18.507232+00:00",
+  "updatedAt": "2026-12-06T15:35:38.037672+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -19,13 +19,13 @@
     "TENNIS"
   ],
   "overall": {
-    "wins": 40,
+    "wins": 41,
     "losses": 25,
-    "pending": 2,
+    "pending": 1,
     "total": 67,
-    "units": 4.33,
+    "units": 6.79,
     "unitSizeDollars": 25.0,
-    "dollarPnl": 108.25
+    "dollarPnl": 169.75
   },
   "clvStats": {
     "trackedCount": 44,
@@ -89,13 +89,13 @@
       "dollarPnl": 0.0
     },
     "SOCCER": {
-      "wins": 3,
+      "wins": 4,
       "losses": 2,
-      "pending": 1,
+      "pending": 0,
       "total": 6,
-      "units": -2.5,
+      "units": -0.04,
       "unitSizeDollars": 25.0,
-      "dollarPnl": -62.5
+      "dollarPnl": -1.0
     },
     "TENNIS": {
       "wins": 0,
@@ -110,15 +110,15 @@
   "teams": {
     "SOCCER": {
       "CA Osasuna": {
-        "wins": 0,
+        "wins": 1,
         "losses": 0,
-        "pending": 1,
-        "units": 0.0,
-        "dollarPnl": 0.0,
+        "pending": 0,
+        "units": 2.46,
+        "dollarPnl": 61.5,
         "staked": 221484.27,
-        "winRate": 0.0,
+        "winRate": 100.0,
         "picks": [
-          "CA Osasuna 3-Way ML (OPEN)"
+          "CA Osasuna 3-Way ML (W)"
         ]
       },
       "Nottingham Forest FC": {
@@ -760,56 +760,6 @@
   },
   "activePicks": [
     {
-      "signalKey": "lal-osa-elc-2026-12-06::TEAM::CA Osasuna",
-      "sport": "SOCCER",
-      "eventSlug": "lal-osa-elc-2026-12-06",
-      "eventTitle": "CA Osasuna vs. Elche CF",
-      "family": "TEAM",
-      "side": "CA Osasuna",
-      "pickLabel": "CA Osasuna 3-Way ML",
-      "primaryTitle": "Will CA Osasuna win on 2026-12-06?",
-      "tier": 0,
-      "tierLabel": "Multi-Sharp Alignment",
-      "recommendedUnits": 3.0,
-      "recommendedDollars": 75.0,
-      "nAligned": 2,
-      "totalStake": 221484.27,
-      "avgEntry": 0.5299,
-      "curPrice": 0.535,
-      "fanduelOdds": "-122",
-      "bestBook": null,
-      "bestBookOdds": null,
-      "polyOdds": "-111",
-      "steamEdgePct": 0.0,
-      "polySavesVigPct": 2.5,
-      "polyUnitsPnl": null,
-      "convictionPct": 82.0,
-      "startEt": "8:00 AM ET",
-      "alignedNames": [],
-      "exitWarned": false,
-      "countsTowardRecord": true,
-      "gameStartUtc": "2026-12-06T13:00:00Z",
-      "gameDateEt": "2026-12-06",
-      "kickoff": "2026-12-06T13:00:00Z",
-      "alertedAt": "2026-12-06T12:29:42.458381+00:00",
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
-      "unitSizeDollars": 25.0,
-      "dollarPnl": 0.0,
-      "maxBuyProb": 0.5749,
-      "playableUpTo": "Playable to -147 (57\u00a2)",
-      "lineMoved": false,
-      "clvCents": 0.5,
-      "clvFavor": false,
-      "ticketAction": "ACTIONABLE_NOW",
-      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
-      "clvBadge": "",
-      "ticketGuidance": "",
-      "shortReason": "2 tracked sharp accounts ($221k staked \u00b7 82% conviction) aligned pre-game with zero opposing VIP flow.",
-      "auditHash": "01f30655e967"
-    },
-    {
       "signalKey": "nfl-jax-chi-2026-12-06::TEAM::Jaguars",
       "sport": "NFL",
       "eventSlug": "nfl-jax-chi-2026-12-06",
@@ -1038,7 +988,7 @@
       "polyOdds": "-111",
       "steamEdgePct": 0.0,
       "polySavesVigPct": 2.5,
-      "polyUnitsPnl": null,
+      "polyUnitsPnl": 2.67,
       "convictionPct": 82.0,
       "startEt": "8:00 AM ET",
       "alignedNames": [],
@@ -1048,20 +998,14 @@
       "gameDateEt": "2026-12-06",
       "kickoff": "2026-12-06T13:00:00Z",
       "alertedAt": "2026-12-06T12:29:42.458381+00:00",
-      "status": "PENDING",
-      "won": null,
-      "unitsPnl": 0.0,
+      "status": "SETTLED",
+      "won": true,
+      "unitsPnl": 2.46,
       "unitSizeDollars": 25.0,
-      "dollarPnl": 0.0,
+      "dollarPnl": 61.5,
       "maxBuyProb": 0.5749,
       "playableUpTo": "Playable to -147 (57\u00a2)",
       "lineMoved": false,
-      "clvCents": 0.5,
-      "clvFavor": false,
-      "ticketAction": "ACTIONABLE_NOW",
-      "ticketVerdictLabel": "\ud83d\udfe2 Actionable Now \u00b7 Enter / Keep Ticket",
-      "clvBadge": "",
-      "ticketGuidance": "",
       "shortReason": "2 tracked sharp accounts ($221k staked \u00b7 82% conviction) aligned pre-game with zero opposing VIP flow.",
       "auditHash": "01f30655e967"
     },
@@ -4286,7 +4230,7 @@
           }
         ],
         "auditHash": "4aa661600e2f",
-        "encPayload": "eszyBiwypQP7OaHBcRQ2wM2P7Gbe96FfS0uKDbGVQNZxKlBXFdtCI+4lsDg4pAuPMGYv2Bz9mkePqDCzI0uozp+VoOZKs6w96imw9foMNOEbAU4tA2kcMkCb2uh+F4LTFCQN0ayQzTid46gQU4MtRLnhSMZGNCHXW4/GGWjHsVhlaxOlQqsmw3b/xYAsj/kK0t8cgSu+UzXWNxn+AXexSkhA52jwFx1Ie37jOwLkJm1Uvegrhs3cL9O56BO8n3T9I1rSNxlk",
+        "encPayload": "vwQlJaX3175uo8+Sx6mBGfAOev1DNPvzcDiHFf/cjsdwOUccIn0vLNG7CDVck/0GbYYYHYmduil6H2l0+Qq8b+FPfliF0jDPoi+UJj/ITWj0ZHyI5MGMFTsd19m+dnC+Sza9+UjDWwElwrGtfSqmTmPyVapaQ3yo8YYCWacq1e3Jcdyv8mDYUvMSbsejviAPu22tedqs8uFIOqgR+U9QJBhqzRHhEwqR3pKeNuvD4P1x52DaA61t1Qgt2dtOcjmBY5haK9FZ",
         "isPreGameRedacted": true
       }
     }
