@@ -1,18 +1,18 @@
 [
   {
-    "id": "nfl-sig-d66cd9c96bd5",
+    "id": "nfl-sig-5ece555e33fc",
     "market": "total",
     "title": "Blurred Signal",
     "selection": "Blurred",
     "game": "Unblurs After 1st Quarter / Period",
     "kickoff": "2026-12-06T18:00:00.000Z",
-    "confidence": 63.6,
-    "odds": -109,
-    "impliedProbability": 52.2,
-    "edge": 11.4,
+    "confidence": 63.4,
+    "odds": -113,
+    "impliedProbability": 53.1,
+    "edge": 10.4,
     "rationale": "Subscribe to SharpAlign ($25/month) for instant pre-game access.",
     "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
-    "updatedAt": "2026-12-06T06:55:20.464Z",
+    "updatedAt": "2026-12-06T08:10:40.560Z",
     "status": "qualified",
     "line": "Blurred",
     "recommendedUnits": 2.0,
@@ -24,8 +24,8 @@
     "clvFavor": true,
     "ticketAction": "STRONG_KEEP_CLV",
     "shortReason": "",
-    "auditHash": "d66cd9c96bd5",
-    "encPayload": "rcBjf3AISBXxAQN3L36dD8Ao1nd2wwIU6DHwpAD1o7wJULV21gmpeoTClC4KlB91YXd+XCtAL7jjk86CRsc/DP7yk4OCQoCSM/39krJxAb8K7A9c1/QL0HgLfeJ0uj8V7P50N155NWQqzrCQu4186agRJeYlFeLMJUWkZt1r1rd8NU3BulJHFbS1riU+SVkkB4AwlezfFqmrDjxMywrndG+MmoMv0sAiSfjdqj88QHJWcEybD3sRlfXERXCbLwSFS/6rUDehNP1SE2/+JWAkwOHKoozYEdWRU8+QkAcGTJFT6iaU3HNtHE2086ngPHB3eDPEvP2o9mh63tmLuUf5942NS+NTvIAhhZwMgk66Ac5pU7qzwlClrbHSAg6ghhbzg9c8UmJKqrOGvJ771aZ//PLdq9+j8HTX3OwulpoqdQONuvSZwT4faKvTX4399kuJgP3eLXr/qvx2A7EIRtsTuamPMRjmfsc0IaubF24wQYV7ny7BDbp58rbJi8VfKyZLjcq9ybrxIb7Vph0dHOe5tU9IzorFCx7J+9M+ltAnFWly5NJnghlXVHIJErR7pH7w7Se2hEYakzmzRLN95vLwfoSil7hU1NH1LP/Dj1tcJO+h7BdF/zSwCJMz0BDWrLqRuYfaYwS/SayUvAyAoCM8G/iGE6kigApMi4huGuJh4PwX6jtBaadmybtJZhqliPPVq7IPzjzQbIWbiiNUUP/F/aYoKB7HfHk0TT/hc9REW/9HUA48dZGfFkOWRQFAQGrDHazUb6G7RaUKgIN7BTKOKjpP7tYwemjWaf/dsEtCiGBCMW1m5//qDrwEhUUsupr/dbfwYzWasdmbLimBbhLeu+J+aGENJqaqo5zbVofNoOE+YMyoJ3Siye+DlFuQUwowvCN5uCqP7Xjb9a160UVSueoO5uSr6FPBwYHnMlRqQM1kQweW132g4S3gFAnqE2SCgjk41/bIG2MZByepx/TYoBRfbudWRllkfMNczVMe/OVSTEJv5z+xUrqg7DfxcJyq1YoFgW+Hc5H6raPqEXYqnA8fT3Puq61mXYFzBRnd05jDGoi0049JRzWLjkaDebySB2mJe3s74cmGga/hXZvIP8nf31iU613bqD0kCeUyaZ0aNR3RoINR/9g03qATIcrHJDlvOvfKcbhHF8efURDSzaumW9D8a7ESoTbjLuFUp/GKayoL1I6Jl2a1YlauAGC0bKYIpvniQfZ5p1Xp+UnFcimcx9gcwmXtb8OW1ZqXrm7LHysbqv4ZntWfPiX1rp0Ckx++wgBB5QiKxcs/vaLBubF1fYbq469L0btlBJkHdb21AaUm8ejMxWeurrNV+mkETVG5N3GVPAh72Uvja5+MqHU1Fwg4XWSV",
+    "auditHash": "5ece555e33fc",
+    "encPayload": "LkoDlOvkgTPJc8UtqHIjExeUHn0VmjkxWkknMHxvh6y8/mH0RgqfU6+TNIUgHlbJj1n+iTYBZDwqgtSO4MRw8/qNIIcN17E/UgJfPVGo/aCTFZmaMOIqKlCla7cI767IMhzfThkD0h2iTdi54igFvr8RAO/3+nW9edyuXs+HSvgZhHHmGF7mhAKagbwjiedFP6ezfDOygi/guiVFmjjWWl/aebRovFD7s7w5Zp1fdolNyVV4wJ9N1mEvT06jIrg5DgT+FiCiGlrDEW0bkWk764tuiKxmys9hJgdixVsq35K7ZSLs/nCwxjm//93hQhFE29Sb/+yQZ1bCdzYxmo6EQVAIH+HvLIryaHURKrFFsWYq+OPqUQr1BF2fXNrsivoAQedOtrG5KMckz/9Tes3vJ6qOlKRkK+VJIhTfkdIfhRR/uQiUr5kh+7h/gBeoVSpFwXXMQYwA/SVN3KXE3A/+wFHg+Ksv4yDYSqszGuOKIwLintw28KcokQQxslJViIogRhKB3HzZHtiwR4mhTmyDk7XZm2lakdWUV28oV508c77jc2V8l7xZ0Y0LnLlfEw7nb9T2Tf+1h3+/LnF+TNebOj3RtxbsDAr3hp3Gao6hgk9j6V26QPmbCORmmZK7FygUOveg9IrBXe7TqZreH8geiow52jlDTo6kW+njp4y8EIuylwU649Afi46d1LazeETz+pPA8g7mRXBdptVRYdBbwRbO30x1FpO/mv0MJWvx5+TRMHmUhRMuPp5F34m8GWGxh+cJyNPT/lUcgy5AYmSMv8IL3aq6PJeDri2Z9xUY18k1OhicsisKbSiOfFJjPevYe5vxwnAsLI6QC6PtoAnJsfdEXZB37Z9OeIfAYE7rJ/R5gpyc3+HZaECp+zOCTddtMMM3N/4z+piVuCCW8hFWQQJy/Qc/tFj5Ixz9YyoAP5Ak+Nq2PChspmGrxVWlHH6VFIZP0YLCEO4romALA6WTrS4jxEihqKnEp/K/0uxw4xzBBelUenIF9bgQIW2Qy3RID9J4zfjwIcGEjXYpPHte8sjV63jfAqYRlv0x5KCJPSq0SZdhMQRqBhg0N1jmUYn7L55xFpWzxcf3xAjr6ym5p8jSlvJLVvfbhxDRoj68otTT5EZQtEEld4kh984i7kdFJRhCs8cOTpqO822PGUV9Da9s6Hxr3vB6UOjqOZShrbjFkNJK5UfSnJ+fAW+VBNP5TznAN2aFHvkWvj6REUln0K+4El40D4eOnQAL6GJzhEsi2uUxXQMHPQAVDVctvrZpgnAbuBPCvQQLp1kOnclqZUFd+fU2bMaqauohzUltqx+Dyd8TySnLfARSF0HgG4pqmkeG0j5d8Tz9bdWK3V6g2GV7tzRWBwjl",
     "isPreGameRedacted": true
   },
   {
@@ -41,7 +41,7 @@
     "edge": 3.3,
     "rationale": "Subscribe to SharpAlign ($25/month) for instant pre-game access.",
     "source": "FanDuel \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
-    "updatedAt": "2026-12-06T06:55:20.464Z",
+    "updatedAt": "2026-12-06T08:10:40.560Z",
     "status": "qualified",
     "line": "Blurred",
     "recommendedUnits": 2.0,
@@ -54,7 +54,7 @@
     "ticketAction": "ACTIONABLE_NOW",
     "shortReason": "",
     "auditHash": "31e2504e1862",
-    "encPayload": "VVZJy+9tbSS9qwimUZr6ua8/lXvQfOdUr0KkUXrkyheNKd7b978DKYi2hYiTfIGb7PZU3sqVO0eQBDuBMV6GK1QCrknQqNaUojL+LifE1sUeQDG482VFrjJ5h1k9pzanE3HeGVfqraCvv+L80tjP1nwnm8O/1DSjeQVh0WOcnyGuVXlOrnMArgbpV/Me1UF/D1vzxtklwyUG3w6pixZi1pCmM6JawkYU2fsSw8V9TsLgaAQvYg/85CY3BSL4oqB9nKE1Og6MFlNTMUdITnFmi7jRyVbc/wgc5vXeldSqjKqi0PBK6Rudu1xN4EuE6ilSY/645jMxPvxKtCqQn706sndlKdGTR5FIIIbxthYeWCW5pmCFBX3S8DunWzJ1I/a5uWTq1uTfnKM1Uvzevja02i/hvxIo/5n/1/TUMRRtZbagQv2yGgAzNB3hqfHFoNMvkfLePQnUESlJg7XEi9i0gcpZa43XDO9XKfIVAYrALoCqkN+V81+GbfvFvV6m2O0gtw9IlSdFKdi1EChfjW6hrj+9wxOX/oEqr8rmReNfanXlN27oiXykCSVyc43oVJygzFbpNFXk0cgRVjE6ABGjwrVd5ak8P4Sv+mDk5J6H7kUz1XzIRG71vUwFwAoDyQmrD41DKYrdjqtYPgrKZ/0wWBDXaHj855cm1FfIgI6P3vUL5lU9LrSzPp93YT2kGKqxFSI99Ox3tzVnA8WNhjX1lVfoXAZ3wuFp2YiD2+sEzLT+XDMB1uoISfqgIAPBs1jSvzZ+Bho5NAYhOnmwL6miTak9DDOP302Btf/NY3FMul3Ph1tQtixBFGPJ5+jrDB5iD3G+Sr2afNgJzHT72O6GIJFr6VJxqk/CohfkFl58TzwdQVBFriQZk2tZR9Z5FOOCFqsdOhHe5Ou7skXQTS9fu+pKdyX+mpqyN8OyzhTASjOtr6Xi7A4RnFRhaaEv3VwbtemuBV9FSK5vNhoFhdZ1BEvUwLAofseSdsaOCCmCj4hSMEh7XsueXn7liNjBVJb8+tiqQE6ZkVRKOpO9xs/kQfIxPEc=",
+    "encPayload": "eIYFyXwcDLv21Sa7ccPZpAI5dxvmBOR/q4kRYjNgtOSvk1kyqckvq3LamzAfQUc5C/aPVrZJDOfSFXh7BgSSlg7cD4OaWBGzUdhHVObeFgJjdiqGmn4/jIjaZZSurRxipU8xGl5+56Vh73+ll+wg177zKJvumtlgMdP75/Z5EVj2VTqRT4UlvzhHJ3ZVxzPtOw3lQvOJC/HTykY/7Kr5cZGAxw/1Ka4JWpbfjaB01no5W7jCcjqTIosngQKnl+otX9AprZVaWckYl3VQjxHaIZBBr2Ih9PXT6uECh8jzuLdceZOH+yyt/JkOOxqS32R2AOEsUmDHZ0GcR/NBaQHl/WQf+qR/EoTHOARaItpOzFi1LCXir3sonhxac6k7Q3ZnctXdcQ2Kx2m3UVW+ebu8sLQV9m7nX4B5esJZA+1dTcrBDQeQQX2XztX3uYdWxg2UI2zWaY3XsXtLhzSvMueXZUVRHIMepqz26VZPYFyVe9V7E1ifrjr5Ta5wtQSjSfvou/d8QmZG5ri+/aAh1DMvyZFQdjJm3SjOPTxdsk/qNtGHOz+Kq6TG2MfSNqsdNpLP/HRsf0XXD5HDrWJ8Y/0ItFczX7evvxtr6Mfje5GRb8ciSPI2Xz1T76xJSl+j8GAVnBG/7wdPPElKgY4/Wf5nk7wQVnffXg8abmavVJBj+E2f249onJatnN/sr74d6prqN1LGuK9/FPoL7krKqbdfEzefBX7mFd2Z3Hg0dCRKy4DQggyiMgXVAtji1jcRdu52SbMm4t7qfbzwj2i5G/sJ+lrrVZpQGaNixfjTpV745QKZJ/JkTi4bUzqTki9pGyy+hg6C3OCuqH9WfooaXaGBE8Zz/zAD88kaecViHIKEEjvYQCOQ0JKFg4AGYapmyQKle5dc2VQC3j48Ync+FIkqfCJhWE5jtDjYusy7kkLFnWqpIQ4Arv3FJA2farkaL+NJVXLYEgi7q6cazPVQwrkYrZ/8JsbY9xDpL87Kt+NpUJ0poQRKzQ/ygCwAMBAy96NQMpcYwyfvPyLk87BCRUinO6u9J8Q=",
     "isPreGameRedacted": true
   },
   {
@@ -70,7 +70,7 @@
     "edge": 3.4,
     "rationale": "Subscribe to SharpAlign ($25/month) for instant pre-game access.",
     "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
-    "updatedAt": "2026-12-06T06:55:20.464Z",
+    "updatedAt": "2026-12-06T08:10:40.560Z",
     "status": "qualified",
     "line": "Blurred",
     "recommendedUnits": 2.0,
@@ -83,7 +83,7 @@
     "ticketAction": "ACTIONABLE_NOW",
     "shortReason": "",
     "auditHash": "e3c0dc78c1af",
-    "encPayload": "/b/LHZoQ7IWmnSbKB4s6+e0CK2xYuaDTGaqIZftVxmFZiQIdrydX/xABLLPyX84xVhYkAtCIzX6KGqp7k0EEVpViUw9uR5lgmWpiQHTj1NbFw7ybHJMrp0yfUuaJiq1DzHjtmVeUMxay0cdd9teGzJvqxC5anPLi2lGmAK9Wm2R/m+j3R5fiFXusLWW5Ep7bsxlYB1r5y0ngoFK/nKG75qUmgj6bHEO7X0ZSZAnyt9eiWW47lAHN5Bab+So37244j6J0ekKgW2tbSCipJ3BUEaeCSoG2mCr74jTSd4cCK5kDn9Vu3WEbSJF4WF5LwGSqn0y474W45pIXzHomMnx2/oKw8j1dkmRWninsh4+BkcD2nTmfwow9hh7aD5eZW3hFPhIH2io/6ZBi/E1TizNQJqG7lvmAjzv3EKbcyWXTRuzR/GlAZywUm96grp4vJTlQ0Uwx6eEmK9GsQVkrQ4ONq6mGhEuQNAR8ewLQ38rm6Gjq8/O8GzXJ/77pszQFb8aTiEU18f0dLunur9Th4Vkwx3q0Uf0UlqIu4gS+XgpR0ki4YUN8eKMJtMXHchhkZNkZ0DnMcaEUaEVkkZhDZPv798cZ0h9OM26tppur30SJoFwIEcCrr0PdvuyBQqRf4gFQFx5US7j2rlj0shKT2wyk7XWzKJmU5gTvclF52hwiiAvxdEN4Od58VJkQTID+HprLEgGwWmlQc/D9Qavbq184//e88D5hA/8b3GdA2IzwtduZBxBen1cJYPoVxspxj4EZ7bPJtRyoPnuHCM8AWXb9vs/sUqnMR2TiyeLVErEMelAr8SgN7AU5JxwV/i3UjcUHtiIBxExo5chqDX80sLg+c3yI8qFDITi9q63je4SGNYLaNteakPSsVPZgQVRMQcTTB+i9Xd/0xKnwjnqzy6NMMii/5H5zmaguNFrG3Fb1uXLNeLMBTyYdLS9F8FBA5sEWct+NUfIzJLT+IQURwnlfgoJUCA2p7gzU57ZMfAP0cDYiqap/ntvoNfbiPPXeR9EPrNi/mTuCf4gC",
+    "encPayload": "pWdgAnZKBVWfQ2nk1U3y8UhH9y8TScT70gG7+ZvQ20jMBLirQDUyxF9H7+6iryDwl80Nq8SySqMn3lz+h4q/gj3izoFQtfCe5YS2PZZRGz1JJDExnAfkoH/APknx4TE4/pQqCg9OymWLwLLNG65yojQKZm2Pk/ZTx+K1gTl16qy3VAd0ajF1D9upgqnmcpZvzQXmshdPtGb4JZzVT3BX4JIyI+XD5e0tF6rNI3oTxNA8LuyP/2eQU3Y0bEY/VW8WCAi5yaed3KAmorUlw1ZcbFdacpoDi+He2ZWGzD0ij3Esq/uWtyb4XtBZ3el5P7TGrruXuif/pRqAlUFG11DqWjmdglzvO8AImFBFbdu68FHscMXUrFdtvcXQuesMWyhd1F9IUcB/9wtnPSkThiFkvrz5czpIPa/vMkk3vUZe8boz3WNHs9u2Ot89nw8kW+emz7u6gz13QJnM16z+YZcbkGaeHd/frIhGi28lUm1mjlzwZWWLB4He3tZwrsDffx8GglK0lQUSz016SN0CVOQ/9c66qsyGgGbK/xBgmt1z357iuwFbJ2DK7or8Wxx9PgA/4vNSQ1iKxeCkBySqZ5H7TrGxzvNctq0uP7a7EEYuTTpVkYgyxOpYmjBti3N8l4eIhKF0s5zztO/x0nvETfDVQGt3gMfZngV7aVaZQlZKvdOrY03UrM5pdJCFjLhDryoBpS5Bt/VWqLJ3+gkomYASTV9i1/mq4kEyYxC144xwS0A1FcOA8rEBpkMmuuRlPlkCFpBzrsV2l6iKwQB+5wi18P/BWn6U94mdFYfEkZTIOkOaRtI6StCxQ6q9sNaXUJmhmTKdBYClxcakV8Q8gW9H3OIy7N1pHI9dvEnZiyuugMYB6PFWBgsRPT+gLnM/vtlfGi1LZygo/3+oOS6zCASXRamWbp5/LPCTkl00Iv/uElE3Tw5LjlgdZrovxwGOgF/jz5m2UY2G3QYEcJz6xjqQHXfS0S5cQFebaLhMoY8HwTCAxKbdSRGlNRs38WxKd1EGjfRQggHULlay",
     "isPreGameRedacted": true
   },
   {
@@ -105,7 +105,7 @@
     "recommendedDollars": 50.0,
     "rationale": "Subscribe to SharpAlign ($25/month) for instant pre-game access.",
     "source": "FanDuel \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
-    "updatedAt": "2026-12-06T02:05:47.275Z",
+    "updatedAt": "2026-12-06T08:10:41.451Z",
     "status": "moved",
     "playableUpTo": "Blurred",
     "clvPoints": 0.0,
@@ -113,7 +113,7 @@
     "ticketAction": "KEEP_LOCKED_PASS_NEW",
     "shortReason": "",
     "auditHash": "11612bad15d8",
-    "encPayload": "v8qXkOc1fppg4m0uca/px6xwBHD7NafSNneNVb6mZa/QPH9QF+l5UUr0hbekGxdIepx/vhJffo/S9eJQkpONkHAwzxL65xCtqnzLrATGPKJ4C+UqKEQ4LYPwzaCEqH6ToXsObGOApRJNSf6layQ2LOnEY8eMPzh41oaof1wd6rAhB7h7fvWbofRScEdqoT5uS9fypEOe5dEQIMW5aAPMWhkwMziEdYQYCVhoaaQmOORcdXg0gSKyP7vNiWcuSpWp6falFcIOXTdas8MapYMi80yVeVe1grsqhGeG9Bl/aCwzyw+0azBdT85P8ZIl3Q9YeDbYxUbOTO5m0gJsYY8jeR5KoYINw1mGnD4yEVMs4SGNN21Q9SaHM44BH1wVp71AP4Fm063Ux88ldZ5CJ1WuGWhe59QZSgaSJu7RT4+J55iRqzn6uQLLp50FhKND1sCdBRBergLNlw4fWsFnFmEPzAA0UAWIrLp9o2fnlXw6XSvg9o652cJC0GVvlGLyxlbUgFE+umzaoaJovgKi8LqetNgEuuKlZfCsBUgJwVGj3b65vyHeRtdjA/BjM4YMFfSMKApe5rh6IIwnQuCndyrovejEA9QDjhhX4EahsZrnh7qViaPAIlZs1ahUP9s0dfR8mjwdNuEn1nwAJwIMl6XN2XDM0caQ42xJG+JmSAIswgUlDsC9FIGjU7OZ0wHA2rsQDXEGgspR8JSLO5qAeZTcSl08KCRSpk42VseMgpNdp9Jqtf0JjwKojJwOw58Cy6glkLUCDc3kykffHQxbIhfmJdza6+HcafsPUWo9CF3KQOGKIBF4X0mK6U7o2TU8xlt/XPRoEwoonzUxKnIBC69M2kjNESNqMx5SVCfk404QXSvqZaInwT6zpTK/6CGsWbImiPcAlKoQwNQVvTsR2r3DUB8lhYY03+F1qYUtkfC7l/vNZRKdzUzU0poSTLUrgaXfZO1qTdcWXXVuAPL2hAFMHZIA0PxG+ob+QLEATHL+Q9+ApTkMNuwHk/hTT9a7OvPBkjmYWhVRGxkVG2Y3V+79vyoC2I3vFNL70tIvQs8bTANdxi11k6FkrBbk24Bn1zBV3gQGxFrw00jpxLXnwbUivtQ7ia8M6imC3IXkTH4f6fQ8j/zaPprHb0wygPboUBak2qHb5HFysSPKN5g7H1286Ov26h4BHskYZLoKO++J4oa7tZNlGaG8PuKlrwjOIdRkShWx5qkqTslyBN0W5F29b6pQ43ZCc0wEbxuPOUdzGIUP+7fqKLyJQO806mNucPuHDLSrPtK6eBphHF77LH5uwztbpl6l35agr4p8T/IsfeWtPFZSl+8dP3/+A/jUjd2raibZ7gFqx7D7Ve3tvszk7+5JIXnc+5XUeveBJmojWFW/LZKQmCHkEQiOaoYWWZsDsmnqLMmjfCa7FNNz8bOhk5EbuHOFV9qYDkQu8U05rQNSRPFjzabixjMsEYuGejlqufIE6WYo7/aUWhDt/3uFOzycKWkiB+SxVQNl++o545FautSlcZp3JO3NWg/zBn/o1LDF5/2tvkD4Jt1mN6uROyKUDU+pGFSRu0v4K8OEtctq/ufdCK41CWFU8E8eB+qzD+Sn165OvXegsQLS9llGDWmXikOfmxxBlH6rr59D2gxf9ex4UGIOBRArp50=",
+    "encPayload": "naskmzykJt7YYKuJZytXi84wI9pVp3kvJNXcPz/G7A0MA5KxU3pbp6OpioMbO3Xqk7agTS6q2fmpMQ+dfOsZCa5qNBUVd2gSL4c5IlRCROTVnEUeniBIqXpmRi4UxFHtgWMX1wEESce3vTt2InGua+/LpkHRmJ9RP0fVrXOdZ6SagDVtZlgF7EHAv/e0G/TIjU6YKg6hCvnbb0QGYeLt6gLlerymUZmFv2IbcDDNqzC1sng+n4jJ3kcqmsfEPePvjMvcVt6WCNTMnQEVXfEkwPsrclDthszAUKg61ESfJ4v9n2jdL0ahyv+zLBufTXQ4XFp4Arv0WwYKlOKm/pe+IDAaihciI39TnKjLP6lY+BiKVbqpVNTc+voZnP0txl6FdETB8X+7TrjXwUq4Dns9kmRHiQ9qzsDpo3wAsH0KFyyhEl/YghGjOnL7gPZmhO73QCIK9C9NUZj1mp1F6+qiBrRRMuol+uR9JfqsTj/17SaWxYjdPNLwaFnjG8iDDum+eN5PKymgjFkychANlY3XWCX4Y9W5kI0+4Rn4/3NLuxR5ErbUkMgKgBCmmaDY7Yw0NZRH6ji7EEmRVufKqJ8fSezigDAqiDkY50j1VTYGpXDTx0hHttSwQk2/112RkWshejh927WgrjWkfTwiXhAlL7hi0fBVgqgxiry/uR1tlRxGjjYdFNMWPo1eEvI30V3cF+v13VzpCg+5NovA2a5+HFSVf/ZAXcol8EOvtJOObFQo24fab0Up8DashWcurfUQgQ3tGfZzBl8CqI/TYUHcpIrv21Zp90ShZUTFrHVAfHxg4AUPdBoHLGpb/1y00zUERrNLySgkyXGP16dVHUPkthctzECiQdPvSyIekBMKCn86jHlWExY29ZWCvQkD4X9UY3SFeuGJJ43ga1nXCVEht6VMWNk/l7xyPhlL1w5gSFk29XagKjhxQB8rhG1PNU3NNxzg3K8jZvAEOttlFzSVGIpaOEOzzL+J0JOvgsPchBRY8MEhuFN9p5PRUQeHtwKndXpYXy17xAacYumvLTVxDhOvRGDoULuAZnLMekfKJ7bjIVHr99+21NWxIxd9HbtIrAOVqsgqzbiTyU9//CPQT49iSbYWTO2hMw7AmZ/CzmGfyIfHMKWf4F3wZPXL/pqgzQRe4NvOyWSGFdUFP7tRZ22wZhdtC5KCH1YzsoIqnK9TQz0URSjRCQRPqgqp5cZ5GE+1IX9AEg+rdJOAevE7WPUOK9Lnmu1796/3C9e/cPoXyv4vRgL6m1HV31JfR4igY1ZpitMMpWhnsEcogpPYqAiz/fSSqSylJxMTYPSFxoLQE53vtCmBLxyJjHk83L215cTE/0rl5J69nJJEwmR8IIgTrcWMEtjYmeMnNImrwHdQWZ0MIGgxy2qkC5wSVkxi/I5v217R/8C6OYS0MnD+aaHHAB0ns38uocbYqZIbLOSNFQDQeEujVb5cizGmROyy2s8XLkuDyWncaddMrFpza8eM3kzJOSAGUcI7GFFK/A9UjdTLQV5ahw+kKGYNUwVRN50oYdTjTWEThYQxFnYoMqbVFvvZ/q56609H5ciwmZ7W/kb19OfaDmt6bxD9GueikOQBRzfPKA0vZAFg04qaE2SzM0Tp+oYHFyWfbqRNnl6X3EduaBCEyyfcZmA=",
     "isPreGameRedacted": true
   },
   {
@@ -135,7 +135,7 @@
     "recommendedDollars": 50.0,
     "rationale": "Subscribe to SharpAlign ($25/month) for instant pre-game access.",
     "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
-    "updatedAt": "2026-12-06T02:05:47.275Z",
+    "updatedAt": "2026-12-06T08:10:41.451Z",
     "status": "moved",
     "playableUpTo": "Blurred",
     "clvPoints": 0.0,
@@ -143,7 +143,7 @@
     "ticketAction": "KEEP_LOCKED_PASS_NEW",
     "shortReason": "",
     "auditHash": "bf5e19c54537",
-    "encPayload": "aFKbWGfqs5J5sE8yQbl1S2vGlr8SMqxw9btbeq8H8i1uP1WxoLkDJ8ccn0JrE3N+yNV9Idw+44tZJUmpadvn9crNaTx/WffUltzjjcyt/6gLOTa51RprCk6wpiScdzpUUMDz//bvdmwoALxrFYfUCGq4rUnsMEmiNecAfUKe3mjbuXsrhu/M9MPYjo/ysYwbvdnbItkSZ3wv7ywKA7PDpdaAM4UTk48oTMOtnVwMJBX8bEsIgqbgO0xHqFRREf48vH5B3zw+3wE0pQcUognsaqd+uiUkmvb200CdclzaeOhNT2zJMFjOrI/96AV3tu1AhLKBBKNbwA9W/u1p3R0CJxyIbR/XAJTLehTc63Vf4GCEc19N4Oc9o+6HL8wSpFdgT+KVESmG1RBcE4ujyhpUQfvo60BwBluI2uwnKZtH7LL5aeAx+lM5VbJv1YYZIrO4ujTlNEeCDcKFjMpKvZcj/ld3AxEFfOYS2VPKEKWapwPAo3CNdhaQk5Nfvl3ognUwRKEmR+1CrTIhTeGOJiYqrQnuA6b1Lw7Fyq6dpcA2fA9MvdZ22MUGpi+wQ2VFRANNxz2l8FUueNNRe1/9hL9jmBNjX+RE5q2c3HuXxxxE254blS3yC1wUFT8pPLtstxqe4pqxeAFIy0tnS6igZ3SEY7+tcSG5Ce6q6jsggJU/gglXk4yfXurIPYsJaUsxdbUVl3BFL6K57SXW6ojUlUGujaC/Zl5krQMIbU/SbCcovf4jCiTEWF6bGujGB6KYHSAiC7D92Rf0+JoDjKtT6xnjW+xELgc/ZDyjP2RxMUWRDpx2kqEMdZ2k7fGGR39PhUbncuwehmUyigJoQjp3Fi9NBB9GwmAvrfh+SPU/BFupKyESpE9e4WskDnM1kBnrzMc80suUsGb0dRV70Dh0YEzx2VyaFoRUQQ2f6oSz79oGkEcRQvtkxMQR0WBZn3s6H0rjgwWK4wpnJMVq9X17pNBPLVEfWjp2HRxhCVRDTqOSXfJUJY48ZFr0FuY2mz+vv/c+k5VU2oBn6Kh8gV2AMFF3UsXftxay2ZiFj3CYAaptqRLGHlDQh+skHLEruuH/ubsTGKjob3kNVVto7vpyfZgkGv9F5N5z471cl5SRD8uCuF9iBupXFZDwXaUnYzKXWBUQWRajSoqCf+y5uayed6MPLCZi4xAH3ebdbh9xgQQlAism4cKDknFcjdKQUrTwdSPXu8LLaCSs77RKOEfkVGVMne68Nbaf3Yb7w9ya7ZGL0mUqbddKPd78MuKXm4973VBQiR5brgaAZVCQkmZN80Ei9XbmJBwsvBzWODwrjZZpbBYobVgNGUpvby6aA9rEClvLRl592v0Apu4aJCJbsCz+g+pCoFEjl6yBDUxwdf87D6t53Ist7sS0y6h4oufHyHXLHN1Jq7qiNhRWkPfX5xJggIOi8x3BgTUiGV57XNZfYLrObS6Blpx46z1ukT1Uv/XAObY2hwGX6Adg5flVVGdo3YnGsAHqO5n69Q3rHzwkJ7Z12FasaKrCcdjGrA5W1U8BMh08z/FHmVbUQqxn2Gn4FppbYhbr9FJmhWbhsQNk+UgsV1MvWT1xIDjkpqI=",
+    "encPayload": "YOaP+kUwgqITksqOVkqcFdtclzgGX8ErFQGIE8Lnph5TVrSEbIO29lBjtJdJeUonrr7Eyoka6HpR64LkamWRNWiNnOIcDiStMFxmGa+Fr1Bgwyf5vWZaI0AOP4PisG5hJfHIegZsNuoMEIEOl/qYq2t2B9+heSVjBwU0uWVcUMieiuJ2XjqxCRYyghyaonWAlWBypHk5nqhoxIBhA3T3e9b2fxS2aMmxgOPydEnwaBZ+mb1OPbdaqSXzwCHcK05rMb3J5W9E5FMilEb7ywRxm/oh+feW7y90vA0wddQpdsiVRIioMSovNINDPPegGQENsYwQxBpGQh75S22m/TWCaIBFO2l7PQ9GUxdFX6vHLve8SfXnNNkcoF7rs9h1PW6IFDD+Y8KEELXlGVnLXYmkCGyMTXaADGsArjxm+EBA5PsjC3pAjE6N8Kmnjz1Wuz7t6nTjdK0B3EzBNwbipci/GmT4lUEInZ0Ko7rMymZF62O6rn4oR7ihSVCgh8MYZ4oKXwDA7w7wPf0g23JBbnNSdWPa+55ixXOdIf8dqNW426QfOVqrT1CiW59iNur2Y0R6y1ZRLt0T+aH13aTVYDRHEkxiN8R/irh9JPVEPXcyCY2z2lXah0ivx1k0ppAm0fhN1yjcfTT13FvUmeDJgSta8+VdgfpZoihM3LBIjjxWwbC2IXtnYUZ6/WaXoTcNpTC9YXINZH4VN0qPJTOKvwJRnu1x5f65081HjluCR+DdH0j0hgEfpJqj9BhY6maKdpJGuKazzVUUphH0ULjSQoKj3FlowSkusm5P7Qy2nFHI7OnUdVBrYKUvwGjbPUL93ft+NIu/EylPnHGRQbx7cGfURwyxaowbTz5dQSu2+qpIfOV4JV1pe9laICwI81819ffhsNLuzjNMbSF4AuW2z0Yo+ghGkLGAonVmtaeawoUJg/5ksITNtdpmz1p62h7yqvFjfDO18Q/l5Ti9xOCa33M7+Y6M9+ftfariGp+fMJ6G8kCAev8zT7oPghqJqsD5cmh06l0UW+jXAcl9OH6IPYTe/kpqDH/0Y8fdRWKzuBv7QYuRKPfvRGfmWY+dA4gf3Pwe4dBdPPy8vkgIYlvZIMdZ3tT8SkbqLcVDrJ6sOHqYu/6le9CdCRe816bazOChQE+sVXr3JrkK3850VsrL+PgcNTVKgiLrrCEbTbYPnIs0UtIaurzEJ9C03uDqnlSc0p8bjL7om9AaOVlYEvwl9dhCb0/SxOYjEisy7ZcE1ZpLXt+fFpzhoMCH8DcjGemKFBoKXDx8NEz4cI8GqB9oyG6DwV7GPUulYAUfFEMTm9uASqSuCx1hVgeC9NmqdtDQrQTW/focdUWz4UyDl0LicpExGTXm3hsC2IXDZHfFsTTcvXf30JSZnztIJPTFjW12ZvZXj5sCEzL3AhaMk0tXcc3GpePOLFgRIC+CcnkmRozCPniWL3jEmUReId0ORHSV+7BDok9fd1MyHwd6I5fHivfUSB69Zx5ne3ISxS/iF6lcofE6g/n+S/kg0REszc/m6ho+zZSq++LEkRERwgSNdRz8gjCJ3iuXZzRUi0BP9XGv8rAfxDwKiLOJYPWGxSQ=",
     "isPreGameRedacted": true
   },
   {
@@ -165,7 +165,7 @@
     "recommendedDollars": 50.0,
     "rationale": "Subscribe to SharpAlign ($25/month) for instant pre-game access.",
     "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
-    "updatedAt": "2026-12-06T02:05:47.275Z",
+    "updatedAt": "2026-12-06T08:10:41.451Z",
     "status": "moved",
     "playableUpTo": "Blurred",
     "clvPoints": 0.0,
@@ -173,7 +173,7 @@
     "ticketAction": "KEEP_LOCKED_PASS_NEW",
     "shortReason": "",
     "auditHash": "8557bf636d7b",
-    "encPayload": "AIacbciIxX2ld0kaZM1Hpcpw8eXcWz8FNSIxpVu87REG7XoJeSsOJMXQqDd8g0dznTU3lUksFio308iOAEue/68ftv83agd8/k8UHyvyBgwUaqHbsrD8jlgLL0/oIdY8Z8DZhAEebAccsAXkdEeMsGW3BxIJ3kN+PUTXQmyTa8Is14WQ6h//HtjUq1RbFm6brsvGvavW8KId9CPwIQNv26cQ+Yew5SNip/KBfWharg9PebadZ8fzKXD1IodOOk0oCAStLXXO4NJUF8MBO9Kwad9d/h4OGXGakQaGr5ehCEbsLu5/YKnEktz3bbXpaePKyH5j82hnWHJufJ8VKUfS8UwiEq8xd82dbVNEz/Wzzf2/IGzwC8e4DdxUopIAEsbdjW1CilCVlf0baxsF1e6TzyY11lEo9wIjAevA7QkjtqT7GPCyeRpEDiM5Acc+7AR3qdKTMkYLJjLUoGNorh/tQpxjHeP0hmtUGi260Jzeqo1VPDm7HsrYcbesgc/JkgOcW4DXA1Mo2swnWI3BbMTK1BWCTJS51oxNcN7sHNqhGhuI+KesyJcnu1tnmmPFVnD3ZjYRGDPzxdp3bBC8D5KYESDbPMxaQrcWPlN4jUheIRzxtOqwxmSxJdL9Ywq/fcwjvJ/ME16FAVly0qYWc7mBQQ5ri37tlrVqcNrcuKGrIsm/yCLcmFuiJAzS1bBByQRBMYKJjNkuuWMES8+rW3iq6JwGoUWUr/xi2m3nW56EofT+mJ5+qLsPals4Mkci0g6sC9Sem2EQxRPfaF/UzuFmy9ymvw7h/U7MSTJVVjQuXVdWq6xFlM3AyB8damug24rSQ6XulqNyy/QWn2B8nGOn6nPhvPIKmXFMCmODbRpjaVZlfR32LENjDrWK1qStO63+FdcW2AbsKzGRVMCapPCwOPwIQ33vQEnOTvtTTZbMDZH0lAP69ZTSM/KeeSop9O9DwcAwV8dk6adJTyCVmEhWJi/3hZT3+Smq24RXuESVqGyFiLYW/a2BWJ4xgGEAe7q4dvjelSTjvQmdUZr/Uw2PryWkYOfo54uEldRB1jJVTFX+OzwafvUiVuIr7DEgvxIuKvS/9zJusol9cDVMkOcQr9B3mfu9yDM5HsyK4tmxx4FW4iJDo6Jx4fj5Nw4u642Q9LMSkQmlZuyJcsDoZ7oHyBWEK/als8QuDr86WgE0EvJsJacOPE0/FpJ3Uc4qoTAXLOhb216J7ZeQiksoQCm1I7ItupijnjP+/p7CL+S7xz/W0Vpkx2bYolSutXxn/RLgWhQ6ykZPCIdIPrUBX3tdeUyx+z4YpBAmULMV2InkfU+9Pe893As8djKx3/B6bapf0Lsq8r+lr6bSM6osjBRB3x1yGBSdaUIvrCg4YPYZH/kagxWJtZzZfPbX3XZao0YA30IPtLShVRZh6Y80vsrKLDBY3rgHueR4wkjFQWpYnQ==",
+    "encPayload": "wnq8dZ9LHbxK2FOqgxaALILOf/wX0FOxre8AFkzsNAZWZb7i6HQSQiqFoniJkZlNAodwMLJ0PbdecZlv5W958ztpZTNyztDp3mkjjlqWz+KmcGdw3vD76IFVx2MF3SVooGml9c+cmeNR822652GM0x5lVR6NEvjuwGCtx10Pz+eakpcYIhQkcx0pGXo6yS/VVQJCzKCleQWNpLzbIOJekHggU7TkZZOu2Wuc+CGqCkgttmOzvDxWaspMOlo1qdC0stMfuleIDh3BN3IXSwFGouHt79baq8uafVCUSDKOCCpNO/w+EeuLFiAN1eBQ7lAxI1BJRTvlR3/UPaEb6vDopzXlSp7+2p43IhVGWYcbXjPgUsW36T9IVrsoeNyvCXaLHncopFBECOmnNPLQlzTDnyt0nrGXqLLcc3YOKXjaO38ZcYhm4qZzlNi0ApPSlfNeM2SKWLjSnlEUio2YNQlr4bnUvHCpLgGFMf1yoimT3Gyiuku4B3Q1s+NjfWR+yrY74utdU1ytIc9r1c3Ul5p93NXxvHNTY9H2InCLSFYyyyQKNAT/ckvnYWD0tHRQFvZKuTJ7pjk18ng2OP4k/JTndozCYLcAUpxAiLaiwLgEfqqNe1KZ82gHVUbOiLnbR3Kt0vt7dqtRp81iLTuTbJT6tH3nu02SBxB5biCF//K7aGzve2abupcwTiX7s6xv7MSOlhAbVnTVQPER3oqeFVcLVor+3DPdojAz8eowOJ+xHW6Glb1OPbqrNYiHthH1AgyE0INqQOhpIng8fJ1028nZtlMktjz4igNY6mTG8s6x7unLo/cJ7d9l8bmThCoiHL42hgG1Spa8gLiK0cJFUNYSSxQW7b3ZMw2C2xT6omzQfjQCwTtqnHm8HGTMCWiqn5o5ACvmvYgOv00vdNarM7v+K57wBufyjFAPh3xpYBowTgiJb/urXQ5UBwZ+KAvFx+zghRJm9dAWufQJbSnGpxPtaNJCwViBxtEBfrJqDjltNayfxni3cLx6Mvfl/IgiaX2077KUEwlVOk7snCO7f2fzEhH//0MgqjogCP6PUnASPUsMqZVkLAaDo/I9SQINe6ToXkY2Az3UBVTX7ZXm7XBX45rO1TbMUeztqABjRlywearmhnd/qmdBQNTSytJ1JDf9cWWFBC2kob0RuByJQH+YrmiczQ0MZpBLSe1efC1bA/y6On4A5b+FWEsdjurrpOAVxz+XZ3gKZtXEWeTLyyqXlzu4+X8C3qd3hZHZieBjXEu12N42GOdd5LFfa7N7f46woyiZ+/bOWD7cCWReEhhu12Rgus6wuRikulwhakJpkFLungsiF9GBC7N7bygm19BYYqb5Z/P+EsV/9KKpY9EY3wfzcXdmqAE3q/BvqoFUb389U4ogOlZLbwSBboGtbDyBhqW/71phyDxdH/Rzr60nh6mcIt6UB0bSxCfvqdFaFQ==",
     "isPreGameRedacted": true
   },
   {
@@ -195,7 +195,7 @@
     "recommendedDollars": 50.0,
     "rationale": "Subscribe to SharpAlign ($25/month) for instant pre-game access.",
     "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
-    "updatedAt": "2026-12-06T02:05:47.275Z",
+    "updatedAt": "2026-12-06T08:10:41.451Z",
     "status": "moved",
     "playableUpTo": "Blurred",
     "clvPoints": 0.0,
@@ -203,7 +203,7 @@
     "ticketAction": "KEEP_LOCKED_PASS_NEW",
     "shortReason": "",
     "auditHash": "3740a4cde008",
-    "encPayload": "q2SmTpNjYljfSz/FZmushvrSjqGYrfZSehutv/dDbvnAtVTIuL4U17s+JlHq+jt4NqzNDlu4rXRx92klAAzX/O1owhJcJYQ7+9tngT+pD58M1AwtlFR/Z/zy0aULb7ovTDl7uD+r3yVd04Y3XGq2Ai38f1mKTjpEU6Wb1K8EABo4uGc+KYqsjwKmfXK3i2zF4t3YtEF06L5jDZ9TTcYjBytlj4gNdWYV2OE+fQHMqeUKk7knfrx1KPwmT8WuqvqhqPsjh+91bHbwD10FpKN4ANOgXhh2H3JO6kn4yxOJwCtm5eXZA76F0hX6WXitNIiGGRpaRMvEM33ZfSPSj3DtvN36ByOSW+kClT/rLTqA6Qx1V8p2MNvuEBF8Wp7WIV928nMDud+xI6sf3VV5Y5teD5yEpBpzonIWkA7TwajPWEsKff5aH5inQ5Zitcy6QdR8WLSnOrRs/iXZyaSisDiFPBJrrO4nSQ8yj0ZfoGIn6BX6/lzUcqeqJ6aBmTTzMvPb/mmgYUch/s9b48cuyA5EIrGgUsDmuWikwLu+ISAP5ypaBSPjYPi8w9u7HXe9YoOZ1r6q1KV3RajglU+V1jF85Z9tZEHOI8eM1S51CT+5f056dJ7gKU0emzaBtwLQLR4Ii1nQnKZSUDuLZCJS9Q5YeVdbKB6nCMhdyHBGcTj/qHJiJoQ5vf/o1CG1MGdml88ynpthJOJU+lVpzgUnn5tn2lRQeZQCeldyfW7d/5EHAv8jJB34Fj6yG0KIcv5KSZgtBdT5tZxQhzJkSYD0zmBqC9MCTmxLvFzL/AtVAid9eiolJdn5SCwZ7UrqmwOU4KteJQQhHNxC6e7nCz0gqhWStz+Oz9AU2Vpv32QSf17WRwAd90OXj0vQx6JGEWbW1YR2fIGPpkDUQTEIdiI+8ZcVvq7NQytzFZu3UxCj3SWCSA95WVhJYFEBNQ7CBfVRq36mCKtjGtAY8fIq8+B+jYlfXgyOTQ8JD5IOzDS0PB+vr2mu4CUdc575Rncr2ShRq5zbpZn0oibw6tg25rauYTZEJyQvA7R3tGUwM3tkaP2x7JWo8q64dgVTVgG07SxleEBTZtEjhQv5FRfEI5pFEK822eDe1uYzXKtlUGEB99WHrptsMelQOrVpMILjV7t38nrSZQZQyNQqPwHowRl44niTuDwvDlSmBumXfhod7/IF6C4TmfZTNRqBEa0y9oAEptDFaM/Zrk/TZcEWnbwolKOHrlhzhKkcx2xz9tX6gGwHA39YPTtS+/qFNNS4ZMxfLLtFbOeSlshJ5+NAeIRopjbc0+X2DPjndLKxnxHtHx/hzgwQGxOup707CMYHr/0NgcKOexAhbladG0VOWmpH9NSQkw9iLhBZrcAKX00IyJMWoRtgavThhBqZxYk+GSW2jBfHeE2T/dYCi15ViswP7dn191XfiszbVetmKsDEo+lvHAOrObLTTWmDC/p2DBSnYPkuyxzQWNQdc82CCQAZRRhx2fF/kPm93c7lzZkE3Q2Xgx6uigL3u/PBcjBzY5zBV0X53aBdFqTurjXAbOI1aET03uOo7c4s6PiI6BO6H3BpKAKi0ujmIWpSTjMWxyBVy4rGCbL2LShOhvam",
+    "encPayload": "UAqNOlNMCJGBLsAPQyaXRrD5pDdXkvI/fXNgZ4GodZRBmaY63LtJgmxHRQhejD4Q6/XuyIwIEHeH9NgzxfvH7VP1CTWQbKHbnkHcD9fnerDnjQJOM9ByCnjABk5VS/aDbD8A39f56Kn/l6ksZ/TYWgH4/iwbB+DfGL8/t4x3RaTonxbdMEn1I+EBeew7jh6C0v3CLZ9LNYquXZW+bDRIxnLFgIMoGFw6IUvx/dy9apy4p3YVmT0SmTgR3Yhaoti2rPjE9Uz8wIzDNvifZDiJk2FP7qeo6VqbZS8YwGb65mJhLOouxMxNz4na+w1IR9MkmW+GXN5bI/XUttEQN5pKZMPvgGXyC7iaesuKRIlnoOQVmEWNMtffzH31yW1bd7P7QHSj8FKZ06Zm6D6YV+ruz65OdWVVm85vxDK88LGZ2mq15tDwv5c98kjGShw8oY/bfc3zu4T4jUKz4lv4027kYgm41AA3bz6f3y9Mj3QumihMHGMxmlsx29+Ezr/vVYcHsy68BtSLLGNBVfcUYAA4eNbmej/pL/AsbVsjO+vceuB8WkiitqOcDF5P7xa/SyfXfqu1PE3qfCiBNUwkpWf3uJKuIrmgTBeZE2OScRysgAJHC/OOZNuqs/dXcTRQQtmlIFxZJMvX1gDp5NOkXQ89tznux/Rhr1lY5C1xiDRQ1s8xb5o/t1kXEeksDWM7cPxLqfuSze99tE4B1dPgkgBwZlnZIXL0IJx+lvniUG6Ul21m3TRD3L/QkGO9cz1PKglEwHu1FBL5x2tAlRNvT6WUOs0h3tRRd/1hgXte19Hp2kx6m3DcYHM70BYfm9qUPeD7pybR0cl1WA6otF4aHXEyQ6tNJZ3eJo6VWRR315B9QOeITZMntsy8/UVQEcTxtHpbwEIsiLqwsZIWQMFV3kPTsphHLQzNiH1/NGCbwpF2g6e09is54rBpt8NgEC7nYsChXH2DwzK9hXJ6MQU3Ds1VFCeNC+2LaHjjpLIZm/k7ofwRTdIO/hQ56XAZtxD3iWS4uAzZoJQxOMFrMdZLvh5VJhoo4eUPcMhdHY59hsFrt3jVLMXJkKCuD4kWC5ne1CoBfjOyK+P/bu1vnOZGCzLhC19ZKXN/6ihalFtbMR2mJIkWZeLH/S/M6M7ZYG78hFgmVQGlP0dKMnE53n48mwMRC7vKaAc8k1K3kjzt3SEu5/JHlDwCMqDKtaRvC4L9d4Y552WX/e7bZ9loZtAL7bJOPn3hfTWOidc1726tiS1fRtAUDJlq1wbBbsBZ41e0zXHeW9aPRqKOc/QlLfQaloSRQMZDKEXgpoW5A6eG6np9kKTc56cAnwshJlYDtdEWH0kG7KaxW3bK9WerCgrSdu5ejGMRNuFDZ/LjKd7jcW8h7/GdA1NvPQsP4jy2wFIN3ASVK2SrWWFcYwvF96vPuLVkQcxad5QIciIGzF+6jhJNLeSy8qA6TXLRJE6ZkiFSMeSZs80RVn1RhLZsvhIToiZ/tsh7fiej2W5z7C0phWEhCrthtrDy5N5bD843ve1Ji7ssDVDEywhokJma+74CKqveE8PO5ilprLgtdy8BFd8zFaMw15I0Qo0rHN1YxBWRUqrqMN78TSahuX7U",
     "isPreGameRedacted": true
   },
   {
@@ -225,7 +225,7 @@
     "recommendedDollars": 50.0,
     "rationale": "Subscribe to SharpAlign ($25/month) for instant pre-game access.",
     "source": "DraftKings \u00b7 Current-data hybrid \u00b7 nfl-hybrid-2026.7",
-    "updatedAt": "2026-12-06T02:05:47.275Z",
+    "updatedAt": "2026-12-06T08:10:41.451Z",
     "status": "moved",
     "playableUpTo": "Blurred",
     "clvPoints": -1.0,
@@ -233,7 +233,7 @@
     "ticketAction": "KEEP_LOCKED_PASS_NEW",
     "shortReason": "",
     "auditHash": "928089499dc8",
-    "encPayload": "NYWX4Y3izSuwrzgnT4MXybmgqDj6EPQMvbvKYAwB1d11eBQ9pq6TdR/vzUIFP+4Z/+J8IWiHNGacIMXifl9IQIj/dsROPZDfJIi4vzhpJ0qtxwyAGTnDNAqvYydrIcy9Dx5RZquq/ysw5vGbOvhJ8fxHf/tbFUZ5nsw9hWUNCM1E/9KMLMnAYPsjft9Imt8AWN3AttM8zVPRPcS7ro7ZlrDe55BPEValime/NjL0CS3BKDLkn4DEzYyWzJZnYl3GKkG+W3Sttb1g3QBJjpxrKyRlzlEhg5cyKqoQbjJdCnr/QVe/5/EZvTcxM5uFswS7+q05rvfNEeVylTr2+eQ4tSBx94tzJmXHgIEA9s7KSB0Y3uJpAQeruiBdLwqS5wyjFbr3VZsgspH15msOBDMUNkau1UmMEdGE1/rIz3n2c5vaBUVXnFTzI1t5dzRvoDFtbeCFy6HEk5JWjFxlrOokwzHMwd1fawFGwF/ZzoojUiwlEt25wpVFS01V4PgJ6M3Va2TyiO1VPfYqg4Md6XgmuDowcbuHaYOrMvTIHGoIVCgw53RGAFfTS7eRlkEu2CLIfw4If9JGHNTorpLXYLwezp2Nqqyscg2zX5RL+w5/NvCpIlQ7ZM6VX+RT2zAJPQvCBsl7vZsSQLdZQGIy5ssOs072+GNddAJ8BobxbL2xHN2FcB5v4eQ5UkKrKXvqOhY9kDRMbWtlKz0SWWVKFNIh0NoPjrzK3b16Rex0wTYC2JzXC4uleJtKf0tKn53qwbMWPBhZcE9Beb5teVwxLUmAZRvmOCC+4mn43zTo7v9AE8dVSlB+R2T3VI2rr6jFk3zGaqFIHPK5yKmD6w9h1Y75JJNvGsA1auYjBpo9jHpUrGQAs3koAsqLombjw6pZ8aiZqEbiIIlmt7KPuHz/+BBh0A8AP7Vl7ITsK6AnrjXvYTO/cDXUKl2Kd4L+i7eIUrGhoqp5mTcvnkoReLKHlrCd1jrE/veI2xZLGhKRCYW36aq39IjwbgSDtg+fgBDIzX0xHnruTUqZf+HL1m1iB1GUgQMt76twNKVkKq680ZsC7HzwLNMN2ZNAUIBO3gQKf/wukcY4K51DTxOrLLQ7s3uE+5j5pByHSiqE4TxJAJvTfBla4G8KNIFBPJog0JbyZ/qNuM1MwZp+4+g5a9TKW8A68cS7GmWSBbI7JFu3BWoFNsd6xQz5tfh6W4A7wTmNYpvLHITcad1lTbwWIyjxFDbjdaogfLAqrq08hJIw6okwd7vragKeJwIem+/LU4OA/h5cB1iOqrBXWRZod8OGfanBeiHKz3dHimxX7lKnA/vjUyQIuTA8I7AfI/eCWziJT/Yhra+f6iGbXgJsB71U0T9Ajoy2WOBVlhoYgYZnfur0Ng3cv26uTNMgWOfaP4gbn9YxlCCThl8SsVIuGCHk0yPWC6ZDld2S4CGvf9MRobF5IYCuVS3Jyiird/a4bExBEzVZ/sUnajtpdQNqgaMRdw4e10VDhwovl7szXjFBz+J/FWuSb5/TqM9/c/F5kTTjZSABKGxIfvL7NUkIcFz7vncXWlR3ed60CvCTHfc0fobkJJSW/sDfjjEDX86P+bUe+2EO",
+    "encPayload": "h5KNV3PrFQ0b8tGJIgETzBvYr3cJzYpJYM1app8BJrSJ9y1Pv46LrNoc0hdThuVYDv523it0cUgFsw8nm0+8QdyisCYOCDGG3393eBEzgvMRKtPe+GAin3L3zy/gG3pcJCfjKpfNC/+tjnKK0rJkkrj1YzjNGRcvBbWwR1SNGIxK/4EYYW60cAOwqA8oAHdUL1r0ohtw7GG/RONbtTlzYxC6+XemLTJGXxTBcignRv4mShblSMNNc6/WfLHlq6WcjEqcPTkTm1vGQIB7uxPSBzvDijMcaAkcMwTVvqaDt2CbXtD5IVDu1P/b0/4NDk/YL5OlAYhU6MyZEuNf39f1iOiAEdwCrMKCB8fC07wPqXb80CVs4XqjXulrAPpxv5Wxix6mJNE3dy08NoocTjjFjgqvJ27PiaHeRX0bunMVgWbxJZqUUfcZB4VNYWKfQZMGqerDxVQjM8lX8p456zuqYKDeolMfjkwSmHN2KBO0zMHCBpbbdNWENnTbOdAIcKd2zrnluRvkhqIGIvgmcL/bkpUqjW7G/b0oB6A8ZP1A3aSdr6P0MpHWnVPJ5Ct/ry7OKXNGZrhBjMjpQ4qpNsNTreiyKf5xFMA4txBKVboy/vb0EMXuk54DOq/WZH62e+rcbebQzWk6JvC3SgYvxtm07ANWzOPKLf6YxoFa5yUKStDExie6zy6icMG6e9Eum87FLaUgEutZVM5WNvtbLVkuY5JNDW6t2EhQ6NXnYApWlq2NAdVJ4cyPtJ8vcZProUZLS1dIvBJX3u4JQHJvGluI1UWmqE4Khf/QiHaFwaynpSxWXZBmHG5IEriB9Q0WsGCXRSmbrbqQndfGZHxLEcFULISW9vwMrY4ByPH94AVvgJqK83AOga4dh5tVvw7WhcA+nYk4hQZuE2cHGcjNvhciBOIrulecGNk9vBMzKOo6Mf6/MgeUXPEDq52LyUTNS1cXB+k5OAfEANxa8WZ88pe/PhofmpCyYuubZnXrkOr9PyWI7PsSjmpZpt3QvA7eKiAm8ohT5Ydim1QoMZPa5Co/Z7zXS33XHpf+SF5jrerYhhST3CvcV+Ft5R45OsolW2z0rNdbSoHfhOE4ZMlg0zLc1/IQPf0y8p2B2b4OwHg9utqZwUkD6JoNchXGQzucRiZVFgQO2sJ5W4tjJXhDN+6X9hbsQrXqDRxuKwjZBmq1qAQ8lNo4JpfMK+Z/y2LQg1rWNF9XQCn31agnfiFOqYSztrciK3NO4LPnI71YEi3gZULEd58KPJXXWnHthvg4Ra//kC1cDA4FJIfoS/sjP0UQfA5bdVIKfzVD73wAV3el9iJFAfEVdhwe94l87CzoIjRi94tWXcCsOTEEfFdxxB61jGmfAXAhw3O+FukTvcQsMfJTDUaX/C30pAf6LaxmbaEB3nlwmJvJyf2eoRh0wdX7riJ+UdLmnZhpmsWTaasY4FH/2gOAB0bLNupm8qLBHRFE02li73CBItZJ7wmu6/taOaEiNXLDbNmTM8JPIJZTxxSfVN7Vz3sR1LR/9xJiySx9qOyA8hlnSW25OJtsgHN6EVj6Zu5jM/WHr5rmyGVhFmvuPbHPhA5MA2JFQiXfUB5t",
     "isPreGameRedacted": true
   }
 ]
