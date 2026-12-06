@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-06T15:59:38.674631+00:00",
+  "updatedAt": "2026-12-06T16:19:58.469866+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -862,7 +862,7 @@
       "ticketGuidance": "",
       "shortReason": "",
       "auditHash": "8437694bd6b7",
-      "encPayload": "B78hjIGpjGgihiQ77RwDEEicVgwjHrLkTyJrC++KrxtADcP5lwXbe+zIgFp6JISkiE1VUZC68hyWkZdsB2axdsVnZyXxzYsLv2/REtDmx8TjvLxPqq9M6rjX7ajLiJwmbdt/vGy5N31PgBHs6Ql0GS8j0kp2F7gMr90yWRWYF8nlypz2KTcdKIVx+/dmabYzZhLgSzOybI1hEgaqyPnzhc2j7V03rdzqrh78MevEyjPeL/oVftAjVQwwPZBwEv4iAuB9c6LEr50oWtY/Aye845Iljvnrj1ng8/vnAQURO6cwv/SH/mF90Uf6wk7zqgZ/aaiz7aiLxFfZOwnb0v+kClFRkUgBYSzdus/hI76DE0lIiSSv2BoldRufVL9g5ant3Bb7GLzR2lZoueLxhla3d41i2Z+7znOIKmX61AoN0ZG6DltMXq1XI9sSOivSa7pFalWNjobBTsEDD50PRj8RO0xkkKFcCMOeaysgz0dUjSPgpX5Xul8aU/hW2GePOPYxZrwOwi41N8GlL1paMr3svzDmYDhGJh6+8a+NsSB+BcL8Cj8lVLE/0Y3MCL3ndq2v/UtVwGZzw+Ul23FAaNMgVS24xXYMO4QcBgKtmbe4LKI5qFSNOaO14RZhkemdUe8Ml6RmmPYYHkiCwFfPGr2wMagWUZyIIcwdrgzfZpTi8frOsVzP+kf63SWb7wiEbWirGNQnarZKSWnX0Y9I34xKhV6iAOOxxExjuDPSqp7IpJ3s80uX8hCHyBmWYcAQyUKsfJP94X2AsleUPHC74P7w6OOFuJpG4eNRJXnMlphIhLOknTb6u7ZTxPWSPjKtxbd7S0c/8qeYd72zVVG9t1knxf0X4dEKmpZH8JLNfsJs0rWflAFTlq3tZ2NzmAyrc9hJZ98vwT9UGI4jr0nf9sIp/skA1AiJBID3SU9MNaNuJPF/dQ0yhZeghDYIhoVP8QgXcmRrig34xjXzTDrbx19+KSEycg==",
+      "encPayload": "W9dwbRGWaUrRIh8/Y5uyoQM81lhE5OxV/vhwT2LGzeOU4sBAlTcqTj/MaRrPOvglmbRHMgVjIVgLVGsigFIlLOy3v8WY2/7pmt3qANRtG1GmakeFXmEM0gjYzYxcyQUOkKkxlLFmT3FMlASAuDnDS6a4E8ua62TpJDzw2WeN2OVi4aNFKmQpXup7784G5TxYGIKECe+XdX0f8t6DU+WAVsyk6BDqHbGCmmgUAvSQNBcLrsB9I7AQvk1E2Nmgo25Cv5TWtPdvOT5ljIp2a8Ry+0wGsMiA+2pW3X/w+9FHovCjuvGzDC89eqTWIQEshN66pfVfacc6N9LExCbmwDaV/nJgpXcdkPxuy8AHYLGM73G1bSY1aQeF31Bo0xPC3EQlpbJ/tc7m/+jGsvYlnITsEU9hY7WldaQruw/guCKin0UYT7YagCD3VUhGEmhj1MK6+g9hGTQGWAFjETKriMojvARDa13jTMjDA3anUwI6QAKMpTc3eM1hRWknlZtuxI+FNPDpONVjM7075/ljUkqgPiu9Dr4BzX6+4SpdizfWzENf1jDi67Hw8FlWkry92bW8N+m6DFBUzLyvnSa9fpcR8VVFEgSmLdVmrMZRR39rVnR3DTvrxCS2F5zKjIa+ejDscwSveiLiKYiPIaExYJgBzbGM6wVs4oL0iaKfqTvcScNwivRMrXujZgwuoEM2o2uH8WUeX0+FbuLxueuaFPHFFIQ6ZRLfyPsHv0RvsquNp6KTLljIprb0H0RQVmObBgtnfYwg/OHhLuaMebeaGIS93TlYeclReaanmp+Gz9Ct1/aXUH6zWasztmEDT1A9AZ8D60l4HVpDQayTjzgd3/jiy31yyPlnQjcXsK6zeS3y2+nFFKGoCY/eENh98GOfoqP3c9o6KYg49o6SQhO9mYqg3Dx7n9jl3NEfh2KRxozncRcTxUhfzj+b5hkJSP/fMqpZpS8RjP4OHFahDf/88UCeRW8Xng==",
       "isPreGameRedacted": true
     }
   ],
@@ -880,7 +880,7 @@
       "alertedAt": "2026-12-06T05:37:14.848672+00:00",
       "status": "PENDING",
       "auditHash": "1b8bee7ed1bf",
-      "encPayload": "vDlWn8+6uxh0qW9dBJ21+a5vJycbuUQhCY//5tGXClyVgjOhfcdQNkJ+c+VPiUlyEO8duo+tf3jNG1Y0CPBD3r28SEg0X6we9s3g1OqyTDs4AQKL742CszfS8rrrgzsB2+oiBGj32DT4lnzQhIvT5udDfHUjCL3DbPrV+LrFsQrBcgrvWpeLu5w4bVMMc2I0C4J4x3Teis1hbpMsfxwvdMWVB3O7vtLClItKC4TekskNGbd56ftTGoXV2PiH9dnoscLMglW4Q6D9vilKol3NDKf1ZvMpyoUHHcPPRkXiSpRsIM4pBUitcuUKsKrjdl2LP16sWTXtK7XYKVQNSOC02k73EV0ofu6bDrGU3C59IE5VEE2lCzP4blIBl6eESt4bOVP3d5t7riwbRpW2ww==",
+      "encPayload": "xPmbs10lWPfGlcm9LbepAeWjHWujmgjKGARiaylmosKYbidL/cr0lbzMhowlqyZG/AYOmKJlfSQt1rkcgiTJrSNvH9FoKuwMrmpKbUk+Sqf0/ByOTR4ek9pppnMTxAK4MnDMHUdBhpS8jTJiUl2a/plkt3NbJkcNDpADdBfiXZ71lUeoOnh1QipfeCuE+pcQ7mDHlStm9j86XKUriaSaZx8ucXUnG9Zuuk2GTY+UZzSNkrEDFdFiPY6ovfasV5iwJxtO8/glekaONhxX3k7NyL3Ph0s+poMajZb05hHJxBJA365ogHfgCCXZ1ad3IbSvWdRw29Cioipi4YYARwPPHyieKp3b62lH9skwrgoS9EXy6lrEc16K7tC0ZbML/I8g4VRahT2uHBZszOYbhQ==",
       "isPreGameRedacted": true
     },
     {
@@ -1184,7 +1184,7 @@
       "ticketGuidance": "",
       "shortReason": "",
       "auditHash": "8437694bd6b7",
-      "encPayload": "j2WJDQl2xCPLm4yU4cejBWjClHRp90PNnjsTVd+x7a6Mm/sToJ7PLQuNjJsNlwnNZfMO10Aew8tUR02v4HIHYql3XGSqTO0e6OqY2pqAznFDOjGWTxn4w2bUueYGbzBcDNYXNzxwsI7WM3us1BSBE5IpYDCfkr+k9QPk/1zSjqjF9gD2PRL6qCdBdKiIQyfFwLoSDwiUPwfuOnLKCVV61Plxl3tFDOWWmPUM+9QYMLeeq6tTyY+gd+wBZTEGIpvXiRgxVGwvhbSSDd1KGpw8ja3kGnjAvcSZigRuKnfLkcwNO+97kDNlHPzN5pKUGahqT05geb9lxcCpd9S5okBV5efH16SQzZjAwQlAkbipwtpSo5dCJtT1pvpvgr8l0Dh9ScBtgW1C1bhZtqO/Ard1WJ11Q0KNf+5LovwB/t1G30roLeUBHA7TcDo27XXZ+JduziOxST2lttSlG638LApsK9COkLLY6VqtN0JEQfafLSeNVH93PLXEGmc4j18XLgC4mWsxeHsYbSBGc3ON5wEoGVgbaMiIEg1N41iYHUVIqxo2Lw/BJypdN108lUC4J/ZIVt1Bpg8sOg8xOcbv9yMb1jdJbllu10gHDNJCn08TRMAnhHDn0dmQy4OB6LIKUaIkV7M1f4PVbYih2JdMv9CAtIcKN9rtUOnGSZuKyvBj/q3ghh0QL03uMb/dw55ffarZYzF2O0S+a+Wd4H+touDw46/9I7fiQQBFcZD+6yKpYo3ijpxGvWGEHylhUJWI/Rfby64Tb9Ks3Zfrkt0eutQRJcpWPfRyAQ0z7e4c0kMElutZkIrmA9x3gKu+3/88Nmbln3bff+Yj7mVHVXQs+t6AZWhaoQ1kuoR11CGTNwENzRUNdBn3NB9wwzxX42w+XrKsG94EYsrHF+jA3SoS6r683qrYWRjIybCgf6kiEowLJtP5wd8lVqPkFnb8igEWyMQN5tgwYl2qlIkVyiiL4nttOh/N1Q==",
+      "encPayload": "i68+9IiH8zG2TfCeg12f3v0+XHAqkkOvs+EYEwRlCJrTTLuctrIBi5w9BVEuyzBo7jcK0r0U/4wr7KykIHFraIV8XHMZZh6q9kGqejQvK7mqAGRoprTXfMubGplh6+Mcqe4m1dycMIw8/UqDSfW3utnwosuGCdYk/VdYRXR1GinDY58gAFlSShhg4dgE8lqQ02wtFylx8GHIWl8L8EzAflUGgCM+7dWBFQVwhKrhg+vw56iqMcvCFXlnIc2q4VB7BxI/LuBOVaz3eiKb7kRh1igw2c4/v82Dljd7BlHGcdrYl8ifBLkxgXI/oecX4dLTrOY1uhJrkQYW/v8NcE7KC6sjbrRJrwfAHxsWFc74xrqQgBmfAlLJNou/9/9LII2XBVeMO6Ca2illuRcuJXz9n7VwFMAoKV5FOr1bZcKNL87BYYR+2Wr7o1sY+knqtHlnLxQg8B1OlJEMh0TqNCzBzIwgMQc2d7U6k9mPUh+vihDxhsbPnBjDKmnuthgxFvrNxxDz2ACcyiiT0ufbZmwTKg4lVIIKn3u7EdY3e/YERufB4H6TYkscsT7hx+5n5x6oNuzHjih9i4j5VMGNE8+WPxkinAxDDMpUaWxxUlqNzC4DzfeQt2igdIevbDhLXMjR2Nskvh8ITt9kt5XTxNOlbInqBUOGayCeXsr+pbyA12mh7iUTER0lQkkAYBi5nGEY32optBgFn8yhoTDj19qJFcXSWLJoE9VXxL5UtpGVE1Hh9P/fL2uusTglIBhPNr6UuSp6gKLGA6ApMYXKuhMZY9VASMU3YpNGsTdqMU7tX0ArJRs6H8N4jsMbCDR0A8ZSrA2lpoBBZmQHKq0G1+RsWH2ggISjJGqPVf2CsE6R3ieiTZhA4LH/SGtQ0BvotVdzwA/UgLSByDgPhz6FxJIta9I7G/bOmBow0E4R9gWwI/07rA5JJ3LSIeQ9KFWPkzTZke4zg/uy9kpTxogzu5YVRkQnsg==",
       "isPreGameRedacted": true
     },
     {
@@ -4351,7 +4351,7 @@
           }
         ],
         "auditHash": "4aa661600e2f",
-        "encPayload": "tHuCE4UzzEgunfMYuYGRmMxBaG0mPbsbgyXUoqmldV+nYsma63xBrA9TuP32a+fZBxdLcP3DYRYwa9II3ZCCP9J9p161KmcFu1NPrNW4uhNWfOwQ7xgZ9T9LICM1dsW9pVFMNw9P+s4nOU0I+sJ/J9wSMYMc0OyPx7tuPRmMibhNv5mt/rlXzRSDuKsTHu4dxPzBe3mehY8kbU17bvzO7eUY1EFPguLa+eSlFyCGMwvPx4YNrwYBEzVgmHnlCPe/RuNj8cWa",
+        "encPayload": "fCzI1+0DPd4AxIM/iSKwoJ+kMLzP9D/drhQdJp9OJpUrcwswm7WHuruLlgG/7wnBjQDVAvOa5Wgip7dmfC5nWBLluhEDPDkiBVm33vQvI9bUSTsK7Lki/5Q/hISh7Cz+DprJhS+sja6Zx2/VOh6CBNmowRJWjJbaNkw0/6W7BtQXb3Cldw+26rdfHTuB3+7MAH5M4FmpOOkh1962Q7nu/CdOhfcLslUoTyiGQzHNYrVWgOSJ3b9jLcp2/wHrlMMXS1YT2/wK",
         "isPreGameRedacted": true
       }
     }
