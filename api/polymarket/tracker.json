@@ -1,6 +1,6 @@
 {
   "unitSizeDollars": 25.0,
-  "updatedAt": "2026-12-06T12:47:19.889336+00:00",
+  "updatedAt": "2026-12-06T13:36:06.691458+00:00",
   "activeSports": [
     "NFL",
     "NBA",
@@ -156,7 +156,7 @@
         "pending": 1,
         "units": 0.0,
         "dollarPnl": 0.0,
-        "staked": 85969.48,
+        "staked": 86083.23,
         "winRate": 0.0,
         "picks": [
           "Jaguars (+2.5) (OPEN)"
@@ -808,7 +808,7 @@
       "ticketGuidance": "",
       "shortReason": "",
       "auditHash": "01f30655e967",
-      "encPayload": "R6DIbir1eRSHUUCykG3sXg5RABjqR6ApjROkxVHCV/VTiOnLHH6qpd6xO/MxWUfObqgg8iNeXqVaoRFBSUr3l8jVKMToL3Ym88265ZOnJBPeC3l1RtUQx/WfYUEIN2JpL+tY6XW1/ORBvMG20oJUt0W3C6BVNlRjWB6uP/qE6FjHeHRYVMfEXs40N+KLLuq5SKlPrekPF453D0AwLWofXpii65OkhkmE043QiULs7Pl5s082KJF/7xI9JquY4OnLx1bS7iHYMDXlmfd4xGYQi/8tGfOBukTzuKl+Uves2jdhXlMxh228kDSLhfwq4bbTeyUVHOyV3nLBSZPUcAETzWcNoDTZzrt96ukPGILpghB7PN5IxeTPkWlG+ANY2eUtkZD3kdPB4grOa255+UtT9tygWQnU5vuokxMdZj2ojDu87LUrFRCwV/AHgd2j0lFiWTar4FZ1wRhxQUd4mPHYpkbytBIcqzM0Ev7LoLHLGvpTshcxNNjiVV+VIuQ6GsvSPx8LjqTO77wosQNXhR5Qgvgo5/lyeFCNfi3q8nlSsPhaMshKULH1Hg8wzE0X3mxlJL0KULtKm64DpvYQQCUZwN92hZoKQWNcrlsCn2wAyBUpA3RMLyhE17LYNpYbe6y0Z3FV7RsdxvJREqCpbugpBQZFapKRLBmEtODjOU+We7BfYmvalHp95WeMwAdfFqJECpo=",
+      "encPayload": "3T05aCaHFrPriuNhvje7kawnhwBsicf2ab80O61YHkkArx7DtX+ainE/nARarAybtVUsa8oWqOarv2HM8ZC0CoS8C40OWTSp8bhv4sCibhgLf+2usP1KgUi4TVE7XfSJ97M8ePUSL+y0HalD9FZaaWxvYJ07meLfnVldcSG68CVdytMj/kFmkvv9RKkHqo7/izgdSRdfXKVwrQdxyWWDcYjm9U9ABj5aPtlAYMlVKAozfSTqY8SXMD2QnCrao/Dk1TOXu4VDGDbiisXp6T8TmxSKtn2+ONIQ8irHKxRIJx5aLXF9Clz1keHO/b6KUnjFzYs3N+vcTt/vvSx0p00Exs3quOh2AurOFQpLWjF6DLQIC3hMqjWiPIRStkqtyWJ+UZPApcQzWI6KPYuNZ+Sh0JpofeIPmUTEd0DfKa0JE3M3qybkx2co/SrC/UH1gtcBVWhl5X+AMPWrnWeumhUmasJCqkihkxliDraZFoc88rCJLWBIXQNLjUTSPuQFW+bDUkptyqTgZMoz1xCL/eLczV3g9e4kvWZDX8jE1xooaBa+Fi8bRroMxpeL0X+tgEtCWVHbhXouanWDuPQUnMi3OMVsnNUsOdqY+U7JBQTeJjfuw5tRQI534jkMIEToQcvqWPeR02kdmJRDCO0j5oFHF6gLyOgoxw4ocoIX2D5cCjtIJXzIvY4K1RqqW+Yu5GY4TOU=",
       "isPreGameRedacted": true
     },
     {
@@ -823,9 +823,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
       "nAligned": 3,
-      "totalStake": 85969.4813,
+      "totalStake": 86083.2298,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.4394831314923846,
+      "curPrice": 0.43947720758033165,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -842,10 +842,10 @@
       "fanduelOdds": "-106",
       "fanduelOddsInt": -106,
       "bestBook": "DraftKings",
-      "bestBookOdds": "-102",
+      "bestBookOdds": "-101",
       "polyOdds": "+128",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 6.5,
+      "polySavesVigPct": 6.3,
       "recommendedUnits": 1.0,
       "status": "PENDING",
       "won": null,
@@ -1066,7 +1066,7 @@
       "ticketGuidance": "",
       "shortReason": "",
       "auditHash": "01f30655e967",
-      "encPayload": "exRl91966TFpAbDZH7kwE/ZbmzhLyyU0ocvRSknwmcyO5kyE8qlkdvO3DeP6LR3T0x8O+QnMTWLZwYifgKWd8JRV/pz/L7H+C9zewAIViK6g2IrPpG47J5A+Uf7cbZT8j6PN6SiJXU8aTGDBAeD+Ceh+j6N18prN9awuzwP2RzIMPC6eIBqTDULQBF8yMEe4JA9w5OPeZEfglZpanlViUaqUKmlVXXoWf3Pk6YqNr2J6bEYdDgGyqXGzoLQrABT5TKNtOfQFQ3nVkovU+7O30y+Th4EywwuSu10C0rXHG5a4mYwl8K5x+zYz5N07TkhFRgJMUB2GsGFmK4BRcNJJ4/oLLd8g3C/naTGIty3FzBdDgNPgCzCgthiT/7TMixE7LrzligqqDz+oHTich1OzVrttjsQ8gO49mIpAnW0W7d6rFuAcfG+DTxdlEIg+u1rF+SChD4WYXx7BKxgFZQaZpuiDn+UVVoLRXgSRIr6ekufbtUdps6MDXbPUYLx1r3+PPvREpr0oVVg+REp8ZbgKyJyN09QY+TbUZcuz6dHgVog2HLvZGbx9s2XUxbP2dz8uWm+RA06E4NYLFsVMJYG0DxkvusHs6UKiKTV5NEqZwxSFJ3EYkvOyL/SxmfgsZYJ+IjxAfNPgAVW7n0XxwDWHGH18MXTNTVJmsVBR0T8W3kizIdPZ55jaM2GzLDg4XNvZlxI=",
+      "encPayload": "Z52B1rOgh6APYX95pLVDQRuhUBsA6nA53o7YDb39SXpwG3/pG3HOwfdRyVkfPx2JPg3Vw8LpJOdvpGJb8Vf6dPl5OdFNEFqgHC6hygA+nVlESZVmGPBTeTqSBvVyUipSc+/eOBVjaIZF8mfkUw1pXlRPpP05otjPVUDxPHoIW4EIrG/e5cuvZamq4VlMF4/+3bna+js9FJ5Ln0Jv22dvPHLpM3fNHStlqnq3eM7HJCNTArfKmPrIg8wt3mVG+vF1O3HRiwtU/UXXEkb6tUtCujBPun/4m8v2hzJYF8Dq7ublB+3XnJVFJRzmFo0PiJLZQdSLU/4iOx87Yy0p//5Z7Rx40c4Fkl7Dhxjb5TK0OWxMjV7Wv3+HJXesfdCU5QsG3572unTj3K98V1K03S5CeuNsJWagmd3mGuHeFh9iExB3kk7H0Yz4wkg5E/213s/T/fqwJX9Hl55CTCGfuFb64QYFNCN22/Gzzc6MA7M8PMglqWUGVFApmW+27JMsZ9X/6uf5e0T8g5KelZXd+ytG8TTP6icCFOYmxOKz3Zyi8ITPqj+FC4VBhUGrZWlo5Roamhy+HAJG6VoJQ+ziGw/By6ysnem246QyV6y9M5TxssIJ7lU3kXBMoOn/ndbdkhd8ChHGm/tlqMipXSgmSaxMo/DyHNyuYb3/OgHhuC39dcSXVlSNY35yxx2364Mp3NVjUP4=",
       "isPreGameRedacted": true
     },
     {
@@ -1081,9 +1081,9 @@
       "tier": 0,
       "tierLabel": "2 Top NFL Sharps Aligned (89% Conviction)",
       "nAligned": 3,
-      "totalStake": 85969.4813,
+      "totalStake": 86083.2298,
       "avgEntry": 0.43618080475226023,
-      "curPrice": 0.4394831314923846,
+      "curPrice": 0.43947720758033165,
       "convictionPct": 89.0,
       "startEt": "1:00 PM ET",
       "gameStartUtc": "2026-12-06T18:00:00Z",
@@ -1100,10 +1100,10 @@
       "fanduelOdds": "-106",
       "fanduelOddsInt": -106,
       "bestBook": "DraftKings",
-      "bestBookOdds": "-102",
+      "bestBookOdds": "-101",
       "polyOdds": "+128",
       "steamEdgePct": 0.0,
-      "polySavesVigPct": 6.5,
+      "polySavesVigPct": 6.3,
       "recommendedUnits": 1.0,
       "status": "PENDING",
       "won": null,
@@ -4290,7 +4290,7 @@
           }
         ],
         "auditHash": "4aa661600e2f",
-        "encPayload": "9q3B5fNv7NaNgvTYX/K5SDl6xSCJKXzIPDy0Qkz+EQdIKusTL9cHPzp9ejQoRz4P2UXQGwKHJhqmmW02CA3pWEZetqGJ/qjVFv7msQzeRYMcat0pBn+ue0QbA26pauk8l8OenHNShss4fP2oFwKs5+7QqXIUlSgwGamvNyIxgfBQ7iQ0tKLceTyurhj+mplPm8ms8mOY36eM+5gmCwEydgDvdYP/6DvrlydcIg7QFzi4Qbgx6qM2SN1vvIy9HYqCknt1qmSE",
+        "encPayload": "6s2OyHUrT1o2w1eYWAqadCvLzaAzRANNAzJTafJrNGG8B0vI630oKmG4Cjjf1u/NE53DJo2/EYVSLxNaF/cA1qmWWXNaWO8rvjwTRQd0iwtoVGjMGUpYwrn+wMwO/4p80n7tyDB67jfLbXg0oyY/5cf+7gUQj12j27hJEruViz157cIe3CgtUdWysI29BTJWuUBmb8XQLxsmZe2W3UaFcTvxwJ9JxrU2y+tGLVyQbt7Di74z3Gh5vBO6kASZwm7mCQJRI5G1",
         "isPreGameRedacted": true
       }
     }
